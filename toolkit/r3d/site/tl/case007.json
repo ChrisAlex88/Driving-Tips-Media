@@ -1,0 +1,1811 @@
+{
+ "total": 101.44,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 5.535,
+   "say": "Can you overtake on the left on a motorway? This red hatchback thinks so. Watch.",
+   "words": [
+    {
+     "w": "Can",
+     "t0": 0.16,
+     "t1": 0.354,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.354,
+     "t1": 0.548,
+     "k": false
+    },
+    {
+     "w": "overtake",
+     "t0": 0.548,
+     "t1": 1.066,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.066,
+     "t1": 1.195,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.195,
+     "t1": 1.325,
+     "k": false
+    },
+    {
+     "w": "left",
+     "t0": 1.325,
+     "t1": 1.584,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.584,
+     "t1": 1.713,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 1.713,
+     "t1": 1.842,
+     "k": false
+    },
+    {
+     "w": "motorway?",
+     "t0": 1.842,
+     "t1": 2.36,
+     "k": false
+    },
+    {
+     "w": "This",
+     "t0": 2.67,
+     "t1": 2.909,
+     "k": false
+    },
+    {
+     "w": "red",
+     "t0": 2.909,
+     "t1": 3.147,
+     "k": false
+    },
+    {
+     "w": "hatchback",
+     "t0": 3.147,
+     "t1": 3.704,
+     "k": false
+    },
+    {
+     "w": "thinks",
+     "t0": 3.704,
+     "t1": 4.101,
+     "k": true
+    },
+    {
+     "w": "so.",
+     "t0": 4.101,
+     "t1": 4.34,
+     "k": false
+    },
+    {
+     "w": "Watch.",
+     "t0": 4.68,
+     "t1": 5.085,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 5.535,
+   "dur": 2.155,
+   "say": "Case seven. The jam.",
+   "words": [
+    {
+     "w": "Case",
+     "t0": 0.26,
+     "t1": 0.58,
+     "k": false
+    },
+    {
+     "w": "seven.",
+     "t0": 0.58,
+     "t1": 0.98,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 1.15,
+     "t1": 1.368,
+     "k": false
+    },
+    {
+     "w": "jam.",
+     "t0": 1.368,
+     "t1": 1.805,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 7.69,
+   "dur": 6.495,
+   "say": "Motorway. Proper jam. All three lanes crawling. Gary's in lane two, behind a lorry. Patient.",
+   "words": [
+    {
+     "w": "Motorway.",
+     "t0": 0.26,
+     "t1": 1.52,
+     "k": false
+    },
+    {
+     "w": "Proper",
+     "t0": 1.8,
+     "t1": 1.72,
+     "k": false
+    },
+    {
+     "w": "jam.",
+     "t0": 1.72,
+     "t1": 1.656,
+     "k": false
+    },
+    {
+     "w": "All",
+     "t0": 1.656,
+     "t1": 1.895,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 1.895,
+     "t1": 2.214,
+     "k": false
+    },
+    {
+     "w": "lanes",
+     "t0": 2.214,
+     "t1": 2.612,
+     "k": false
+    },
+    {
+     "w": "crawling.",
+     "t0": 2.612,
+     "t1": 3.17,
+     "k": true
+    },
+    {
+     "w": "Gary's",
+     "t0": 3.55,
+     "t1": 3.883,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 3.883,
+     "t1": 4.016,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 4.016,
+     "t1": 4.282,
+     "k": false
+    },
+    {
+     "w": "two,",
+     "t0": 4.282,
+     "t1": 4.482,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 4.482,
+     "t1": 5.003,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 5.003,
+     "t1": 5.152,
+     "k": false
+    },
+    {
+     "w": "lorry.",
+     "t0": 5.152,
+     "t1": 5.45,
+     "k": false
+    },
+    {
+     "w": "Patient.",
+     "t0": 5.67,
+     "t1": 6.145,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 14.185,
+   "dur": 5.755,
+   "say": "Then there's Callum. Red hatchback. Stuck behind the same lorry, and he is not having it.",
+   "words": [
+    {
+     "w": "Then",
+     "t0": 0.26,
+     "t1": 0.485,
+     "k": false
+    },
+    {
+     "w": "there's",
+     "t0": 0.485,
+     "t1": 0.785,
+     "k": false
+    },
+    {
+     "w": "Callum.",
+     "t0": 0.785,
+     "t1": 1.16,
+     "k": false
+    },
+    {
+     "w": "Red",
+     "t0": 1.47,
+     "t1": 1.716,
+     "k": false
+    },
+    {
+     "w": "hatchback.",
+     "t0": 1.716,
+     "t1": 2.29,
+     "k": false
+    },
+    {
+     "w": "Stuck",
+     "t0": 2.68,
+     "t1": 2.973,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 2.973,
+     "t1": 3.487,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.487,
+     "t1": 3.633,
+     "k": false
+    },
+    {
+     "w": "same",
+     "t0": 3.633,
+     "t1": 3.927,
+     "k": false
+    },
+    {
+     "w": "lorry,",
+     "t0": 3.927,
+     "t1": 4.22,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 4.34,
+     "t1": 4.518,
+     "k": false
+    },
+    {
+     "w": "he",
+     "t0": 4.518,
+     "t1": 4.695,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 4.695,
+     "t1": 4.813,
+     "k": false
+    },
+    {
+     "w": "not",
+     "t0": 4.813,
+     "t1": 4.991,
+     "k": true
+    },
+    {
+     "w": "having",
+     "t0": 4.991,
+     "t1": 5.287,
+     "k": false
+    },
+    {
+     "w": "it.",
+     "t0": 5.287,
+     "t1": 5.405,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 19.94,
+   "dur": 5.175,
+   "say": "Lane one is moving a bit quicker. So Callum swings left, into lane one.",
+   "words": [
+    {
+     "w": "Lane",
+     "t0": 0.26,
+     "t1": 0.529,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 0.529,
+     "t1": 0.73,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 0.73,
+     "t1": 0.865,
+     "k": false
+    },
+    {
+     "w": "moving",
+     "t0": 0.865,
+     "t1": 1.268,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 1.268,
+     "t1": 1.402,
+     "k": false
+    },
+    {
+     "w": "bit",
+     "t0": 1.402,
+     "t1": 1.604,
+     "k": false
+    },
+    {
+     "w": "quicker.",
+     "t0": 1.604,
+     "t1": 1.94,
+     "k": true
+    },
+    {
+     "w": "So",
+     "t0": 2.3,
+     "t1": 2.552,
+     "k": false
+    },
+    {
+     "w": "Callum",
+     "t0": 2.552,
+     "t1": 2.973,
+     "k": false
+    },
+    {
+     "w": "swings",
+     "t0": 2.973,
+     "t1": 3.394,
+     "k": false
+    },
+    {
+     "w": "left,",
+     "t0": 3.394,
+     "t1": 3.73,
+     "k": false
+    },
+    {
+     "w": "into",
+     "t0": 3.96,
+     "t1": 4.275,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 4.275,
+     "t1": 4.589,
+     "k": false
+    },
+    {
+     "w": "one.",
+     "t0": 4.589,
+     "t1": 4.825,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 25.115,
+   "dur": 3.305,
+   "say": "He flies up the inside, past five cars.",
+   "words": [
+    {
+     "w": "He",
+     "t0": 0.26,
+     "t1": 0.478,
+     "k": false
+    },
+    {
+     "w": "flies",
+     "t0": 0.478,
+     "t1": 0.842,
+     "k": false
+    },
+    {
+     "w": "up",
+     "t0": 0.842,
+     "t1": 0.988,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.988,
+     "t1": 1.133,
+     "k": false
+    },
+    {
+     "w": "inside,",
+     "t0": 1.133,
+     "t1": 1.57,
+     "k": true
+    },
+    {
+     "w": "past",
+     "t0": 1.83,
+     "t1": 2.205,
+     "k": false
+    },
+    {
+     "w": "five",
+     "t0": 2.205,
+     "t1": 2.58,
+     "k": false
+    },
+    {
+     "w": "cars.",
+     "t0": 2.58,
+     "t1": 2.955,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 28.42,
+   "dur": 8.995,
+   "say": "Then lane one slows down behind a bus. So Callum yanks it right, back into lane two. Straight into a tiny gap, in front of a lorry.",
+   "words": [
+    {
+     "w": "Then",
+     "t0": 0.26,
+     "t1": 0.488,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 0.488,
+     "t1": 0.793,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 0.793,
+     "t1": 1.021,
+     "k": false
+    },
+    {
+     "w": "slows",
+     "t0": 1.021,
+     "t1": 1.402,
+     "k": false
+    },
+    {
+     "w": "down",
+     "t0": 1.402,
+     "t1": 1.706,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 1.706,
+     "t1": 2.239,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.239,
+     "t1": 2.392,
+     "k": false
+    },
+    {
+     "w": "bus.",
+     "t0": 2.392,
+     "t1": 2.62,
+     "k": true
+    },
+    {
+     "w": "So",
+     "t0": 3.01,
+     "t1": 3.231,
+     "k": false
+    },
+    {
+     "w": "Callum",
+     "t0": 3.231,
+     "t1": 3.599,
+     "k": false
+    },
+    {
+     "w": "yanks",
+     "t0": 3.599,
+     "t1": 3.968,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 3.968,
+     "t1": 4.115,
+     "k": false
+    },
+    {
+     "w": "right,",
+     "t0": 4.115,
+     "t1": 4.41,
+     "k": false
+    },
+    {
+     "w": "back",
+     "t0": 4.68,
+     "t1": 4.911,
+     "k": false
+    },
+    {
+     "w": "into",
+     "t0": 4.911,
+     "t1": 5.22,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 5.22,
+     "t1": 5.529,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 5.529,
+     "t1": 5.76,
+     "k": false
+    },
+    {
+     "w": "Straight",
+     "t0": 6.12,
+     "t1": 6.498,
+     "k": false
+    },
+    {
+     "w": "into",
+     "t0": 6.498,
+     "t1": 6.75,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 6.75,
+     "t1": 6.876,
+     "k": false
+    },
+    {
+     "w": "tiny",
+     "t0": 6.876,
+     "t1": 7.191,
+     "k": true
+    },
+    {
+     "w": "gap,",
+     "t0": 7.191,
+     "t1": 7.38,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 7.71,
+     "t1": 7.835,
+     "k": false
+    },
+    {
+     "w": "front",
+     "t0": 7.835,
+     "t1": 8.146,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 8.146,
+     "t1": 8.271,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 8.271,
+     "t1": 8.396,
+     "k": false
+    },
+    {
+     "w": "lorry.",
+     "t0": 8.396,
+     "t1": 8.645,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 37.415,
+   "dur": 4.125,
+   "say": "The lorry slams on its brakes. One metre from his bumper.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.415,
+     "k": false
+    },
+    {
+     "w": "lorry",
+     "t0": 0.415,
+     "t1": 0.726,
+     "k": false
+    },
+    {
+     "w": "slams",
+     "t0": 0.726,
+     "t1": 1.115,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.115,
+     "t1": 1.27,
+     "k": false
+    },
+    {
+     "w": "its",
+     "t0": 1.27,
+     "t1": 1.504,
+     "k": false
+    },
+    {
+     "w": "brakes.",
+     "t0": 1.504,
+     "t1": 1.97,
+     "k": false
+    },
+    {
+     "w": "One",
+     "t0": 2.28,
+     "t1": 2.489,
+     "k": true
+    },
+    {
+     "w": "metre",
+     "t0": 2.489,
+     "t1": 2.838,
+     "k": true
+    },
+    {
+     "w": "from",
+     "t0": 2.838,
+     "t1": 3.117,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 3.117,
+     "t1": 3.326,
+     "k": false
+    },
+    {
+     "w": "bumper.",
+     "t0": 3.326,
+     "t1": 3.675,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 41.54,
+   "dur": 7.265,
+   "say": "Callum gives a little wave. Sorry! Then sits there, five cars ahead of Gary, looking very pleased with himself.",
+   "words": [
+    {
+     "w": "Callum",
+     "t0": 0.26,
+     "t1": 0.588,
+     "k": false
+    },
+    {
+     "w": "gives",
+     "t0": 0.588,
+     "t1": 0.85,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 0.849,
+     "t1": 0.98,
+     "k": false
+    },
+    {
+     "w": "little",
+     "t0": 0.98,
+     "t1": 1.308,
+     "k": false
+    },
+    {
+     "w": "wave.",
+     "t0": 1.308,
+     "t1": 1.57,
+     "k": false
+    },
+    {
+     "w": "Sorry!",
+     "t0": 1.98,
+     "t1": 2.45,
+     "k": false
+    },
+    {
+     "w": "Then",
+     "t0": 2.78,
+     "t1": 3.02,
+     "k": false
+    },
+    {
+     "w": "sits",
+     "t0": 3.02,
+     "t1": 3.34,
+     "k": false
+    },
+    {
+     "w": "there,",
+     "t0": 3.34,
+     "t1": 3.58,
+     "k": false
+    },
+    {
+     "w": "five",
+     "t0": 3.83,
+     "t1": 4.123,
+     "k": false
+    },
+    {
+     "w": "cars",
+     "t0": 4.123,
+     "t1": 4.417,
+     "k": false
+    },
+    {
+     "w": "ahead",
+     "t0": 4.417,
+     "t1": 4.71,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 4.71,
+     "t1": 4.857,
+     "k": false
+    },
+    {
+     "w": "Gary,",
+     "t0": 4.857,
+     "t1": 5.15,
+     "k": false
+    },
+    {
+     "w": "looking",
+     "t0": 5.31,
+     "t1": 5.631,
+     "k": false
+    },
+    {
+     "w": "very",
+     "t0": 5.631,
+     "t1": 5.888,
+     "k": false
+    },
+    {
+     "w": "pleased",
+     "t0": 5.888,
+     "t1": 6.273,
+     "k": true
+    },
+    {
+     "w": "with",
+     "t0": 6.273,
+     "t1": 6.466,
+     "k": false
+    },
+    {
+     "w": "himself.",
+     "t0": 6.466,
+     "t1": 6.915,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 48.805,
+   "dur": 5.745,
+   "say": "But three cars back, in lane three, there's a marked police car. And it saw everything.",
+   "words": [
+    {
+     "w": "But",
+     "t0": 0.26,
+     "t1": 0.483,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 0.483,
+     "t1": 0.78,
+     "k": false
+    },
+    {
+     "w": "cars",
+     "t0": 0.78,
+     "t1": 1.077,
+     "k": false
+    },
+    {
+     "w": "back,",
+     "t0": 1.077,
+     "t1": 1.3,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 1.55,
+     "t1": 1.708,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 1.708,
+     "t1": 2.024,
+     "k": false
+    },
+    {
+     "w": "three,",
+     "t0": 2.024,
+     "t1": 2.34,
+     "k": false
+    },
+    {
+     "w": "there's",
+     "t0": 2.57,
+     "t1": 2.842,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.842,
+     "t1": 2.978,
+     "k": false
+    },
+    {
+     "w": "marked",
+     "t0": 2.978,
+     "t1": 3.318,
+     "k": false
+    },
+    {
+     "w": "police",
+     "t0": 3.318,
+     "t1": 3.726,
+     "k": true
+    },
+    {
+     "w": "car.",
+     "t0": 3.726,
+     "t1": 3.93,
+     "k": false
+    },
+    {
+     "w": "And",
+     "t0": 4.32,
+     "t1": 4.535,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 4.535,
+     "t1": 4.678,
+     "k": false
+    },
+    {
+     "w": "saw",
+     "t0": 4.678,
+     "t1": 4.893,
+     "k": false
+    },
+    {
+     "w": "everything.",
+     "t0": 4.893,
+     "t1": 5.395,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 54.55,
+   "dur": 3.375,
+   "say": "Blue lights. Callum's pulled onto the hard shoulder.",
+   "words": [
+    {
+     "w": "Blue",
+     "t0": 0.26,
+     "t1": 0.558,
+     "k": false
+    },
+    {
+     "w": "lights.",
+     "t0": 0.558,
+     "t1": 0.93,
+     "k": false
+    },
+    {
+     "w": "Callum's",
+     "t0": 1.19,
+     "t1": 1.613,
+     "k": false
+    },
+    {
+     "w": "pulled",
+     "t0": 1.613,
+     "t1": 1.896,
+     "k": false
+    },
+    {
+     "w": "onto",
+     "t0": 1.896,
+     "t1": 2.178,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.178,
+     "t1": 2.319,
+     "k": false
+    },
+    {
+     "w": "hard",
+     "t0": 2.319,
+     "t1": 2.602,
+     "k": true
+    },
+    {
+     "w": "shoulder.",
+     "t0": 2.602,
+     "t1": 3.025,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 57.925,
+   "dur": 6.585,
+   "say": "The officer walks up to his window. Callum's first words? Lane one was faster, mate. That's allowed!",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.395,
+     "k": false
+    },
+    {
+     "w": "officer",
+     "t0": 0.395,
+     "t1": 0.734,
+     "k": false
+    },
+    {
+     "w": "walks",
+     "t0": 0.734,
+     "t1": 1.072,
+     "k": false
+    },
+    {
+     "w": "up",
+     "t0": 1.072,
+     "t1": 1.208,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 1.208,
+     "t1": 1.411,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 1.411,
+     "t1": 1.614,
+     "k": false
+    },
+    {
+     "w": "window.",
+     "t0": 1.614,
+     "t1": 2.02,
+     "k": false
+    },
+    {
+     "w": "Callum's",
+     "t0": 2.38,
+     "t1": 2.815,
+     "k": false
+    },
+    {
+     "w": "first",
+     "t0": 2.815,
+     "t1": 3.178,
+     "k": false
+    },
+    {
+     "w": "words?",
+     "t0": 3.178,
+     "t1": 3.54,
+     "k": false
+    },
+    {
+     "w": "Lane",
+     "t0": 3.81,
+     "t1": 4.186,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 4.186,
+     "t1": 4.468,
+     "k": false
+    },
+    {
+     "w": "was",
+     "t0": 4.468,
+     "t1": 4.75,
+     "k": false
+    },
+    {
+     "w": "faster,",
+     "t0": 4.75,
+     "t1": 5.22,
+     "k": true
+    },
+    {
+     "w": "mate.",
+     "t0": 5.46,
+     "t1": 5.416,
+     "k": false
+    },
+    {
+     "w": "That's",
+     "t0": 5.416,
+     "t1": 5.735,
+     "k": false
+    },
+    {
+     "w": "allowed!",
+     "t0": 5.735,
+     "t1": 6.135,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 64.51,
+   "dur": 1.615,
+   "say": "So, who's right?",
+   "words": [
+    {
+     "w": "So,",
+     "t0": 0.26,
+     "t1": 0.504,
+     "k": false
+    },
+    {
+     "w": "who's",
+     "t0": 0.504,
+     "t1": 0.885,
+     "k": false
+    },
+    {
+     "w": "right?",
+     "t0": 0.885,
+     "t1": 1.265,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 66.125,
+   "dur": 8.055,
+   "say": "In a jam, if your lane is moving faster than the lane to your right, that's fine. You can keep going in your lane, and pass them.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 0.26,
+     "t1": 0.408,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 0.408,
+     "t1": 0.555,
+     "k": false
+    },
+    {
+     "w": "jam,",
+     "t0": 0.555,
+     "t1": 0.85,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 1.01,
+     "t1": 1.145,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.145,
+     "t1": 1.347,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 1.347,
+     "t1": 1.616,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 1.616,
+     "t1": 1.75,
+     "k": false
+    },
+    {
+     "w": "moving",
+     "t0": 1.75,
+     "t1": 2.154,
+     "k": false
+    },
+    {
+     "w": "faster",
+     "t0": 2.154,
+     "t1": 2.491,
+     "k": false
+    },
+    {
+     "w": "than",
+     "t0": 2.491,
+     "t1": 2.693,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.693,
+     "t1": 2.828,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 2.828,
+     "t1": 3.097,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 3.097,
+     "t1": 3.299,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 3.299,
+     "t1": 3.501,
+     "k": false
+    },
+    {
+     "w": "right,",
+     "t0": 3.501,
+     "t1": 3.77,
+     "k": false
+    },
+    {
+     "w": "that's",
+     "t0": 4.09,
+     "t1": 4.445,
+     "k": false
+    },
+    {
+     "w": "fine.",
+     "t0": 4.445,
+     "t1": 4.8,
+     "k": true
+    },
+    {
+     "w": "You",
+     "t0": 5.26,
+     "t1": 5.459,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 5.459,
+     "t1": 5.658,
+     "k": false
+    },
+    {
+     "w": "keep",
+     "t0": 5.658,
+     "t1": 5.923,
+     "k": false
+    },
+    {
+     "w": "going",
+     "t0": 5.923,
+     "t1": 6.254,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 6.254,
+     "t1": 6.386,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 6.386,
+     "t1": 6.585,
+     "k": false
+    },
+    {
+     "w": "lane,",
+     "t0": 6.585,
+     "t1": 6.85,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 7.06,
+     "t1": 7.275,
+     "k": false
+    },
+    {
+     "w": "pass",
+     "t0": 7.275,
+     "t1": 7.49,
+     "k": false
+    },
+    {
+     "w": "them.",
+     "t0": 7.49,
+     "t1": 7.705,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 74.18,
+   "dur": 7.465,
+   "say": "But rule two six eight says, do not move to a lane on your left to overtake. And don't weave in and out of lanes.",
+   "words": [
+    {
+     "w": "But",
+     "t0": 0.26,
+     "t1": 0.491,
+     "k": false
+    },
+    {
+     "w": "rule",
+     "t0": 0.491,
+     "t1": 0.799,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 0.799,
+     "t1": 1.03,
+     "k": false
+    },
+    {
+     "w": "six",
+     "t0": 1.03,
+     "t1": 1.338,
+     "k": false
+    },
+    {
+     "w": "eight",
+     "t0": 1.338,
+     "t1": 1.569,
+     "k": false
+    },
+    {
+     "w": "says,",
+     "t0": 1.569,
+     "t1": 1.8,
+     "k": false
+    },
+    {
+     "w": "do",
+     "t0": 2.14,
+     "t1": 2.322,
+     "k": false
+    },
+    {
+     "w": "not",
+     "t0": 2.322,
+     "t1": 2.505,
+     "k": false
+    },
+    {
+     "w": "move",
+     "t0": 2.505,
+     "t1": 2.748,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 2.748,
+     "t1": 2.93,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.93,
+     "t1": 3.052,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 3.052,
+     "t1": 3.295,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 3.295,
+     "t1": 3.416,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 3.416,
+     "t1": 3.598,
+     "k": false
+    },
+    {
+     "w": "left",
+     "t0": 3.598,
+     "t1": 3.842,
+     "k": true
+    },
+    {
+     "w": "to",
+     "t0": 3.842,
+     "t1": 4.024,
+     "k": false
+    },
+    {
+     "w": "overtake.",
+     "t0": 4.024,
+     "t1": 4.51,
+     "k": false
+    },
+    {
+     "w": "And",
+     "t0": 5.07,
+     "t1": 5.297,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 5.297,
+     "t1": 5.676,
+     "k": false
+    },
+    {
+     "w": "weave",
+     "t0": 5.676,
+     "t1": 5.979,
+     "k": true
+    },
+    {
+     "w": "in",
+     "t0": 5.979,
+     "t1": 6.13,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 6.13,
+     "t1": 6.358,
+     "k": false
+    },
+    {
+     "w": "out",
+     "t0": 6.358,
+     "t1": 6.585,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 6.585,
+     "t1": 6.736,
+     "k": false
+    },
+    {
+     "w": "lanes.",
+     "t0": 6.736,
+     "t1": 7.115,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 81.645,
+   "dur": 9.185,
+   "say": "Callum swapped left to get past, then cut in front of a lorry. That can be careless driving. A hundred pound fine and three points, or court.",
+   "words": [
+    {
+     "w": "Callum",
+     "t0": 0.26,
+     "t1": 0.608,
+     "k": false
+    },
+    {
+     "w": "swapped",
+     "t0": 0.608,
+     "t1": 0.956,
+     "k": false
+    },
+    {
+     "w": "left",
+     "t0": 0.956,
+     "t1": 1.234,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 1.234,
+     "t1": 1.443,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 1.443,
+     "t1": 1.652,
+     "k": false
+    },
+    {
+     "w": "past,",
+     "t0": 1.652,
+     "t1": 1.93,
+     "k": false
+    },
+    {
+     "w": "then",
+     "t0": 2.25,
+     "t1": 2.453,
+     "k": false
+    },
+    {
+     "w": "cut",
+     "t0": 2.453,
+     "t1": 2.656,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 2.656,
+     "t1": 2.791,
+     "k": false
+    },
+    {
+     "w": "front",
+     "t0": 2.791,
+     "t1": 3.129,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 3.129,
+     "t1": 3.264,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.264,
+     "t1": 3.4,
+     "k": false
+    },
+    {
+     "w": "lorry.",
+     "t0": 3.4,
+     "t1": 3.67,
+     "k": false
+    },
+    {
+     "w": "That",
+     "t0": 4.08,
+     "t1": 4.274,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 4.274,
+     "t1": 4.467,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 4.467,
+     "t1": 4.661,
+     "k": false
+    },
+    {
+     "w": "careless",
+     "t0": 4.661,
+     "t1": 5.048,
+     "k": true
+    },
+    {
+     "w": "driving.",
+     "t0": 5.048,
+     "t1": 5.5,
+     "k": true
+    },
+    {
+     "w": "A",
+     "t0": 5.87,
+     "t1": 6.018,
+     "k": false
+    },
+    {
+     "w": "hundred",
+     "t0": 6.018,
+     "t1": 6.535,
+     "k": false
+    },
+    {
+     "w": "pound",
+     "t0": 6.535,
+     "t1": 6.904,
+     "k": false
+    },
+    {
+     "w": "fine",
+     "t0": 6.904,
+     "t1": 7.2,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 7.2,
+     "t1": 7.421,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 7.421,
+     "t1": 7.717,
+     "k": false
+    },
+    {
+     "w": "points,",
+     "t0": 7.717,
+     "t1": 8.16,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 8.32,
+     "t1": 8.492,
+     "k": false
+    },
+    {
+     "w": "court.",
+     "t0": 8.492,
+     "t1": 8.835,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 90.83,
+   "dur": 4.795,
+   "say": "And what did he save? Five car lengths. In a jam that's going nowhere.",
+   "words": [
+    {
+     "w": "And",
+     "t0": 0.26,
+     "t1": 0.425,
+     "k": false
+    },
+    {
+     "w": "what",
+     "t0": 0.425,
+     "t1": 0.59,
+     "k": false
+    },
+    {
+     "w": "did",
+     "t0": 0.59,
+     "t1": 0.755,
+     "k": false
+    },
+    {
+     "w": "he",
+     "t0": 0.755,
+     "t1": 0.92,
+     "k": false
+    },
+    {
+     "w": "save?",
+     "t0": 0.92,
+     "t1": 1.14,
+     "k": false
+    },
+    {
+     "w": "Five",
+     "t0": 1.46,
+     "t1": 1.81,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 1.81,
+     "t1": 2.073,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 2.073,
+     "t1": 2.51,
+     "k": false
+    },
+    {
+     "w": "In",
+     "t0": 2.79,
+     "t1": 2.934,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.934,
+     "t1": 3.078,
+     "k": false
+    },
+    {
+     "w": "jam",
+     "t0": 3.078,
+     "t1": 3.366,
+     "k": false
+    },
+    {
+     "w": "that's",
+     "t0": 3.366,
+     "t1": 3.653,
+     "k": false
+    },
+    {
+     "w": "going",
+     "t0": 3.653,
+     "t1": 4.013,
+     "k": false
+    },
+    {
+     "w": "nowhere.",
+     "t0": 4.013,
+     "t1": 4.445,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 95.625,
+   "dur": 5.815,
+   "say": "Gary stayed in his lane. Callum, guilty. Fair, or harsh? Follow for case eight.",
+   "words": [
+    {
+     "w": "Gary",
+     "t0": 0.26,
+     "t1": 0.529,
+     "k": false
+    },
+    {
+     "w": "stayed",
+     "t0": 0.529,
+     "t1": 0.865,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 0.865,
+     "t1": 0.999,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 0.999,
+     "t1": 1.201,
+     "k": false
+    },
+    {
+     "w": "lane.",
+     "t0": 1.201,
+     "t1": 1.47,
+     "k": false
+    },
+    {
+     "w": "Callum,",
+     "t0": 1.76,
+     "t1": 2.64,
+     "k": false
+    },
+    {
+     "w": "guilty.",
+     "t0": 2.82,
+     "t1": 2.9,
+     "k": true
+    },
+    {
+     "w": "Fair,",
+     "t0": 2.9,
+     "t1": 3.76,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 4.1,
+     "t1": 3.989,
+     "k": false
+    },
+    {
+     "w": "harsh?",
+     "t0": 3.989,
+     "t1": 3.768,
+     "k": false
+    },
+    {
+     "w": "Follow",
+     "t0": 3.768,
+     "t1": 4.234,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 4.234,
+     "t1": 4.513,
+     "k": false
+    },
+    {
+     "w": "case",
+     "t0": 4.513,
+     "t1": 4.886,
+     "k": false
+    },
+    {
+     "w": "eight.",
+     "t0": 4.886,
+     "t1": 5.165,
+     "k": false
+    }
+   ]
+  }
+ ]
+}

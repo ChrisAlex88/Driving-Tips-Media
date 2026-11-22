@@ -799,3 +799,28 @@ export function fullBeam(car, zf = 2.25, y = 0.78, w = 0.58) {
   const s = []; for (const sx of [-1, 1]) { const g = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowMat().map, color: 0xf2f6ff, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); g.scale.set(2.6, 2.6, 1); g.position.set(sx * w, y, zf); car.g.add(g); s.push(g); }
   return (on) => { s.forEach(g => g.visible = on); car.head.emissiveIntensity = on ? 4 : 0.2; };
 }
+
+// ================================================================ v7: single-deck bus/coach (front at +z)
+export class Bus {
+  constructor(col = '#e9ecef', stripe = '#1f4e8c', o = {}) {
+    const g = this.g = new THREE.Group(); scene.add(g);
+    const body = paint(col), dark = mat('#0e1116', { r: .15, m: .4 }), trim = mat('#2a2d32', { r: .5 });
+    sbox(2.55, 3.0, 12.0, 0.22, body, V(0, 1.85, 0), g);
+    for (const sx of [-1, 1]) { box(0.02, 0.8, 10.6, dark, V(sx * 1.285, 2.3, -0.2), g, { cast: false }); box(0.02, 0.3, 11.6, mat(stripe, { r: .5 }), V(sx * 1.285, 1.2, 0), g, { cast: false }); }
+    box(2.3, 1.3, 0.02, dark, V(0, 2.2, 6.01), g, { cast: false }); box(2.1, 0.8, 0.02, dark, V(0, 2.35, -6.01), g, { cast: false });
+    const dt = canvasTex(256, 48, (c, w, h) => { c.fillStyle = '#111'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffb000'; c.font = '700 30px "Inter Display",sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(o.dest || 'X42 CITY', w / 2, h / 2 + 2); });
+    const d = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.3), new THREE.MeshStandardMaterial({ map: dt, emissiveMap: dt, emissive: 0xffffff, emissiveIntensity: .6 })); d.position.set(0, 3.05, 6.02); g.add(d);
+    sbox(2.6, 0.3, 0.25, 0.1, trim, V(0, 0.55, 6.0), g); sbox(2.6, 0.3, 0.25, 0.1, trim, V(0, 0.55, -6.0), g);
+    this.tail = mat('#c4121f', { e: 0xff1020, ei: 0.25, r: .3, unique: true }); for (const sx of [-1, 1]) box(0.16, 0.5, 0.05, this.tail, V(sx * 1.05, 1.1, -6.03), g, { cast: false });
+    for (const sx of [-1, 1]) sbox(0.32, 0.18, 0.05, 0.04, mat('#f4f6ff', { e: 0xffffff, ei: 0.2 }), V(sx * 0.9, 0.95, 6.03), g, { cast: false });
+    const pr = new THREE.Mesh(new THREE.PlaneGeometry(0.52, 0.13), new THREE.MeshStandardMaterial({ map: plateTex(o.plate || 'BU15 SXX', '#f5c518') })); pr.position.set(0, 0.8, -6.06); pr.rotation.y = Math.PI; g.add(pr);
+    this.wheels = []; const tyre = mat('#141414', { r: .9 }), rim = mat('#9aa1ab', { r: .3, m: .7 });
+    for (const z of [4.2, -3.6]) for (const sx of [-1, 1]) { const wg = new THREE.Group(); wg.position.set(sx * 1.05, 0.5, z); g.add(wg); cyl(0.5, 0.5, 0.32, tyre, V(0, 0, 0), wg, { rot: [0, 0, Math.PI / 2], seg: 24 });
+      const hub = new THREE.Group(); hub.position.x = sx * 0.17; wg.add(hub); cyl(0.3, 0.3, 0.02, rim, V(0, 0, 0), hub, { rot: [0, 0, Math.PI / 2], seg: 16 }); box(0.03, 0.5, 0.06, mat('#7d848e'), V(sx * 0.012, 0, 0), hub); this.wheels.push(hub); }
+    this.x = 0; this.z = 0; this.h = 0; this.dist = 0;
+  }
+  set(x, z, h) { this.dist += Math.hypot(x - this.x, z - this.z); return this.place(x, z, h); }
+  place(x, z, h, dist) { this.x = x; this.z = z; this.h = h; this.dist = dist ?? this.dist; this.g.position.set(x, 0, z); this.g.rotation.y = h; for (const w of this.wheels) w.rotation.x = this.dist / 0.5; return this; }
+  brake(on) { this.tail.emissiveIntensity = on ? 2.6 : 0.25; }
+  world(lx, ly, lz) { return this.g.localToWorld(V(lx, ly, lz)); }
+}

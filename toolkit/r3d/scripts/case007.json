@@ -1,0 +1,92 @@
+[
+ {
+  "say": "Can you overtake on the left on a motorway? This red hatchback *thinks* so. Watch.",
+  "lead": 0.1,
+  "hold": 0.4
+ },
+ {
+  "say": "Case seven. The *jam.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Motorway. Proper jam. All three lanes *crawling.* Gary's in lane two, behind a lorry. Patient.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Then there's Callum. Red hatchback. Stuck behind the same lorry, and he is *not* having it.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Lane one is moving a bit *quicker.* So Callum swings left, into lane one.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "He flies up the *inside,* past five cars.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Then lane one slows down behind a *bus.* So Callum yanks it right, back into lane two. Straight into a *tiny* gap, in front of a lorry.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "The lorry slams on its brakes. *One* *metre* from his bumper.",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Callum gives a little wave. Sorry! Then sits there, five cars ahead of Gary, looking very *pleased* with himself.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "But three cars back, in lane three, there's a marked *police* car. And it saw everything.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Blue lights. Callum's pulled onto the *hard* *shoulder.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "The officer walks up to his window. Callum's first words? Lane one was *faster,* mate. That's allowed!",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "So, who's *right?*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "In a jam, if your lane is moving faster than the lane to your right, that's *fine.* You can keep going in your lane, and pass them.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "But rule two six eight says, do not move to a lane on your *left* to overtake. And don't *weave* in and out of lanes.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Callum swapped left to get past, then cut in front of a lorry. That can be *careless* *driving.* A hundred pound fine and three points, or court.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "And what did he save? Five car lengths. In a jam that's going *nowhere.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Gary stayed in his lane. Callum, *guilty.* Fair, or harsh? Follow for case eight.",
+  "lead": 0.2,
+  "hold": 0.6
+ }
+]
