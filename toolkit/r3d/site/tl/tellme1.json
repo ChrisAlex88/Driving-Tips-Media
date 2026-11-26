@@ -1,0 +1,2050 @@
+{
+ "total": 106.685,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 7.785,
+   "say": "Before you even start driving, the examiner asks you a tell me question. There are fourteen of them. Here are the first seven.",
+   "words": [
+    {
+     "w": "Before",
+     "t0": 0.16,
+     "t1": 0.46,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.46,
+     "t1": 0.64,
+     "k": false
+    },
+    {
+     "w": "even",
+     "t0": 0.64,
+     "t1": 0.94,
+     "k": false
+    },
+    {
+     "w": "start",
+     "t0": 0.94,
+     "t1": 1.24,
+     "k": false
+    },
+    {
+     "w": "driving,",
+     "t0": 1.24,
+     "t1": 1.66,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.9,
+     "t1": 2.024,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 2.024,
+     "t1": 2.518,
+     "k": false
+    },
+    {
+     "w": "asks",
+     "t0": 2.518,
+     "t1": 2.765,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.765,
+     "t1": 2.951,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.951,
+     "t1": 3.075,
+     "k": false
+    },
+    {
+     "w": "tell",
+     "t0": 3.075,
+     "t1": 3.26,
+     "k": true
+    },
+    {
+     "w": "me",
+     "t0": 3.26,
+     "t1": 3.445,
+     "k": false
+    },
+    {
+     "w": "question.",
+     "t0": 3.445,
+     "t1": 3.94,
+     "k": false
+    },
+    {
+     "w": "There",
+     "t0": 4.34,
+     "t1": 4.562,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 4.562,
+     "t1": 4.711,
+     "k": false
+    },
+    {
+     "w": "fourteen",
+     "t0": 4.711,
+     "t1": 5.229,
+     "k": true
+    },
+    {
+     "w": "of",
+     "t0": 5.229,
+     "t1": 5.378,
+     "k": false
+    },
+    {
+     "w": "them.",
+     "t0": 5.378,
+     "t1": 5.6,
+     "k": false
+    },
+    {
+     "w": "Here",
+     "t0": 6.02,
+     "t1": 6.261,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 6.261,
+     "t1": 6.421,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.421,
+     "t1": 6.582,
+     "k": false
+    },
+    {
+     "w": "first",
+     "t0": 6.582,
+     "t1": 6.984,
+     "k": false
+    },
+    {
+     "w": "seven.",
+     "t0": 6.984,
+     "t1": 7.385,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 7.785,
+   "dur": 4.615,
+   "say": "Tell me one. How would you check the brakes are working before starting a journey?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.453,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.453,
+     "t1": 0.647,
+     "k": false
+    },
+    {
+     "w": "one.",
+     "t0": 0.647,
+     "t1": 0.84,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.15,
+     "t1": 1.341,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.341,
+     "t1": 1.531,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.531,
+     "t1": 1.722,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 1.722,
+     "t1": 1.976,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.976,
+     "t1": 2.104,
+     "k": false
+    },
+    {
+     "w": "brakes",
+     "t0": 2.104,
+     "t1": 2.485,
+     "k": true
+    },
+    {
+     "w": "are",
+     "t0": 2.485,
+     "t1": 2.612,
+     "k": false
+    },
+    {
+     "w": "working",
+     "t0": 2.612,
+     "t1": 2.994,
+     "k": false
+    },
+    {
+     "w": "before",
+     "t0": 2.994,
+     "t1": 3.311,
+     "k": false
+    },
+    {
+     "w": "starting",
+     "t0": 3.311,
+     "t1": 3.756,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.756,
+     "t1": 3.884,
+     "k": false
+    },
+    {
+     "w": "journey?",
+     "t0": 3.884,
+     "t1": 4.265,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 12.4,
+   "dur": 6.685,
+   "say": "Brakes shouldn't feel spongy or slack. Test them as you set off. And the car shouldn't pull to one side.",
+   "words": [
+    {
+     "w": "Brakes",
+     "t0": 0.26,
+     "t1": 0.649,
+     "k": false
+    },
+    {
+     "w": "shouldn't",
+     "t0": 0.649,
+     "t1": 1.038,
+     "k": false
+    },
+    {
+     "w": "feel",
+     "t0": 1.038,
+     "t1": 1.297,
+     "k": false
+    },
+    {
+     "w": "spongy",
+     "t0": 1.297,
+     "t1": 1.751,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 1.751,
+     "t1": 1.881,
+     "k": false
+    },
+    {
+     "w": "slack.",
+     "t0": 1.881,
+     "t1": 2.14,
+     "k": false
+    },
+    {
+     "w": "Test",
+     "t0": 2.58,
+     "t1": 2.881,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 2.881,
+     "t1": 3.107,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 3.107,
+     "t1": 3.258,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 3.258,
+     "t1": 3.484,
+     "k": false
+    },
+    {
+     "w": "set",
+     "t0": 3.484,
+     "t1": 3.709,
+     "k": true
+    },
+    {
+     "w": "off.",
+     "t0": 3.709,
+     "t1": 3.86,
+     "k": false
+    },
+    {
+     "w": "And",
+     "t0": 4.32,
+     "t1": 4.533,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.533,
+     "t1": 4.675,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 4.675,
+     "t1": 4.887,
+     "k": false
+    },
+    {
+     "w": "shouldn't",
+     "t0": 4.887,
+     "t1": 5.313,
+     "k": false
+    },
+    {
+     "w": "pull",
+     "t0": 5.313,
+     "t1": 5.526,
+     "k": true
+    },
+    {
+     "w": "to",
+     "t0": 5.526,
+     "t1": 5.739,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 5.739,
+     "t1": 5.951,
+     "k": false
+    },
+    {
+     "w": "side.",
+     "t0": 5.951,
+     "t1": 6.235,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 19.085,
+   "dur": 5.555,
+   "say": "Tell me two. Where would you find the recommended tyre pressures, and how should they be checked?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.5,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.5,
+     "t1": 0.74,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 0.74,
+     "t1": 0.98,
+     "k": true
+    },
+    {
+     "w": "Where",
+     "t0": 1.27,
+     "t1": 1.457,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.457,
+     "t1": 1.643,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.643,
+     "t1": 1.83,
+     "k": false
+    },
+    {
+     "w": "find",
+     "t0": 1.83,
+     "t1": 2.141,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.141,
+     "t1": 2.266,
+     "k": false
+    },
+    {
+     "w": "recommended",
+     "t0": 2.266,
+     "t1": 2.888,
+     "k": false
+    },
+    {
+     "w": "tyre",
+     "t0": 2.888,
+     "t1": 3.137,
+     "k": false
+    },
+    {
+     "w": "pressures,",
+     "t0": 3.137,
+     "t1": 3.51,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 3.85,
+     "t1": 4.053,
+     "k": false
+    },
+    {
+     "w": "how",
+     "t0": 4.053,
+     "t1": 4.256,
+     "k": false
+    },
+    {
+     "w": "should",
+     "t0": 4.256,
+     "t1": 4.46,
+     "k": false
+    },
+    {
+     "w": "they",
+     "t0": 4.46,
+     "t1": 4.663,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 4.663,
+     "t1": 4.866,
+     "k": false
+    },
+    {
+     "w": "checked?",
+     "t0": 4.866,
+     "t1": 5.205,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 24.64,
+   "dur": 10.145,
+   "say": "In the manufacturer's guide. Use a reliable pressure gauge. Check and adjust them when the tyres are cold. And don't forget the spare, and the valve caps.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 0.26,
+     "t1": 0.387,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.387,
+     "t1": 0.514,
+     "k": false
+    },
+    {
+     "w": "manufacturer's",
+     "t0": 0.514,
+     "t1": 1.466,
+     "k": false
+    },
+    {
+     "w": "guide.",
+     "t0": 1.466,
+     "t1": 1.72,
+     "k": true
+    },
+    {
+     "w": "Use",
+     "t0": 2.08,
+     "t1": 2.45,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.45,
+     "t1": 2.634,
+     "k": false
+    },
+    {
+     "w": "reliable",
+     "t0": 2.634,
+     "t1": 3.466,
+     "k": false
+    },
+    {
+     "w": "pressure",
+     "t0": 3.466,
+     "t1": 3.928,
+     "k": false
+    },
+    {
+     "w": "gauge.",
+     "t0": 3.928,
+     "t1": 4.39,
+     "k": true
+    },
+    {
+     "w": "Check",
+     "t0": 4.63,
+     "t1": 4.888,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 4.888,
+     "t1": 5.082,
+     "k": false
+    },
+    {
+     "w": "adjust",
+     "t0": 5.082,
+     "t1": 5.469,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 5.469,
+     "t1": 5.663,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 5.663,
+     "t1": 5.856,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 5.856,
+     "t1": 5.985,
+     "k": false
+    },
+    {
+     "w": "tyres",
+     "t0": 5.985,
+     "t1": 6.308,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 6.308,
+     "t1": 6.437,
+     "k": false
+    },
+    {
+     "w": "cold.",
+     "t0": 6.437,
+     "t1": 6.76,
+     "k": true
+    },
+    {
+     "w": "And",
+     "t0": 7.19,
+     "t1": 7.387,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 7.387,
+     "t1": 7.716,
+     "k": false
+    },
+    {
+     "w": "forget",
+     "t0": 7.716,
+     "t1": 8.045,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 8.045,
+     "t1": 8.177,
+     "k": false
+    },
+    {
+     "w": "spare,",
+     "t0": 8.177,
+     "t1": 8.44,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 8.66,
+     "t1": 8.899,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 8.899,
+     "t1": 9.058,
+     "k": false
+    },
+    {
+     "w": "valve",
+     "t0": 9.058,
+     "t1": 9.377,
+     "k": false
+    },
+    {
+     "w": "caps.",
+     "t0": 9.377,
+     "t1": 9.695,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 34.785,
+   "dur": 4.845,
+   "say": "Tell me three. How do you make sure the head restraint is correctly adjusted?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.467,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.467,
+     "t1": 0.674,
+     "k": false
+    },
+    {
+     "w": "three.",
+     "t0": 0.674,
+     "t1": 0.95,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.23,
+     "t1": 1.434,
+     "k": false
+    },
+    {
+     "w": "do",
+     "t0": 1.434,
+     "t1": 1.638,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.638,
+     "t1": 1.842,
+     "k": false
+    },
+    {
+     "w": "make",
+     "t0": 1.842,
+     "t1": 2.114,
+     "k": false
+    },
+    {
+     "w": "sure",
+     "t0": 2.114,
+     "t1": 2.318,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.318,
+     "t1": 2.454,
+     "k": false
+    },
+    {
+     "w": "head",
+     "t0": 2.454,
+     "t1": 2.658,
+     "k": false
+    },
+    {
+     "w": "restraint",
+     "t0": 2.658,
+     "t1": 3.271,
+     "k": true
+    },
+    {
+     "w": "is",
+     "t0": 3.271,
+     "t1": 3.407,
+     "k": false
+    },
+    {
+     "w": "correctly",
+     "t0": 3.407,
+     "t1": 3.951,
+     "k": false
+    },
+    {
+     "w": "adjusted?",
+     "t0": 3.951,
+     "t1": 4.495,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 39.63,
+   "dur": 8.505,
+   "say": "The rigid part should be at least as high as your eyes, or the top of your ears. And as close to the back of your head as is comfortable.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.407,
+     "k": false
+    },
+    {
+     "w": "rigid",
+     "t0": 0.407,
+     "t1": 0.847,
+     "k": false
+    },
+    {
+     "w": "part",
+     "t0": 0.847,
+     "t1": 1.141,
+     "k": false
+    },
+    {
+     "w": "should",
+     "t0": 1.141,
+     "t1": 1.361,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 1.361,
+     "t1": 1.582,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 1.582,
+     "t1": 1.728,
+     "k": false
+    },
+    {
+     "w": "least",
+     "t0": 1.728,
+     "t1": 2.096,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 2.096,
+     "t1": 2.242,
+     "k": false
+    },
+    {
+     "w": "high",
+     "t0": 2.242,
+     "t1": 2.463,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 2.463,
+     "t1": 2.609,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 2.609,
+     "t1": 2.83,
+     "k": false
+    },
+    {
+     "w": "eyes,",
+     "t0": 2.83,
+     "t1": 3.05,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 3.35,
+     "t1": 3.539,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.539,
+     "t1": 3.729,
+     "k": false
+    },
+    {
+     "w": "top",
+     "t0": 3.729,
+     "t1": 4.013,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 4.013,
+     "t1": 4.202,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 4.202,
+     "t1": 4.486,
+     "k": false
+    },
+    {
+     "w": "ears.",
+     "t0": 4.486,
+     "t1": 4.77,
+     "k": true
+    },
+    {
+     "w": "And",
+     "t0": 5.28,
+     "t1": 5.493,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 5.493,
+     "t1": 5.636,
+     "k": false
+    },
+    {
+     "w": "close",
+     "t0": 5.636,
+     "t1": 5.992,
+     "k": true
+    },
+    {
+     "w": "to",
+     "t0": 5.992,
+     "t1": 6.205,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.205,
+     "t1": 6.347,
+     "k": false
+    },
+    {
+     "w": "back",
+     "t0": 6.347,
+     "t1": 6.561,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 6.561,
+     "t1": 6.703,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 6.703,
+     "t1": 6.917,
+     "k": false
+    },
+    {
+     "w": "head",
+     "t0": 6.917,
+     "t1": 7.13,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 7.13,
+     "t1": 7.272,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 7.272,
+     "t1": 7.415,
+     "k": false
+    },
+    {
+     "w": "comfortable.",
+     "t0": 7.415,
+     "t1": 8.055,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 48.135,
+   "dur": 5.105,
+   "say": "Tell me four. How would you check the tyres have enough tread, and are safe to use?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.487,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.487,
+     "t1": 0.713,
+     "k": false
+    },
+    {
+     "w": "four.",
+     "t0": 0.713,
+     "t1": 0.94,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.23,
+     "t1": 1.436,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.436,
+     "t1": 1.642,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.642,
+     "t1": 1.848,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 1.848,
+     "t1": 2.123,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.123,
+     "t1": 2.261,
+     "k": false
+    },
+    {
+     "w": "tyres",
+     "t0": 2.261,
+     "t1": 2.604,
+     "k": true
+    },
+    {
+     "w": "have",
+     "t0": 2.604,
+     "t1": 2.81,
+     "k": false
+    },
+    {
+     "w": "enough",
+     "t0": 2.81,
+     "t1": 3.085,
+     "k": false
+    },
+    {
+     "w": "tread,",
+     "t0": 3.085,
+     "t1": 3.36,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.66,
+     "t1": 3.865,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 3.865,
+     "t1": 4.002,
+     "k": false
+    },
+    {
+     "w": "safe",
+     "t0": 4.002,
+     "t1": 4.276,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 4.276,
+     "t1": 4.481,
+     "k": false
+    },
+    {
+     "w": "use?",
+     "t0": 4.481,
+     "t1": 4.755,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 53.24,
+   "dur": 9.185,
+   "say": "No cuts or bulges. At least one point six millimetres of tread, across the central three quarters of the tyre, and all the way round.",
+   "words": [
+    {
+     "w": "No",
+     "t0": 0.26,
+     "t1": 0.541,
+     "k": false
+    },
+    {
+     "w": "cuts",
+     "t0": 0.541,
+     "t1": 0.916,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 0.916,
+     "t1": 1.104,
+     "k": false
+    },
+    {
+     "w": "bulges.",
+     "t0": 1.104,
+     "t1": 1.76,
+     "k": false
+    },
+    {
+     "w": "At",
+     "t0": 2.18,
+     "t1": 2.323,
+     "k": false
+    },
+    {
+     "w": "least",
+     "t0": 2.323,
+     "t1": 2.68,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 2.68,
+     "t1": 2.894,
+     "k": false
+    },
+    {
+     "w": "point",
+     "t0": 2.894,
+     "t1": 3.251,
+     "k": false
+    },
+    {
+     "w": "six",
+     "t0": 3.251,
+     "t1": 3.537,
+     "k": false
+    },
+    {
+     "w": "millimetres",
+     "t0": 3.537,
+     "t1": 4.251,
+     "k": true
+    },
+    {
+     "w": "of",
+     "t0": 4.251,
+     "t1": 4.394,
+     "k": false
+    },
+    {
+     "w": "tread,",
+     "t0": 4.394,
+     "t1": 4.68,
+     "k": false
+    },
+    {
+     "w": "across",
+     "t0": 5.01,
+     "t1": 5.362,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 5.362,
+     "t1": 5.502,
+     "k": false
+    },
+    {
+     "w": "central",
+     "t0": 5.502,
+     "t1": 5.994,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 5.994,
+     "t1": 6.275,
+     "k": false
+    },
+    {
+     "w": "quarters",
+     "t0": 6.275,
+     "t1": 6.768,
+     "k": true
+    },
+    {
+     "w": "of",
+     "t0": 6.768,
+     "t1": 6.908,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.908,
+     "t1": 7.049,
+     "k": false
+    },
+    {
+     "w": "tyre,",
+     "t0": 7.049,
+     "t1": 7.33,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 7.66,
+     "t1": 7.862,
+     "k": false
+    },
+    {
+     "w": "all",
+     "t0": 7.862,
+     "t1": 8.063,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 8.063,
+     "t1": 8.197,
+     "k": false
+    },
+    {
+     "w": "way",
+     "t0": 8.197,
+     "t1": 8.399,
+     "k": false
+    },
+    {
+     "w": "round.",
+     "t0": 8.399,
+     "t1": 8.735,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 62.425,
+   "dur": 4.335,
+   "say": "Tell me five. How would you check the headlights and tail lights are working?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.473,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.473,
+     "t1": 0.686,
+     "k": false
+    },
+    {
+     "w": "five.",
+     "t0": 0.686,
+     "t1": 0.97,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.3,
+     "t1": 1.487,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.487,
+     "t1": 1.675,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.675,
+     "t1": 1.862,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 1.862,
+     "t1": 2.112,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.112,
+     "t1": 2.237,
+     "k": false
+    },
+    {
+     "w": "headlights",
+     "t0": 2.237,
+     "t1": 2.736,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 2.736,
+     "t1": 2.923,
+     "k": false
+    },
+    {
+     "w": "tail",
+     "t0": 2.923,
+     "t1": 3.173,
+     "k": false
+    },
+    {
+     "w": "lights",
+     "t0": 3.173,
+     "t1": 3.485,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 3.485,
+     "t1": 3.61,
+     "k": false
+    },
+    {
+     "w": "working?",
+     "t0": 3.61,
+     "t1": 3.985,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 66.76,
+   "dur": 5.815,
+   "say": "Turn on the switch. Turn on the ignition if you need to. Then walk round the car and look.",
+   "words": [
+    {
+     "w": "Turn",
+     "t0": 0.26,
+     "t1": 0.571,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 0.571,
+     "t1": 0.726,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.726,
+     "t1": 0.882,
+     "k": false
+    },
+    {
+     "w": "switch.",
+     "t0": 0.882,
+     "t1": 1.27,
+     "k": true
+    },
+    {
+     "w": "Turn",
+     "t0": 1.56,
+     "t1": 1.846,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.846,
+     "t1": 1.989,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.989,
+     "t1": 2.132,
+     "k": false
+    },
+    {
+     "w": "ignition",
+     "t0": 2.132,
+     "t1": 2.632,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 2.632,
+     "t1": 2.775,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.775,
+     "t1": 2.99,
+     "k": false
+    },
+    {
+     "w": "need",
+     "t0": 2.99,
+     "t1": 3.276,
+     "k": false
+    },
+    {
+     "w": "to.",
+     "t0": 3.276,
+     "t1": 3.49,
+     "k": false
+    },
+    {
+     "w": "Then",
+     "t0": 3.85,
+     "t1": 4.048,
+     "k": false
+    },
+    {
+     "w": "walk",
+     "t0": 4.048,
+     "t1": 4.311,
+     "k": true
+    },
+    {
+     "w": "round",
+     "t0": 4.311,
+     "t1": 4.64,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.64,
+     "t1": 4.772,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 4.772,
+     "t1": 4.97,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 4.97,
+     "t1": 5.167,
+     "k": false
+    },
+    {
+     "w": "look.",
+     "t0": 5.167,
+     "t1": 5.365,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 72.575,
+   "dur": 4.765,
+   "say": "Tell me six. How would you know if there was a problem with the anti-lock brakes?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.476,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.476,
+     "t1": 0.692,
+     "k": false
+    },
+    {
+     "w": "six.",
+     "t0": 0.692,
+     "t1": 0.98,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.32,
+     "t1": 1.518,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.518,
+     "t1": 1.715,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.715,
+     "t1": 1.913,
+     "k": false
+    },
+    {
+     "w": "know",
+     "t0": 1.913,
+     "t1": 2.11,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 2.11,
+     "t1": 2.242,
+     "k": false
+    },
+    {
+     "w": "there",
+     "t0": 2.242,
+     "t1": 2.439,
+     "k": false
+    },
+    {
+     "w": "was",
+     "t0": 2.439,
+     "t1": 2.637,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.637,
+     "t1": 2.769,
+     "k": false
+    },
+    {
+     "w": "problem",
+     "t0": 2.769,
+     "t1": 3.23,
+     "k": false
+    },
+    {
+     "w": "with",
+     "t0": 3.23,
+     "t1": 3.427,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.427,
+     "t1": 3.559,
+     "k": false
+    },
+    {
+     "w": "anti-lock",
+     "t0": 3.559,
+     "t1": 4.02,
+     "k": false
+    },
+    {
+     "w": "brakes?",
+     "t0": 4.02,
+     "t1": 4.415,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 77.34,
+   "dur": 6.345,
+   "say": "A warning light comes on, on the dashboard, if there's a fault with the anti-lock braking system.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 0.26,
+     "t1": 0.421,
+     "k": false
+    },
+    {
+     "w": "warning",
+     "t0": 0.421,
+     "t1": 0.904,
+     "k": true
+    },
+    {
+     "w": "light",
+     "t0": 0.904,
+     "t1": 1.227,
+     "k": false
+    },
+    {
+     "w": "comes",
+     "t0": 1.227,
+     "t1": 1.549,
+     "k": false
+    },
+    {
+     "w": "on,",
+     "t0": 1.549,
+     "t1": 1.71,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.99,
+     "t1": 2.141,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.141,
+     "t1": 2.292,
+     "k": false
+    },
+    {
+     "w": "dashboard,",
+     "t0": 2.292,
+     "t1": 2.82,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 3.16,
+     "t1": 3.308,
+     "k": false
+    },
+    {
+     "w": "there's",
+     "t0": 3.308,
+     "t1": 3.604,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.604,
+     "t1": 3.751,
+     "k": false
+    },
+    {
+     "w": "fault",
+     "t0": 3.751,
+     "t1": 4.047,
+     "k": false
+    },
+    {
+     "w": "with",
+     "t0": 4.047,
+     "t1": 4.269,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.269,
+     "t1": 4.417,
+     "k": false
+    },
+    {
+     "w": "anti-lock",
+     "t0": 4.417,
+     "t1": 4.934,
+     "k": false
+    },
+    {
+     "w": "braking",
+     "t0": 4.934,
+     "t1": 5.451,
+     "k": false
+    },
+    {
+     "w": "system.",
+     "t0": 5.451,
+     "t1": 5.895,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 83.685,
+   "dur": 3.755,
+   "say": "Tell me seven. How would you check the indicators are working?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.465,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.465,
+     "t1": 0.669,
+     "k": false
+    },
+    {
+     "w": "seven.",
+     "t0": 0.669,
+     "t1": 1.01,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.3,
+     "t1": 1.491,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.491,
+     "t1": 1.683,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.683,
+     "t1": 1.874,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 1.874,
+     "t1": 2.129,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.129,
+     "t1": 2.257,
+     "k": false
+    },
+    {
+     "w": "indicators",
+     "t0": 2.257,
+     "t1": 2.895,
+     "k": true
+    },
+    {
+     "w": "are",
+     "t0": 2.895,
+     "t1": 3.022,
+     "k": false
+    },
+    {
+     "w": "working?",
+     "t0": 3.022,
+     "t1": 3.405,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 87.44,
+   "dur": 5.655,
+   "say": "Same as the lights. Turn on the switch, ignition on if needed, and walk round the car.",
+   "words": [
+    {
+     "w": "Same",
+     "t0": 0.26,
+     "t1": 0.555,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 0.555,
+     "t1": 0.703,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.703,
+     "t1": 0.851,
+     "k": false
+    },
+    {
+     "w": "lights.",
+     "t0": 0.851,
+     "t1": 1.22,
+     "k": false
+    },
+    {
+     "w": "Turn",
+     "t0": 1.55,
+     "t1": 1.852,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.852,
+     "t1": 2.002,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.002,
+     "t1": 2.153,
+     "k": false
+    },
+    {
+     "w": "switch,",
+     "t0": 2.153,
+     "t1": 2.53,
+     "k": true
+    },
+    {
+     "w": "ignition",
+     "t0": 2.77,
+     "t1": 3.239,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 3.239,
+     "t1": 3.374,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 3.374,
+     "t1": 3.508,
+     "k": false
+    },
+    {
+     "w": "needed,",
+     "t0": 3.508,
+     "t1": 3.91,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 4.08,
+     "t1": 4.279,
+     "k": false
+    },
+    {
+     "w": "walk",
+     "t0": 4.279,
+     "t1": 4.543,
+     "k": true
+    },
+    {
+     "w": "round",
+     "t0": 4.543,
+     "t1": 4.874,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.874,
+     "t1": 5.006,
+     "k": false
+    },
+    {
+     "w": "car.",
+     "t0": 5.006,
+     "t1": 5.205,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 93.095,
+   "dur": 5.405,
+   "say": "Get your tell me question wrong, and it's one driving fault. So know all fourteen.",
+   "words": [
+    {
+     "w": "Get",
+     "t0": 0.26,
+     "t1": 0.452,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 0.452,
+     "t1": 0.643,
+     "k": false
+    },
+    {
+     "w": "tell",
+     "t0": 0.643,
+     "t1": 0.835,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.835,
+     "t1": 1.027,
+     "k": false
+    },
+    {
+     "w": "question",
+     "t0": 1.027,
+     "t1": 1.538,
+     "k": false
+    },
+    {
+     "w": "wrong,",
+     "t0": 1.538,
+     "t1": 1.73,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 1.99,
+     "t1": 2.213,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 2.214,
+     "t1": 2.437,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 2.437,
+     "t1": 2.661,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 2.661,
+     "t1": 3.182,
+     "k": false
+    },
+    {
+     "w": "fault.",
+     "t0": 3.182,
+     "t1": 3.48,
+     "k": true
+    },
+    {
+     "w": "So",
+     "t0": 3.84,
+     "t1": 4.068,
+     "k": false
+    },
+    {
+     "w": "know",
+     "t0": 4.068,
+     "t1": 4.296,
+     "k": false
+    },
+    {
+     "w": "all",
+     "t0": 4.296,
+     "t1": 4.523,
+     "k": false
+    },
+    {
+     "w": "fourteen.",
+     "t0": 4.523,
+     "t1": 5.055,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 98.5,
+   "dur": 8.185,
+   "say": "Part three has the other seven, including the checks under the bonnet. Which one would catch you out? Follow, so you don't miss it.",
+   "words": [
+    {
+     "w": "Part",
+     "t0": 0.26,
+     "t1": 0.555,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 0.555,
+     "t1": 0.85,
+     "k": true
+    },
+    {
+     "w": "has",
+     "t0": 0.85,
+     "t1": 1.072,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.072,
+     "t1": 1.22,
+     "k": false
+    },
+    {
+     "w": "other",
+     "t0": 1.22,
+     "t1": 1.441,
+     "k": false
+    },
+    {
+     "w": "seven,",
+     "t0": 1.441,
+     "t1": 1.81,
+     "k": false
+    },
+    {
+     "w": "including",
+     "t0": 2.03,
+     "t1": 2.7,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.7,
+     "t1": 2.849,
+     "k": false
+    },
+    {
+     "w": "checks",
+     "t0": 2.849,
+     "t1": 3.221,
+     "k": false
+    },
+    {
+     "w": "under",
+     "t0": 3.221,
+     "t1": 3.519,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.519,
+     "t1": 3.668,
+     "k": false
+    },
+    {
+     "w": "bonnet.",
+     "t0": 3.668,
+     "t1": 4.04,
+     "k": true
+    },
+    {
+     "w": "Which",
+     "t0": 4.48,
+     "t1": 4.742,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 4.742,
+     "t1": 4.939,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 4.939,
+     "t1": 5.135,
+     "k": false
+    },
+    {
+     "w": "catch",
+     "t0": 5.135,
+     "t1": 5.397,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 5.397,
+     "t1": 5.594,
+     "k": false
+    },
+    {
+     "w": "out?",
+     "t0": 5.594,
+     "t1": 5.79,
+     "k": false
+    },
+    {
+     "w": "Follow,",
+     "t0": 6.16,
+     "t1": 6.257,
+     "k": true
+    },
+    {
+     "w": "so",
+     "t0": 6.257,
+     "t1": 6.497,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 6.497,
+     "t1": 6.736,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 6.736,
+     "t1": 7.136,
+     "k": false
+    },
+    {
+     "w": "miss",
+     "t0": 7.136,
+     "t1": 7.375,
+     "k": false
+    },
+    {
+     "w": "it.",
+     "t0": 7.375,
+     "t1": 7.535,
+     "k": false
+    }
+   ]
+  }
+ ]
+}

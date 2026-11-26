@@ -1,0 +1,19 @@
+[
+ {"say": "Before you even start driving, the examiner asks you a *tell* me question. There are *fourteen* of them. Here are the first *seven.*", "lead": 0.1, "hold": 0.35},
+ {"say": "Tell me *one.* How would you check the *brakes* are working before starting a journey?", "lead": 0.2, "hold": 0.3},
+ {"say": "Brakes shouldn't feel *spongy* or slack. Test them as you *set* off. And the car shouldn't *pull* to one side.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *two.* Where would you find the recommended tyre *pressures,* and how should they be checked?", "lead": 0.2, "hold": 0.3},
+ {"say": "In the manufacturer's *guide.* Use a reliable pressure *gauge.* Check and adjust them when the tyres are *cold.* And don't forget the spare, and the valve *caps.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *three.* How do you make sure the head *restraint* is correctly adjusted?", "lead": 0.2, "hold": 0.3},
+ {"say": "The rigid part should be at least as high as your *eyes,* or the top of your *ears.* And as *close* to the back of your head as is comfortable.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *four.* How would you check the *tyres* have enough tread, and are safe to use?", "lead": 0.2, "hold": 0.3},
+ {"say": "No *cuts* or bulges. At least one point six *millimetres* of tread, across the central three *quarters* of the tyre, and all the way *round.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *five.* How would you check the *headlights* and tail lights are working?", "lead": 0.2, "hold": 0.3},
+ {"say": "Turn on the *switch.* Turn on the ignition if you need to. Then *walk* round the car and look.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *six.* How would you know if there was a problem with the anti-lock *brakes?*", "lead": 0.2, "hold": 0.3},
+ {"say": "A *warning* light comes on, on the dashboard, if there's a fault with the anti-lock braking *system.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *seven.* How would you check the *indicators* are working?", "lead": 0.2, "hold": 0.3},
+ {"say": "Same as the lights. Turn on the *switch,* ignition on if needed, and *walk* round the car.", "lead": 0.2, "hold": 0.4},
+ {"say": "Get your tell me question *wrong,* and it's one driving *fault.* So know all fourteen.", "lead": 0.2, "hold": 0.3},
+ {"say": "Part *three* has the other seven, including the checks under the *bonnet.* Which one would catch you out? *Follow,* so you don't miss it.", "lead": 0.2, "hold": 0.6}
+]

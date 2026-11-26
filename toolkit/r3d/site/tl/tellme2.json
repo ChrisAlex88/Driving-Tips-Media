@@ -1,0 +1,2098 @@
+{
+ "total": 109.735,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 6.015,
+   "say": "Part three. The last seven tell me questions, including the three under the bonnet. Let's go.",
+   "words": [
+    {
+     "w": "Part",
+     "t0": 0.16,
+     "t1": 0.465,
+     "k": false
+    },
+    {
+     "w": "three.",
+     "t0": 0.465,
+     "t1": 0.77,
+     "k": true
+    },
+    {
+     "w": "The",
+     "t0": 0.94,
+     "t1": 1.07,
+     "k": false
+    },
+    {
+     "w": "last",
+     "t0": 1.07,
+     "t1": 1.33,
+     "k": false
+    },
+    {
+     "w": "seven",
+     "t0": 1.33,
+     "t1": 1.655,
+     "k": false
+    },
+    {
+     "w": "tell",
+     "t0": 1.655,
+     "t1": 1.85,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 1.85,
+     "t1": 2.045,
+     "k": false
+    },
+    {
+     "w": "questions,",
+     "t0": 2.045,
+     "t1": 2.63,
+     "k": false
+    },
+    {
+     "w": "including",
+     "t0": 2.88,
+     "t1": 3.486,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.486,
+     "t1": 3.62,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 3.62,
+     "t1": 3.89,
+     "k": false
+    },
+    {
+     "w": "under",
+     "t0": 3.89,
+     "t1": 4.159,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.159,
+     "t1": 4.293,
+     "k": false
+    },
+    {
+     "w": "bonnet.",
+     "t0": 4.293,
+     "t1": 4.63,
+     "k": true
+    },
+    {
+     "w": "Let's",
+     "t0": 5.02,
+     "t1": 5.389,
+     "k": false
+    },
+    {
+     "w": "go.",
+     "t0": 5.389,
+     "t1": 5.665,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 6.015,
+   "dur": 3.395,
+   "say": "Tell me eight. How would you check the brake lights are working?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.453,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.453,
+     "t1": 0.647,
+     "k": false
+    },
+    {
+     "w": "eight.",
+     "t0": 0.647,
+     "t1": 0.84,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.08,
+     "t1": 1.259,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.259,
+     "t1": 1.437,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.437,
+     "t1": 1.616,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 1.616,
+     "t1": 1.854,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.854,
+     "t1": 1.973,
+     "k": false
+    },
+    {
+     "w": "brake",
+     "t0": 1.973,
+     "t1": 2.271,
+     "k": false
+    },
+    {
+     "w": "lights",
+     "t0": 2.271,
+     "t1": 2.569,
+     "k": true
+    },
+    {
+     "w": "are",
+     "t0": 2.569,
+     "t1": 2.688,
+     "k": false
+    },
+    {
+     "w": "working?",
+     "t0": 2.688,
+     "t1": 3.045,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 9.41,
+   "dur": 6.395,
+   "say": "Press the brake pedal, and use reflections in windows, or garage doors. Or ask someone to help.",
+   "words": [
+    {
+     "w": "Press",
+     "t0": 0.26,
+     "t1": 0.505,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.505,
+     "t1": 0.627,
+     "k": false
+    },
+    {
+     "w": "brake",
+     "t0": 0.627,
+     "t1": 0.934,
+     "k": false
+    },
+    {
+     "w": "pedal,",
+     "t0": 0.934,
+     "t1": 1.24,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 1.53,
+     "t1": 1.767,
+     "k": false
+    },
+    {
+     "w": "use",
+     "t0": 1.767,
+     "t1": 2.082,
+     "k": false
+    },
+    {
+     "w": "reflections",
+     "t0": 2.082,
+     "t1": 2.871,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 2.871,
+     "t1": 3.028,
+     "k": false
+    },
+    {
+     "w": "windows,",
+     "t0": 3.028,
+     "t1": 3.58,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 3.58,
+     "t1": 3.717,
+     "k": false
+    },
+    {
+     "w": "garage",
+     "t0": 3.717,
+     "t1": 4.127,
+     "k": false
+    },
+    {
+     "w": "doors.",
+     "t0": 4.127,
+     "t1": 4.4,
+     "k": false
+    },
+    {
+     "w": "Or",
+     "t0": 4.77,
+     "t1": 4.901,
+     "k": false
+    },
+    {
+     "w": "ask",
+     "t0": 4.901,
+     "t1": 5.096,
+     "k": false
+    },
+    {
+     "w": "someone",
+     "t0": 5.096,
+     "t1": 5.488,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 5.488,
+     "t1": 5.684,
+     "k": false
+    },
+    {
+     "w": "help.",
+     "t0": 5.684,
+     "t1": 5.945,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 15.805,
+   "dur": 4.655,
+   "say": "Tell me nine. How would you check the power steering is working before a journey?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.467,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.467,
+     "t1": 0.674,
+     "k": false
+    },
+    {
+     "w": "nine.",
+     "t0": 0.674,
+     "t1": 0.95,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.28,
+     "t1": 1.473,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.473,
+     "t1": 1.666,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.666,
+     "t1": 1.859,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 1.859,
+     "t1": 2.117,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.117,
+     "t1": 2.245,
+     "k": false
+    },
+    {
+     "w": "power",
+     "t0": 2.245,
+     "t1": 2.503,
+     "k": false
+    },
+    {
+     "w": "steering",
+     "t0": 2.503,
+     "t1": 2.953,
+     "k": true
+    },
+    {
+     "w": "is",
+     "t0": 2.953,
+     "t1": 3.082,
+     "k": false
+    },
+    {
+     "w": "working",
+     "t0": 3.082,
+     "t1": 3.468,
+     "k": false
+    },
+    {
+     "w": "before",
+     "t0": 3.468,
+     "t1": 3.79,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.79,
+     "t1": 3.919,
+     "k": false
+    },
+    {
+     "w": "journey?",
+     "t0": 3.919,
+     "t1": 4.305,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 20.46,
+   "dur": 10.885,
+   "say": "If the steering feels heavy, it may not be working. Keep gentle pressure on the wheel while you start the engine. You'll feel it move slightly. Or turn the wheel just after moving off.",
+   "words": [
+    {
+     "w": "If",
+     "t0": 0.26,
+     "t1": 0.394,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.394,
+     "t1": 0.528,
+     "k": false
+    },
+    {
+     "w": "steering",
+     "t0": 0.528,
+     "t1": 0.997,
+     "k": false
+    },
+    {
+     "w": "feels",
+     "t0": 0.997,
+     "t1": 1.332,
+     "k": false
+    },
+    {
+     "w": "heavy,",
+     "t0": 1.332,
+     "t1": 1.6,
+     "k": true
+    },
+    {
+     "w": "it",
+     "t0": 1.83,
+     "t1": 1.951,
+     "k": false
+    },
+    {
+     "w": "may",
+     "t0": 1.951,
+     "t1": 2.133,
+     "k": false
+    },
+    {
+     "w": "not",
+     "t0": 2.133,
+     "t1": 2.315,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 2.315,
+     "t1": 2.496,
+     "k": false
+    },
+    {
+     "w": "working.",
+     "t0": 2.496,
+     "t1": 2.86,
+     "k": false
+    },
+    {
+     "w": "Keep",
+     "t0": 3.27,
+     "t1": 3.531,
+     "k": false
+    },
+    {
+     "w": "gentle",
+     "t0": 3.531,
+     "t1": 3.988,
+     "k": false
+    },
+    {
+     "w": "pressure",
+     "t0": 3.988,
+     "t1": 4.314,
+     "k": true
+    },
+    {
+     "w": "on",
+     "t0": 4.314,
+     "t1": 4.444,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.444,
+     "t1": 4.575,
+     "k": false
+    },
+    {
+     "w": "wheel",
+     "t0": 4.575,
+     "t1": 4.835,
+     "k": false
+    },
+    {
+     "w": "while",
+     "t0": 4.835,
+     "t1": 5.096,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 5.096,
+     "t1": 5.292,
+     "k": false
+    },
+    {
+     "w": "start",
+     "t0": 5.292,
+     "t1": 5.618,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 5.618,
+     "t1": 5.749,
+     "k": false
+    },
+    {
+     "w": "engine.",
+     "t0": 5.749,
+     "t1": 6.14,
+     "k": false
+    },
+    {
+     "w": "You'll",
+     "t0": 6.57,
+     "t1": 6.835,
+     "k": false
+    },
+    {
+     "w": "feel",
+     "t0": 6.835,
+     "t1": 7.1,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 7.1,
+     "t1": 7.232,
+     "k": false
+    },
+    {
+     "w": "move",
+     "t0": 7.232,
+     "t1": 7.497,
+     "k": true
+    },
+    {
+     "w": "slightly.",
+     "t0": 7.497,
+     "t1": 7.96,
+     "k": false
+    },
+    {
+     "w": "Or",
+     "t0": 8.29,
+     "t1": 8.438,
+     "k": false
+    },
+    {
+     "w": "turn",
+     "t0": 8.438,
+     "t1": 8.734,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 8.734,
+     "t1": 8.882,
+     "k": false
+    },
+    {
+     "w": "wheel",
+     "t0": 8.882,
+     "t1": 9.178,
+     "k": false
+    },
+    {
+     "w": "just",
+     "t0": 9.178,
+     "t1": 9.547,
+     "k": false
+    },
+    {
+     "w": "after",
+     "t0": 9.547,
+     "t1": 9.843,
+     "k": false
+    },
+    {
+     "w": "moving",
+     "t0": 9.843,
+     "t1": 10.287,
+     "k": false
+    },
+    {
+     "w": "off.",
+     "t0": 10.287,
+     "t1": 10.435,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 31.345,
+   "dur": 5.135,
+   "say": "Tell me ten. How would you switch on the rear fog lights, and when would you use them?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.493,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.493,
+     "t1": 0.727,
+     "k": false
+    },
+    {
+     "w": "ten.",
+     "t0": 0.727,
+     "t1": 0.96,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.25,
+     "t1": 1.46,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.46,
+     "t1": 1.67,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.67,
+     "t1": 1.88,
+     "k": false
+    },
+    {
+     "w": "switch",
+     "t0": 1.88,
+     "t1": 2.23,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 2.23,
+     "t1": 2.37,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.37,
+     "t1": 2.51,
+     "k": false
+    },
+    {
+     "w": "rear",
+     "t0": 2.51,
+     "t1": 2.72,
+     "k": false
+    },
+    {
+     "w": "fog",
+     "t0": 2.72,
+     "t1": 2.93,
+     "k": true
+    },
+    {
+     "w": "lights,",
+     "t0": 2.93,
+     "t1": 3.28,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.58,
+     "t1": 3.77,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 3.77,
+     "t1": 3.961,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 3.961,
+     "t1": 4.151,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 4.151,
+     "t1": 4.341,
+     "k": false
+    },
+    {
+     "w": "use",
+     "t0": 4.341,
+     "t1": 4.595,
+     "k": false
+    },
+    {
+     "w": "them?",
+     "t0": 4.595,
+     "t1": 4.785,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 36.48,
+   "dur": 11.985,
+   "say": "Dipped headlights on, then the fog light switch. Check the warning light. Use them when visibility is seriously reduced, generally less than one hundred metres. And switch them off when it clears.",
+   "words": [
+    {
+     "w": "Dipped",
+     "t0": 0.26,
+     "t1": 0.549,
+     "k": false
+    },
+    {
+     "w": "headlights",
+     "t0": 0.549,
+     "t1": 1.126,
+     "k": false
+    },
+    {
+     "w": "on,",
+     "t0": 1.126,
+     "t1": 1.27,
+     "k": false
+    },
+    {
+     "w": "then",
+     "t0": 1.51,
+     "t1": 1.734,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.734,
+     "t1": 1.884,
+     "k": false
+    },
+    {
+     "w": "fog",
+     "t0": 1.884,
+     "t1": 2.108,
+     "k": false
+    },
+    {
+     "w": "light",
+     "t0": 2.108,
+     "t1": 2.406,
+     "k": false
+    },
+    {
+     "w": "switch.",
+     "t0": 2.406,
+     "t1": 2.78,
+     "k": true
+    },
+    {
+     "w": "Check",
+     "t0": 3.18,
+     "t1": 3.438,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.438,
+     "t1": 3.566,
+     "k": false
+    },
+    {
+     "w": "warning",
+     "t0": 3.566,
+     "t1": 3.953,
+     "k": false
+    },
+    {
+     "w": "light.",
+     "t0": 3.953,
+     "t1": 4.21,
+     "k": true
+    },
+    {
+     "w": "Use",
+     "t0": 4.64,
+     "t1": 4.907,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 4.907,
+     "t1": 5.107,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 5.107,
+     "t1": 5.307,
+     "k": false
+    },
+    {
+     "w": "visibility",
+     "t0": 5.307,
+     "t1": 5.973,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 5.973,
+     "t1": 6.107,
+     "k": false
+    },
+    {
+     "w": "seriously",
+     "t0": 6.107,
+     "t1": 6.707,
+     "k": false
+    },
+    {
+     "w": "reduced,",
+     "t0": 6.707,
+     "t1": 7.24,
+     "k": false
+    },
+    {
+     "w": "generally",
+     "t0": 7.62,
+     "t1": 8.189,
+     "k": false
+    },
+    {
+     "w": "less",
+     "t0": 8.189,
+     "t1": 8.379,
+     "k": false
+    },
+    {
+     "w": "than",
+     "t0": 8.379,
+     "t1": 8.568,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 8.568,
+     "t1": 8.758,
+     "k": false
+    },
+    {
+     "w": "hundred",
+     "t0": 8.758,
+     "t1": 9.201,
+     "k": true
+    },
+    {
+     "w": "metres.",
+     "t0": 9.201,
+     "t1": 9.58,
+     "k": false
+    },
+    {
+     "w": "And",
+     "t0": 9.96,
+     "t1": 10.165,
+     "k": false
+    },
+    {
+     "w": "switch",
+     "t0": 10.165,
+     "t1": 10.508,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 10.508,
+     "t1": 10.713,
+     "k": false
+    },
+    {
+     "w": "off",
+     "t0": 10.713,
+     "t1": 10.85,
+     "k": true
+    },
+    {
+     "w": "when",
+     "t0": 10.85,
+     "t1": 11.056,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 11.056,
+     "t1": 11.193,
+     "k": false
+    },
+    {
+     "w": "clears.",
+     "t0": 11.193,
+     "t1": 11.535,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 48.465,
+   "dur": 5.305,
+   "say": "Tell me eleven. How do you switch from dipped to main beam, and how would you know it's on?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.45,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.45,
+     "t1": 0.64,
+     "k": false
+    },
+    {
+     "w": "eleven.",
+     "t0": 0.64,
+     "t1": 1.02,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.33,
+     "t1": 1.515,
+     "k": false
+    },
+    {
+     "w": "do",
+     "t0": 1.515,
+     "t1": 1.699,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.699,
+     "t1": 1.884,
+     "k": false
+    },
+    {
+     "w": "switch",
+     "t0": 1.884,
+     "t1": 2.191,
+     "k": false
+    },
+    {
+     "w": "from",
+     "t0": 2.191,
+     "t1": 2.437,
+     "k": false
+    },
+    {
+     "w": "dipped",
+     "t0": 2.437,
+     "t1": 2.683,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 2.683,
+     "t1": 2.868,
+     "k": false
+    },
+    {
+     "w": "main",
+     "t0": 2.868,
+     "t1": 3.114,
+     "k": true
+    },
+    {
+     "w": "beam,",
+     "t0": 3.114,
+     "t1": 3.36,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.66,
+     "t1": 3.854,
+     "k": false
+    },
+    {
+     "w": "how",
+     "t0": 3.854,
+     "t1": 4.048,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 4.048,
+     "t1": 4.243,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 4.243,
+     "t1": 4.437,
+     "k": false
+    },
+    {
+     "w": "know",
+     "t0": 4.437,
+     "t1": 4.631,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 4.631,
+     "t1": 4.826,
+     "k": false
+    },
+    {
+     "w": "on?",
+     "t0": 4.826,
+     "t1": 4.955,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 53.77,
+   "dur": 7.345,
+   "say": "Use the light switch. On most cars, push the stalk away from you. A blue warning light shows main beam is on.",
+   "words": [
+    {
+     "w": "Use",
+     "t0": 0.26,
+     "t1": 0.527,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.527,
+     "t1": 0.66,
+     "k": false
+    },
+    {
+     "w": "light",
+     "t0": 0.66,
+     "t1": 0.927,
+     "k": true
+    },
+    {
+     "w": "switch.",
+     "t0": 0.927,
+     "t1": 1.26,
+     "k": false
+    },
+    {
+     "w": "On",
+     "t0": 1.62,
+     "t1": 1.789,
+     "k": false
+    },
+    {
+     "w": "most",
+     "t0": 1.789,
+     "t1": 2.212,
+     "k": false
+    },
+    {
+     "w": "cars,",
+     "t0": 2.212,
+     "t1": 2.55,
+     "k": false
+    },
+    {
+     "w": "push",
+     "t0": 2.74,
+     "t1": 2.939,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.939,
+     "t1": 3.071,
+     "k": false
+    },
+    {
+     "w": "stalk",
+     "t0": 3.071,
+     "t1": 3.402,
+     "k": false
+    },
+    {
+     "w": "away",
+     "t0": 3.402,
+     "t1": 3.667,
+     "k": true
+    },
+    {
+     "w": "from",
+     "t0": 3.667,
+     "t1": 3.931,
+     "k": false
+    },
+    {
+     "w": "you.",
+     "t0": 3.931,
+     "t1": 4.13,
+     "k": false
+    },
+    {
+     "w": "A",
+     "t0": 4.49,
+     "t1": 4.64,
+     "k": false
+    },
+    {
+     "w": "blue",
+     "t0": 4.64,
+     "t1": 4.941,
+     "k": true
+    },
+    {
+     "w": "warning",
+     "t0": 4.941,
+     "t1": 5.392,
+     "k": false
+    },
+    {
+     "w": "light",
+     "t0": 5.392,
+     "t1": 5.693,
+     "k": false
+    },
+    {
+     "w": "shows",
+     "t0": 5.693,
+     "t1": 5.993,
+     "k": false
+    },
+    {
+     "w": "main",
+     "t0": 5.993,
+     "t1": 6.294,
+     "k": false
+    },
+    {
+     "w": "beam",
+     "t0": 6.294,
+     "t1": 6.594,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 6.594,
+     "t1": 6.745,
+     "k": false
+    },
+    {
+     "w": "on.",
+     "t0": 6.745,
+     "t1": 6.895,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 61.115,
+   "dur": 5.085,
+   "say": "Tell me twelve. Open the bonnet. How would you check the engine has enough oil?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.473,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.473,
+     "t1": 0.685,
+     "k": false
+    },
+    {
+     "w": "twelve.",
+     "t0": 0.685,
+     "t1": 1.04,
+     "k": true
+    },
+    {
+     "w": "Open",
+     "t0": 1.32,
+     "t1": 1.703,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.703,
+     "t1": 1.857,
+     "k": false
+    },
+    {
+     "w": "bonnet.",
+     "t0": 1.857,
+     "t1": 2.24,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 2.57,
+     "t1": 2.78,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 2.78,
+     "t1": 2.989,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.989,
+     "t1": 3.199,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 3.199,
+     "t1": 3.478,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.478,
+     "t1": 3.618,
+     "k": false
+    },
+    {
+     "w": "engine",
+     "t0": 3.618,
+     "t1": 4.037,
+     "k": false
+    },
+    {
+     "w": "has",
+     "t0": 4.037,
+     "t1": 4.246,
+     "k": false
+    },
+    {
+     "w": "enough",
+     "t0": 4.246,
+     "t1": 4.525,
+     "k": false
+    },
+    {
+     "w": "oil?",
+     "t0": 4.525,
+     "t1": 4.735,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 66.2,
+   "dur": 8.315,
+   "say": "Find the dipstick. Pull it out, wipe it, put it back, and pull it out again. The oil should be between the minimum and maximum marks.",
+   "words": [
+    {
+     "w": "Find",
+     "t0": 0.26,
+     "t1": 0.542,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.542,
+     "t1": 0.655,
+     "k": false
+    },
+    {
+     "w": "dipstick.",
+     "t0": 0.655,
+     "t1": 1.05,
+     "k": true
+    },
+    {
+     "w": "Pull",
+     "t0": 1.51,
+     "t1": 1.923,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 1.923,
+     "t1": 2.198,
+     "k": false
+    },
+    {
+     "w": "out,",
+     "t0": 2.198,
+     "t1": 2.61,
+     "k": false
+    },
+    {
+     "w": "wipe",
+     "t0": 2.81,
+     "t1": 3.09,
+     "k": true
+    },
+    {
+     "w": "it,",
+     "t0": 3.09,
+     "t1": 3.23,
+     "k": false
+    },
+    {
+     "w": "put",
+     "t0": 3.53,
+     "t1": 3.389,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 3.389,
+     "t1": 3.295,
+     "k": false
+    },
+    {
+     "w": "back,",
+     "t0": 3.295,
+     "t1": 3.155,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.155,
+     "t1": 3.434,
+     "k": false
+    },
+    {
+     "w": "pull",
+     "t0": 3.434,
+     "t1": 3.713,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 3.713,
+     "t1": 3.899,
+     "k": false
+    },
+    {
+     "w": "out",
+     "t0": 3.899,
+     "t1": 4.178,
+     "k": false
+    },
+    {
+     "w": "again.",
+     "t0": 4.178,
+     "t1": 4.55,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 4.99,
+     "t1": 5.124,
+     "k": false
+    },
+    {
+     "w": "oil",
+     "t0": 5.124,
+     "t1": 5.324,
+     "k": false
+    },
+    {
+     "w": "should",
+     "t0": 5.324,
+     "t1": 5.525,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 5.525,
+     "t1": 5.725,
+     "k": false
+    },
+    {
+     "w": "between",
+     "t0": 5.725,
+     "t1": 6.193,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.193,
+     "t1": 6.327,
+     "k": false
+    },
+    {
+     "w": "minimum",
+     "t0": 6.327,
+     "t1": 6.795,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 6.795,
+     "t1": 6.996,
+     "k": false
+    },
+    {
+     "w": "maximum",
+     "t0": 6.996,
+     "t1": 7.531,
+     "k": false
+    },
+    {
+     "w": "marks.",
+     "t0": 7.531,
+     "t1": 7.865,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 74.515,
+   "dur": 3.655,
+   "say": "Tell me thirteen. How would you check the engine coolant?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.484,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.484,
+     "t1": 0.708,
+     "k": false
+    },
+    {
+     "w": "thirteen.",
+     "t0": 0.708,
+     "t1": 1.23,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.52,
+     "t1": 1.711,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.711,
+     "t1": 1.902,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.902,
+     "t1": 2.094,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 2.094,
+     "t1": 2.349,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.349,
+     "t1": 2.476,
+     "k": false
+    },
+    {
+     "w": "engine",
+     "t0": 2.476,
+     "t1": 2.859,
+     "k": false
+    },
+    {
+     "w": "coolant?",
+     "t0": 2.859,
+     "t1": 3.305,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 78.17,
+   "dur": 9.715,
+   "say": "Find the coolant header tank. Check the level is between the high and low marks. If it's low, top it up to the right level. But only when the engine is cold.",
+   "words": [
+    {
+     "w": "Find",
+     "t0": 0.26,
+     "t1": 0.676,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.676,
+     "t1": 0.842,
+     "k": false
+    },
+    {
+     "w": "coolant",
+     "t0": 0.842,
+     "t1": 1.425,
+     "k": false
+    },
+    {
+     "w": "header",
+     "t0": 1.425,
+     "t1": 1.757,
+     "k": false
+    },
+    {
+     "w": "tank.",
+     "t0": 1.757,
+     "t1": 2.09,
+     "k": true
+    },
+    {
+     "w": "Check",
+     "t0": 2.21,
+     "t1": 2.477,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.477,
+     "t1": 2.61,
+     "k": false
+    },
+    {
+     "w": "level",
+     "t0": 2.61,
+     "t1": 2.943,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 2.943,
+     "t1": 3.077,
+     "k": false
+    },
+    {
+     "w": "between",
+     "t0": 3.077,
+     "t1": 3.543,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.543,
+     "t1": 3.677,
+     "k": false
+    },
+    {
+     "w": "high",
+     "t0": 3.677,
+     "t1": 3.877,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.877,
+     "t1": 4.077,
+     "k": false
+    },
+    {
+     "w": "low",
+     "t0": 4.077,
+     "t1": 4.277,
+     "k": false
+    },
+    {
+     "w": "marks.",
+     "t0": 4.277,
+     "t1": 4.61,
+     "k": true
+    },
+    {
+     "w": "If",
+     "t0": 4.96,
+     "t1": 5.145,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 5.145,
+     "t1": 5.423,
+     "k": false
+    },
+    {
+     "w": "low,",
+     "t0": 5.423,
+     "t1": 5.7,
+     "k": false
+    },
+    {
+     "w": "top",
+     "t0": 5.9,
+     "t1": 6.076,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 6.076,
+     "t1": 6.193,
+     "k": false
+    },
+    {
+     "w": "up",
+     "t0": 6.193,
+     "t1": 6.31,
+     "k": true
+    },
+    {
+     "w": "to",
+     "t0": 6.31,
+     "t1": 6.486,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.486,
+     "t1": 6.603,
+     "k": false
+    },
+    {
+     "w": "right",
+     "t0": 6.603,
+     "t1": 6.837,
+     "k": false
+    },
+    {
+     "w": "level.",
+     "t0": 6.837,
+     "t1": 7.13,
+     "k": false
+    },
+    {
+     "w": "But",
+     "t0": 7.5,
+     "t1": 7.704,
+     "k": false
+    },
+    {
+     "w": "only",
+     "t0": 7.704,
+     "t1": 8.043,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 8.043,
+     "t1": 8.247,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 8.247,
+     "t1": 8.382,
+     "k": false
+    },
+    {
+     "w": "engine",
+     "t0": 8.382,
+     "t1": 8.79,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 8.79,
+     "t1": 8.926,
+     "k": false
+    },
+    {
+     "w": "cold.",
+     "t0": 8.926,
+     "t1": 9.265,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 87.885,
+   "dur": 3.395,
+   "say": "Tell me fourteen. How would you check the brake fluid?",
+   "words": [
+    {
+     "w": "Tell",
+     "t0": 0.26,
+     "t1": 0.482,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.482,
+     "t1": 0.703,
+     "k": false
+    },
+    {
+     "w": "fourteen.",
+     "t0": 0.703,
+     "t1": 1.22,
+     "k": true
+    },
+    {
+     "w": "How",
+     "t0": 1.48,
+     "t1": 1.661,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 1.661,
+     "t1": 1.841,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.841,
+     "t1": 2.022,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 2.022,
+     "t1": 2.263,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.263,
+     "t1": 2.383,
+     "k": false
+    },
+    {
+     "w": "brake",
+     "t0": 2.383,
+     "t1": 2.684,
+     "k": false
+    },
+    {
+     "w": "fluid?",
+     "t0": 2.684,
+     "t1": 3.045,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 91.28,
+   "dur": 6.025,
+   "say": "Find the brake fluid reservoir. Check the level is between the high and low marks. Simple.",
+   "words": [
+    {
+     "w": "Find",
+     "t0": 0.26,
+     "t1": 0.568,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.568,
+     "t1": 0.691,
+     "k": false
+    },
+    {
+     "w": "brake",
+     "t0": 0.691,
+     "t1": 0.998,
+     "k": false
+    },
+    {
+     "w": "fluid",
+     "t0": 0.998,
+     "t1": 1.368,
+     "k": false
+    },
+    {
+     "w": "reservoir.",
+     "t0": 1.368,
+     "t1": 1.86,
+     "k": true
+    },
+    {
+     "w": "Check",
+     "t0": 2.18,
+     "t1": 2.471,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.471,
+     "t1": 2.617,
+     "k": false
+    },
+    {
+     "w": "level",
+     "t0": 2.617,
+     "t1": 2.981,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 2.981,
+     "t1": 3.126,
+     "k": false
+    },
+    {
+     "w": "between",
+     "t0": 3.126,
+     "t1": 3.636,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.636,
+     "t1": 3.781,
+     "k": false
+    },
+    {
+     "w": "high",
+     "t0": 3.781,
+     "t1": 3.999,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.999,
+     "t1": 4.218,
+     "k": false
+    },
+    {
+     "w": "low",
+     "t0": 4.218,
+     "t1": 4.436,
+     "k": false
+    },
+    {
+     "w": "marks.",
+     "t0": 4.436,
+     "t1": 4.8,
+     "k": true
+    },
+    {
+     "w": "Simple.",
+     "t0": 5.09,
+     "t1": 5.575,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 97.305,
+   "dur": 6.325,
+   "say": "Get your tell me question wrong, and it's one driving fault. Learn all fourteen, and you're covered.",
+   "words": [
+    {
+     "w": "Get",
+     "t0": 0.26,
+     "t1": 0.445,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 0.445,
+     "t1": 0.63,
+     "k": false
+    },
+    {
+     "w": "tell",
+     "t0": 0.63,
+     "t1": 0.816,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 0.816,
+     "t1": 1.001,
+     "k": false
+    },
+    {
+     "w": "question",
+     "t0": 1.001,
+     "t1": 1.495,
+     "k": false
+    },
+    {
+     "w": "wrong,",
+     "t0": 1.495,
+     "t1": 1.68,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 1.94,
+     "t1": 2.174,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 2.174,
+     "t1": 2.408,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 2.408,
+     "t1": 2.642,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 2.642,
+     "t1": 3.188,
+     "k": false
+    },
+    {
+     "w": "fault.",
+     "t0": 3.188,
+     "t1": 3.5,
+     "k": true
+    },
+    {
+     "w": "Learn",
+     "t0": 3.9,
+     "t1": 4.24,
+     "k": false
+    },
+    {
+     "w": "all",
+     "t0": 4.24,
+     "t1": 4.495,
+     "k": false
+    },
+    {
+     "w": "fourteen,",
+     "t0": 4.495,
+     "t1": 5.09,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 5.28,
+     "t1": 5.47,
+     "k": false
+    },
+    {
+     "w": "you're",
+     "t0": 5.47,
+     "t1": 5.659,
+     "k": false
+    },
+    {
+     "w": "covered.",
+     "t0": 5.659,
+     "t1": 5.975,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 103.63,
+   "dur": 6.105,
+   "say": "That's every show me, tell me question. Which one would catch you out? Follow for more test tips.",
+   "words": [
+    {
+     "w": "That's",
+     "t0": 0.26,
+     "t1": 0.56,
+     "k": false
+    },
+    {
+     "w": "every",
+     "t0": 0.56,
+     "t1": 0.859,
+     "k": false
+    },
+    {
+     "w": "show",
+     "t0": 0.859,
+     "t1": 1.084,
+     "k": false
+    },
+    {
+     "w": "me,",
+     "t0": 1.084,
+     "t1": 1.309,
+     "k": false
+    },
+    {
+     "w": "tell",
+     "t0": 1.309,
+     "t1": 1.482,
+     "k": false
+    },
+    {
+     "w": "me",
+     "t0": 1.482,
+     "t1": 1.656,
+     "k": false
+    },
+    {
+     "w": "question.",
+     "t0": 1.656,
+     "t1": 2.12,
+     "k": false
+    },
+    {
+     "w": "Which",
+     "t0": 2.46,
+     "t1": 2.702,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 2.702,
+     "t1": 2.884,
+     "k": false
+    },
+    {
+     "w": "would",
+     "t0": 2.884,
+     "t1": 3.065,
+     "k": false
+    },
+    {
+     "w": "catch",
+     "t0": 3.065,
+     "t1": 3.307,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 3.307,
+     "t1": 3.489,
+     "k": false
+    },
+    {
+     "w": "out?",
+     "t0": 3.489,
+     "t1": 3.67,
+     "k": false
+    },
+    {
+     "w": "Follow",
+     "t0": 4.01,
+     "t1": 4.39,
+     "k": true
+    },
+    {
+     "w": "for",
+     "t0": 4.39,
+     "t1": 4.618,
+     "k": false
+    },
+    {
+     "w": "more",
+     "t0": 4.618,
+     "t1": 4.847,
+     "k": false
+    },
+    {
+     "w": "test",
+     "t0": 4.847,
+     "t1": 5.151,
+     "k": false
+    },
+    {
+     "w": "tips.",
+     "t0": 5.151,
+     "t1": 5.455,
+     "k": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[
+ {"say": "One of these seven questions *will* come up on your driving test. And you have to answer it while you're *driving.*", "lead": 0.1, "hold": 0.35},
+ {"say": "Get it wrong, and that's a *fault.* So here's every answer. Show me, tell me. Part *one.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Show me *one.* When it's safe to do so, show me how you wash and clean the *rear* windscreen.", "lead": 0.2, "hold": 0.3},
+ {"say": "Use the *wiper* stalk. On most cars you push it forward, or twist the end. The rear washer *sprays,* and the wiper clears it.", "lead": 0.2, "hold": 0.4},
+ {"say": "Show me *two.* Wash and clean the *front* windscreen.", "lead": 0.2, "hold": 0.3},
+ {"say": "Pull the wiper stalk *towards* you. Washer fluid sprays, and the *wipers* clear the screen.", "lead": 0.2, "hold": 0.4},
+ {"say": "Show me *three.* Switch on your *dipped* headlights.", "lead": 0.2, "hold": 0.3},
+ {"say": "Turn the *light* switch to dipped beam. Then check for the *green* headlight symbol on the dashboard.", "lead": 0.2, "hold": 0.4},
+ {"say": "Show me *four.* Set the *rear* demister.", "lead": 0.2, "hold": 0.3},
+ {"say": "Press the rear demister *button.* It's the rectangle with wavy arrows. A *light* comes on, to show it's working.", "lead": 0.2, "hold": 0.4},
+ {"say": "Show me *five.* Operate the *horn.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Press the *centre* of the steering wheel. A quick *tap,* then hands back on the wheel.", "lead": 0.2, "hold": 0.4},
+ {"say": "Show me *six.* Demist the *front* windscreen.", "lead": 0.2, "hold": 0.3},
+ {"say": "Turn the *fan* up. Point the air at the *windscreen.* And switch on the *air* con, if your car has it. Some cars have one demist button that does it all.", "lead": 0.2, "hold": 0.4},
+ {"say": "Show me *seven.* Open and close the *side* window.", "lead": 0.2, "hold": 0.3},
+ {"say": "Use the window *switch* on your door. Open it, then *close* it. Eyes on the *road* the whole time.", "lead": 0.2, "hold": 0.4},
+ {"say": "Notice the examiner says, when it's *safe* to do so. So pick your moment. A straight, *quiet* road.", "lead": 0.2, "hold": 0.3},
+ {"say": "A small wobble is a driving *fault.* But a serious loss of *control?* That's a serious fault. Test *failed.*", "lead": 0.2, "hold": 0.4},
+ {"say": "The tell me question comes at the start of your test. That's part *two.* Which one would catch you out? *Follow,* so you don't miss it.", "lead": 0.2, "hold": 0.6}
+]

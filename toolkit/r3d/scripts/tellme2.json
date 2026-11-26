@@ -1,0 +1,19 @@
+[
+ {"say": "Part *three.* The last seven tell me questions, including the three under the *bonnet.* Let's go.", "lead": 0.1, "hold": 0.3},
+ {"say": "Tell me *eight.* How would you check the brake *lights* are working?", "lead": 0.2, "hold": 0.3},
+ {"say": "Press the brake *pedal,* and use reflections in *windows,* or garage doors. Or ask someone to *help.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *nine.* How would you check the power *steering* is working before a journey?", "lead": 0.2, "hold": 0.3},
+ {"say": "If the steering feels *heavy,* it may not be working. Keep gentle *pressure* on the wheel while you start the engine. You'll feel it *move* slightly. Or turn the wheel just after moving *off.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *ten.* How would you switch on the rear *fog* lights, and when would you use them?", "lead": 0.2, "hold": 0.3},
+ {"say": "Dipped headlights on, then the fog light *switch.* Check the warning *light.* Use them when visibility is seriously reduced, generally less than one *hundred* metres. And switch them *off* when it clears.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *eleven.* How do you switch from dipped to *main* beam, and how would you know it's on?", "lead": 0.2, "hold": 0.3},
+ {"say": "Use the *light* switch. On most cars, push the stalk *away* from you. A *blue* warning light shows main beam is on.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *twelve.* Open the *bonnet.* How would you check the engine has enough *oil?*", "lead": 0.2, "hold": 0.3},
+ {"say": "Find the *dipstick.* Pull it out, *wipe* it, put it back, and pull it out again. The oil should be between the *minimum* and maximum marks.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *thirteen.* How would you check the engine *coolant?*", "lead": 0.2, "hold": 0.3},
+ {"say": "Find the coolant header *tank.* Check the level is between the high and low *marks.* If it's low, top it *up* to the right level. But only when the engine is *cold.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Tell me *fourteen.* How would you check the brake *fluid?*", "lead": 0.2, "hold": 0.3},
+ {"say": "Find the brake fluid *reservoir.* Check the level is between the high and low *marks.* Simple.", "lead": 0.2, "hold": 0.4},
+ {"say": "Get your tell me question *wrong,* and it's one driving *fault.* Learn all fourteen, and you're *covered.*", "lead": 0.2, "hold": 0.3},
+ {"say": "That's every show me, tell me question. Which one would catch you out? *Follow* for more test tips.", "lead": 0.2, "hold": 0.6}
+]
