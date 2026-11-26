@@ -1,0 +1,13 @@
+[
+ {"say": "Joining the motorway. Gary won't move over. She won't give way. So who's wrong? Because this one splits *everyone.*", "lead": 0.1, "hold": 0.35},
+ {"say": "Case *eight.* The slip road. Motorway, seventy limit. Gary's in lane one, doing *seventy.* Lane two is *busy.*", "lead": 0.2, "hold": 0.3},
+ {"say": "On the slip road, there's Tasha. Late for work, foot down, and indicating *right.* She expects Gary to *move.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Gary checks his *mirror.* There's a van right next to him in lane two. He *can't* move over. So he holds his *speed.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Tasha's lane is running *out.* She slams on the *brakes,* and squeezes in behind Gary. The driver behind *brakes* hard. *Horns* everywhere.", "lead": 0.2, "hold": 0.4},
+ {"say": "Tasha is *fuming.* He *saw* me! He should have moved *over!*", "lead": 0.2, "hold": 0.3},
+ {"say": "Gary? Lane two was *full.* And *you're* the one joining.", "lead": 0.2, "hold": 0.4},
+ {"say": "So, who's right? Rule two five *nine.* When you join a motorway, give *priority* to traffic already on it. Find a safe *gap,* and match your *speed.* That's on *Tasha.*", "lead": 0.2, "hold": 0.3},
+ {"say": "But. Official advice says, if traffic's joining, change lanes, if it's *safe.* Gary *couldn't.* And braking hard in lane one, at seventy? That can cause a crash *behind* you.", "lead": 0.2, "hold": 0.3},
+ {"say": "So could Gary have eased off, just a little, and let her in? Road Court can't decide this one. *You're* the jury.", "lead": 0.2, "hold": 0.3},
+ {"say": "Gary, or Tasha? Comment *G,* or *T.* Follow for case *nine.*", "lead": 0.2, "hold": 0.6}
+]

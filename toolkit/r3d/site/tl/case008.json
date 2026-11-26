@@ -1,0 +1,1366 @@
+{
+ "total": 78.315,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 6.975,
+   "say": "Joining the motorway. Gary won't move over. She won't give way. So who's wrong? Because this one splits everyone.",
+   "words": [
+    {
+     "w": "Joining",
+     "t0": 0.16,
+     "t1": 0.564,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.564,
+     "t1": 0.679,
+     "k": false
+    },
+    {
+     "w": "motorway.",
+     "t0": 0.679,
+     "t1": 1.14,
+     "k": false
+    },
+    {
+     "w": "Gary",
+     "t0": 1.53,
+     "t1": 1.791,
+     "k": false
+    },
+    {
+     "w": "won't",
+     "t0": 1.791,
+     "t1": 2.118,
+     "k": false
+    },
+    {
+     "w": "move",
+     "t0": 2.118,
+     "t1": 2.379,
+     "k": false
+    },
+    {
+     "w": "over.",
+     "t0": 2.379,
+     "t1": 2.64,
+     "k": false
+    },
+    {
+     "w": "She",
+     "t0": 2.91,
+     "t1": 3.126,
+     "k": false
+    },
+    {
+     "w": "won't",
+     "t0": 3.126,
+     "t1": 3.487,
+     "k": false
+    },
+    {
+     "w": "give",
+     "t0": 3.487,
+     "t1": 3.703,
+     "k": false
+    },
+    {
+     "w": "way.",
+     "t0": 3.703,
+     "t1": 3.92,
+     "k": false
+    },
+    {
+     "w": "So",
+     "t0": 3.92,
+     "t1": 4.151,
+     "k": false
+    },
+    {
+     "w": "who's",
+     "t0": 4.151,
+     "t1": 4.459,
+     "k": false
+    },
+    {
+     "w": "wrong?",
+     "t0": 4.459,
+     "t1": 4.69,
+     "k": false
+    },
+    {
+     "w": "Because",
+     "t0": 5.01,
+     "t1": 5.336,
+     "k": false
+    },
+    {
+     "w": "this",
+     "t0": 5.336,
+     "t1": 5.532,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 5.532,
+     "t1": 5.727,
+     "k": false
+    },
+    {
+     "w": "splits",
+     "t0": 5.727,
+     "t1": 6.119,
+     "k": false
+    },
+    {
+     "w": "everyone.",
+     "t0": 6.119,
+     "t1": 6.575,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 6.975,
+   "dur": 7.595,
+   "say": "Case eight. The slip road. Motorway, seventy limit. Gary's in lane one, doing seventy. Lane two is busy.",
+   "words": [
+    {
+     "w": "Case",
+     "t0": 0.26,
+     "t1": 0.546,
+     "k": false
+    },
+    {
+     "w": "eight.",
+     "t0": 0.546,
+     "t1": 0.76,
+     "k": true
+    },
+    {
+     "w": "The",
+     "t0": 0.92,
+     "t1": 1.072,
+     "k": false
+    },
+    {
+     "w": "slip",
+     "t0": 1.072,
+     "t1": 1.376,
+     "k": false
+    },
+    {
+     "w": "road.",
+     "t0": 1.376,
+     "t1": 1.68,
+     "k": false
+    },
+    {
+     "w": "Motorway,",
+     "t0": 2.0,
+     "t1": 2.534,
+     "k": false
+    },
+    {
+     "w": "seventy",
+     "t0": 2.534,
+     "t1": 3.01,
+     "k": false
+    },
+    {
+     "w": "limit.",
+     "t0": 3.01,
+     "t1": 3.35,
+     "k": false
+    },
+    {
+     "w": "Gary's",
+     "t0": 3.73,
+     "t1": 4.43,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 4.43,
+     "t1": 4.71,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 4.71,
+     "t1": 5.27,
+     "k": false
+    },
+    {
+     "w": "one,",
+     "t0": 5.27,
+     "t1": 5.69,
+     "k": false
+    },
+    {
+     "w": "doing",
+     "t0": 6.0,
+     "t1": 6.034,
+     "k": false
+    },
+    {
+     "w": "seventy.",
+     "t0": 6.034,
+     "t1": 6.081,
+     "k": true
+    },
+    {
+     "w": "Lane",
+     "t0": 6.081,
+     "t1": 6.439,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 6.439,
+     "t1": 6.708,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 6.708,
+     "t1": 6.887,
+     "k": false
+    },
+    {
+     "w": "busy.",
+     "t0": 6.887,
+     "t1": 7.245,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 14.57,
+   "dur": 7.025,
+   "say": "On the slip road, there's Tasha. Late for work, foot down, and indicating right. She expects Gary to move.",
+   "words": [
+    {
+     "w": "On",
+     "t0": 0.26,
+     "t1": 0.535,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.535,
+     "t1": 0.81,
+     "k": false
+    },
+    {
+     "w": "slip",
+     "t0": 0.81,
+     "t1": 1.36,
+     "k": false
+    },
+    {
+     "w": "road,",
+     "t0": 1.36,
+     "t1": 1.91,
+     "k": false
+    },
+    {
+     "w": "there's",
+     "t0": 2.29,
+     "t1": 2.092,
+     "k": false
+    },
+    {
+     "w": "Tasha.",
+     "t0": 2.092,
+     "t1": 1.895,
+     "k": false
+    },
+    {
+     "w": "Late",
+     "t0": 1.895,
+     "t1": 2.286,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 2.286,
+     "t1": 2.579,
+     "k": false
+    },
+    {
+     "w": "work,",
+     "t0": 2.579,
+     "t1": 2.97,
+     "k": false
+    },
+    {
+     "w": "foot",
+     "t0": 3.2,
+     "t1": 3.294,
+     "k": false
+    },
+    {
+     "w": "down,",
+     "t0": 3.294,
+     "t1": 3.42,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.42,
+     "t1": 3.674,
+     "k": false
+    },
+    {
+     "w": "indicating",
+     "t0": 3.674,
+     "t1": 4.521,
+     "k": false
+    },
+    {
+     "w": "right.",
+     "t0": 4.521,
+     "t1": 4.86,
+     "k": true
+    },
+    {
+     "w": "She",
+     "t0": 5.22,
+     "t1": 5.418,
+     "k": false
+    },
+    {
+     "w": "expects",
+     "t0": 5.418,
+     "t1": 5.947,
+     "k": false
+    },
+    {
+     "w": "Gary",
+     "t0": 5.947,
+     "t1": 6.212,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 6.212,
+     "t1": 6.41,
+     "k": false
+    },
+    {
+     "w": "move.",
+     "t0": 6.41,
+     "t1": 6.675,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 21.595,
+   "dur": 6.915,
+   "say": "Gary checks his mirror. There's a van right next to him in lane two. He can't move over. So he holds his speed.",
+   "words": [
+    {
+     "w": "Gary",
+     "t0": 0.26,
+     "t1": 0.53,
+     "k": false
+    },
+    {
+     "w": "checks",
+     "t0": 0.53,
+     "t1": 0.867,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 0.867,
+     "t1": 1.07,
+     "k": false
+    },
+    {
+     "w": "mirror.",
+     "t0": 1.07,
+     "t1": 1.34,
+     "k": true
+    },
+    {
+     "w": "There's",
+     "t0": 1.69,
+     "t1": 1.954,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 1.954,
+     "t1": 2.086,
+     "k": false
+    },
+    {
+     "w": "van",
+     "t0": 2.086,
+     "t1": 2.285,
+     "k": false
+    },
+    {
+     "w": "right",
+     "t0": 2.285,
+     "t1": 2.549,
+     "k": false
+    },
+    {
+     "w": "next",
+     "t0": 2.549,
+     "t1": 2.879,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 2.879,
+     "t1": 3.077,
+     "k": false
+    },
+    {
+     "w": "him",
+     "t0": 3.077,
+     "t1": 3.275,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 3.275,
+     "t1": 3.408,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 3.408,
+     "t1": 3.672,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 3.672,
+     "t1": 3.87,
+     "k": false
+    },
+    {
+     "w": "He",
+     "t0": 4.23,
+     "t1": 4.404,
+     "k": false
+    },
+    {
+     "w": "can't",
+     "t0": 4.404,
+     "t1": 4.695,
+     "k": true
+    },
+    {
+     "w": "move",
+     "t0": 4.695,
+     "t1": 4.928,
+     "k": false
+    },
+    {
+     "w": "over.",
+     "t0": 4.928,
+     "t1": 5.16,
+     "k": false
+    },
+    {
+     "w": "So",
+     "t0": 5.4,
+     "t1": 5.575,
+     "k": false
+    },
+    {
+     "w": "he",
+     "t0": 5.575,
+     "t1": 5.75,
+     "k": false
+    },
+    {
+     "w": "holds",
+     "t0": 5.75,
+     "t1": 6.099,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 6.099,
+     "t1": 6.274,
+     "k": false
+    },
+    {
+     "w": "speed.",
+     "t0": 6.274,
+     "t1": 6.565,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 28.51,
+   "dur": 8.965,
+   "say": "Tasha's lane is running out. She slams on the brakes, and squeezes in behind Gary. The driver behind brakes hard. Horns everywhere.",
+   "words": [
+    {
+     "w": "Tasha's",
+     "t0": 0.26,
+     "t1": 0.647,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 0.647,
+     "t1": 0.956,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 0.956,
+     "t1": 1.111,
+     "k": false
+    },
+    {
+     "w": "running",
+     "t0": 1.111,
+     "t1": 1.498,
+     "k": false
+    },
+    {
+     "w": "out.",
+     "t0": 1.498,
+     "t1": 1.73,
+     "k": true
+    },
+    {
+     "w": "She",
+     "t0": 2.16,
+     "t1": 2.378,
+     "k": false
+    },
+    {
+     "w": "slams",
+     "t0": 2.378,
+     "t1": 2.742,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 2.742,
+     "t1": 2.888,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.888,
+     "t1": 3.033,
+     "k": false
+    },
+    {
+     "w": "brakes,",
+     "t0": 3.033,
+     "t1": 3.47,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 3.6,
+     "t1": 3.81,
+     "k": false
+    },
+    {
+     "w": "squeezes",
+     "t0": 3.81,
+     "t1": 4.37,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 4.37,
+     "t1": 4.51,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 4.51,
+     "t1": 5.0,
+     "k": false
+    },
+    {
+     "w": "Gary.",
+     "t0": 5.0,
+     "t1": 5.28,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 5.68,
+     "t1": 5.804,
+     "k": false
+    },
+    {
+     "w": "driver",
+     "t0": 5.804,
+     "t1": 6.176,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 6.176,
+     "t1": 6.61,
+     "k": false
+    },
+    {
+     "w": "brakes",
+     "t0": 6.61,
+     "t1": 6.982,
+     "k": true
+    },
+    {
+     "w": "hard.",
+     "t0": 6.982,
+     "t1": 7.23,
+     "k": false
+    },
+    {
+     "w": "Horns",
+     "t0": 7.57,
+     "t1": 7.964,
+     "k": true
+    },
+    {
+     "w": "everywhere.",
+     "t0": 7.964,
+     "t1": 8.515,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 37.475,
+   "dur": 3.735,
+   "say": "Tasha is fuming. He saw me! He should have moved over!",
+   "words": [
+    {
+     "w": "Tasha",
+     "t0": 0.26,
+     "t1": 0.568,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 0.568,
+     "t1": 0.722,
+     "k": false
+    },
+    {
+     "w": "fuming.",
+     "t0": 0.722,
+     "t1": 1.26,
+     "k": true
+    },
+    {
+     "w": "He",
+     "t0": 1.44,
+     "t1": 1.65,
+     "k": false
+    },
+    {
+     "w": "saw",
+     "t0": 1.65,
+     "t1": 1.86,
+     "k": true
+    },
+    {
+     "w": "me!",
+     "t0": 1.86,
+     "t1": 2.07,
+     "k": false
+    },
+    {
+     "w": "He",
+     "t0": 2.36,
+     "t1": 2.531,
+     "k": false
+    },
+    {
+     "w": "should",
+     "t0": 2.531,
+     "t1": 2.702,
+     "k": false
+    },
+    {
+     "w": "have",
+     "t0": 2.702,
+     "t1": 2.873,
+     "k": false
+    },
+    {
+     "w": "moved",
+     "t0": 2.873,
+     "t1": 3.157,
+     "k": false
+    },
+    {
+     "w": "over!",
+     "t0": 3.157,
+     "t1": 3.385,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 41.21,
+   "dur": 3.645,
+   "say": "Gary? Lane two was full. And you're the one joining.",
+   "words": [
+    {
+     "w": "Gary?",
+     "t0": 0.26,
+     "t1": 0.548,
+     "k": false
+    },
+    {
+     "w": "Lane",
+     "t0": 0.548,
+     "t1": 0.915,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 0.915,
+     "t1": 1.19,
+     "k": false
+    },
+    {
+     "w": "was",
+     "t0": 1.19,
+     "t1": 1.465,
+     "k": false
+    },
+    {
+     "w": "full.",
+     "t0": 1.465,
+     "t1": 1.74,
+     "k": true
+    },
+    {
+     "w": "And",
+     "t0": 2.05,
+     "t1": 2.241,
+     "k": false
+    },
+    {
+     "w": "you're",
+     "t0": 2.241,
+     "t1": 2.432,
+     "k": true
+    },
+    {
+     "w": "the",
+     "t0": 2.432,
+     "t1": 2.559,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 2.559,
+     "t1": 2.75,
+     "k": false
+    },
+    {
+     "w": "joining.",
+     "t0": 2.75,
+     "t1": 3.195,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 44.855,
+   "dur": 10.465,
+   "say": "So, who's right? Rule two five nine. When you join a motorway, give priority to traffic already on it. Find a safe gap, and match your speed. That's on Tasha.",
+   "words": [
+    {
+     "w": "So,",
+     "t0": 0.26,
+     "t1": 1.02,
+     "k": false
+    },
+    {
+     "w": "who's",
+     "t0": 1.26,
+     "t1": 1.194,
+     "k": false
+    },
+    {
+     "w": "right?",
+     "t0": 1.194,
+     "t1": 1.129,
+     "k": false
+    },
+    {
+     "w": "Rule",
+     "t0": 1.129,
+     "t1": 1.519,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 1.519,
+     "t1": 1.811,
+     "k": false
+    },
+    {
+     "w": "five",
+     "t0": 1.811,
+     "t1": 2.2,
+     "k": false
+    },
+    {
+     "w": "nine.",
+     "t0": 2.2,
+     "t1": 2.59,
+     "k": true
+    },
+    {
+     "w": "When",
+     "t0": 2.91,
+     "t1": 3.073,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 3.073,
+     "t1": 3.236,
+     "k": false
+    },
+    {
+     "w": "join",
+     "t0": 3.236,
+     "t1": 3.507,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.507,
+     "t1": 3.616,
+     "k": false
+    },
+    {
+     "w": "motorway,",
+     "t0": 3.616,
+     "t1": 4.05,
+     "k": false
+    },
+    {
+     "w": "give",
+     "t0": 4.21,
+     "t1": 4.407,
+     "k": false
+    },
+    {
+     "w": "priority",
+     "t0": 4.407,
+     "t1": 4.998,
+     "k": true
+    },
+    {
+     "w": "to",
+     "t0": 4.998,
+     "t1": 5.194,
+     "k": false
+    },
+    {
+     "w": "traffic",
+     "t0": 5.194,
+     "t1": 5.588,
+     "k": false
+    },
+    {
+     "w": "already",
+     "t0": 5.588,
+     "t1": 6.048,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 6.048,
+     "t1": 6.179,
+     "k": false
+    },
+    {
+     "w": "it.",
+     "t0": 6.179,
+     "t1": 6.31,
+     "k": false
+    },
+    {
+     "w": "Find",
+     "t0": 6.73,
+     "t1": 7.034,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 7.034,
+     "t1": 7.155,
+     "k": false
+    },
+    {
+     "w": "safe",
+     "t0": 7.155,
+     "t1": 7.398,
+     "k": false
+    },
+    {
+     "w": "gap,",
+     "t0": 7.398,
+     "t1": 7.58,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 7.82,
+     "t1": 8.038,
+     "k": false
+    },
+    {
+     "w": "match",
+     "t0": 8.038,
+     "t1": 8.329,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 8.329,
+     "t1": 8.547,
+     "k": false
+    },
+    {
+     "w": "speed.",
+     "t0": 8.547,
+     "t1": 8.91,
+     "k": true
+    },
+    {
+     "w": "That's",
+     "t0": 9.29,
+     "t1": 9.62,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 9.62,
+     "t1": 9.785,
+     "k": false
+    },
+    {
+     "w": "Tasha.",
+     "t0": 9.785,
+     "t1": 10.115,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 55.32,
+   "dur": 11.075,
+   "say": "But. Official advice says, if traffic's joining, change lanes, if it's safe. Gary couldn't. And braking hard in lane one, at seventy? That can cause a crash behind you.",
+   "words": [
+    {
+     "w": "But.",
+     "t0": 0.26,
+     "t1": 0.36,
+     "k": false
+    },
+    {
+     "w": "Official",
+     "t0": 0.5,
+     "t1": 0.984,
+     "k": false
+    },
+    {
+     "w": "advice",
+     "t0": 0.984,
+     "t1": 1.468,
+     "k": false
+    },
+    {
+     "w": "says,",
+     "t0": 1.468,
+     "t1": 1.71,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 1.9,
+     "t1": 2.042,
+     "k": false
+    },
+    {
+     "w": "traffic's",
+     "t0": 2.042,
+     "t1": 2.541,
+     "k": false
+    },
+    {
+     "w": "joining,",
+     "t0": 2.541,
+     "t1": 3.04,
+     "k": false
+    },
+    {
+     "w": "change",
+     "t0": 3.19,
+     "t1": 4.123,
+     "k": false
+    },
+    {
+     "w": "lanes,",
+     "t0": 4.123,
+     "t1": 4.79,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 5.3,
+     "t1": 5.217,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 5.217,
+     "t1": 5.094,
+     "k": false
+    },
+    {
+     "w": "safe.",
+     "t0": 5.094,
+     "t1": 4.929,
+     "k": true
+    },
+    {
+     "w": "Gary",
+     "t0": 4.929,
+     "t1": 5.365,
+     "k": false
+    },
+    {
+     "w": "couldn't.",
+     "t0": 5.365,
+     "t1": 6.02,
+     "k": true
+    },
+    {
+     "w": "And",
+     "t0": 6.41,
+     "t1": 6.587,
+     "k": false
+    },
+    {
+     "w": "braking",
+     "t0": 6.587,
+     "t1": 7.0,
+     "k": false
+    },
+    {
+     "w": "hard",
+     "t0": 7.0,
+     "t1": 7.235,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 7.235,
+     "t1": 7.353,
+     "k": false
+    },
+    {
+     "w": "lane",
+     "t0": 7.353,
+     "t1": 7.589,
+     "k": false
+    },
+    {
+     "w": "one,",
+     "t0": 7.589,
+     "t1": 7.766,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 7.766,
+     "t1": 7.962,
+     "k": false
+    },
+    {
+     "w": "seventy?",
+     "t0": 7.962,
+     "t1": 8.65,
+     "k": false
+    },
+    {
+     "w": "That",
+     "t0": 9.01,
+     "t1": 9.208,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 9.208,
+     "t1": 9.406,
+     "k": false
+    },
+    {
+     "w": "cause",
+     "t0": 9.406,
+     "t1": 9.67,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 9.67,
+     "t1": 9.802,
+     "k": false
+    },
+    {
+     "w": "crash",
+     "t0": 9.802,
+     "t1": 10.065,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 10.065,
+     "t1": 10.527,
+     "k": true
+    },
+    {
+     "w": "you.",
+     "t0": 10.527,
+     "t1": 10.725,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 66.395,
+   "dur": 7.175,
+   "say": "So could Gary have eased off, just a little, and let her in? Road Court can't decide this one. You're the jury.",
+   "words": [
+    {
+     "w": "So",
+     "t0": 0.26,
+     "t1": 0.47,
+     "k": false
+    },
+    {
+     "w": "could",
+     "t0": 0.47,
+     "t1": 0.68,
+     "k": false
+    },
+    {
+     "w": "Gary",
+     "t0": 0.68,
+     "t1": 0.96,
+     "k": false
+    },
+    {
+     "w": "have",
+     "t0": 0.96,
+     "t1": 1.17,
+     "k": false
+    },
+    {
+     "w": "eased",
+     "t0": 1.17,
+     "t1": 1.45,
+     "k": false
+    },
+    {
+     "w": "off,",
+     "t0": 1.45,
+     "t1": 1.59,
+     "k": false
+    },
+    {
+     "w": "just",
+     "t0": 1.8,
+     "t1": 2.438,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.438,
+     "t1": 2.692,
+     "k": false
+    },
+    {
+     "w": "little,",
+     "t0": 2.692,
+     "t1": 3.33,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.69,
+     "t1": 3.718,
+     "k": false
+    },
+    {
+     "w": "let",
+     "t0": 3.718,
+     "t1": 3.747,
+     "k": false
+    },
+    {
+     "w": "her",
+     "t0": 3.747,
+     "t1": 3.775,
+     "k": false
+    },
+    {
+     "w": "in?",
+     "t0": 3.775,
+     "t1": 3.794,
+     "k": false
+    },
+    {
+     "w": "Road",
+     "t0": 3.794,
+     "t1": 4.104,
+     "k": false
+    },
+    {
+     "w": "Court",
+     "t0": 4.104,
+     "t1": 4.414,
+     "k": false
+    },
+    {
+     "w": "can't",
+     "t0": 4.414,
+     "t1": 4.801,
+     "k": false
+    },
+    {
+     "w": "decide",
+     "t0": 4.801,
+     "t1": 5.265,
+     "k": false
+    },
+    {
+     "w": "this",
+     "t0": 5.265,
+     "t1": 5.498,
+     "k": false
+    },
+    {
+     "w": "one.",
+     "t0": 5.498,
+     "t1": 5.73,
+     "k": false
+    },
+    {
+     "w": "You're",
+     "t0": 6.07,
+     "t1": 6.276,
+     "k": true
+    },
+    {
+     "w": "the",
+     "t0": 6.276,
+     "t1": 6.413,
+     "k": false
+    },
+    {
+     "w": "jury.",
+     "t0": 6.413,
+     "t1": 6.825,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 73.57,
+   "dur": 4.745,
+   "say": "Gary, or Tasha? Comment G, or T. Follow for case nine.",
+   "words": [
+    {
+     "w": "Gary,",
+     "t0": 0.26,
+     "t1": 1.2,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 1.48,
+     "t1": 1.374,
+     "k": false
+    },
+    {
+     "w": "Tasha?",
+     "t0": 1.374,
+     "t1": 1.162,
+     "k": false
+    },
+    {
+     "w": "Comment",
+     "t0": 1.162,
+     "t1": 2.103,
+     "k": false
+    },
+    {
+     "w": "G,",
+     "t0": 2.103,
+     "t1": 2.73,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 2.96,
+     "t1": 2.818,
+     "k": false
+    },
+    {
+     "w": "T.",
+     "t0": 2.818,
+     "t1": 2.605,
+     "k": true
+    },
+    {
+     "w": "Follow",
+     "t0": 2.605,
+     "t1": 3.071,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 3.071,
+     "t1": 3.35,
+     "k": false
+    },
+    {
+     "w": "case",
+     "t0": 3.35,
+     "t1": 3.723,
+     "k": false
+    },
+    {
+     "w": "nine.",
+     "t0": 3.723,
+     "t1": 4.095,
+     "k": true
+    }
+   ]
+  }
+ ]
+}
