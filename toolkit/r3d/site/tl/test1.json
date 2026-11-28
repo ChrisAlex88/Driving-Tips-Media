@@ -1,0 +1,1234 @@
+{
+ "total": 67.885,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 5.995,
+   "say": "What actually happens on your driving test? From the moment you arrive, to the result. Part one.",
+   "words": [
+    {
+     "w": "What",
+     "t0": 0.16,
+     "t1": 0.349,
+     "k": false
+    },
+    {
+     "w": "actually",
+     "t0": 0.349,
+     "t1": 0.915,
+     "k": false
+    },
+    {
+     "w": "happens",
+     "t0": 0.915,
+     "t1": 1.293,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.293,
+     "t1": 1.419,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.419,
+     "t1": 1.608,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 1.608,
+     "t1": 2.048,
+     "k": false
+    },
+    {
+     "w": "test?",
+     "t0": 2.048,
+     "t1": 2.3,
+     "k": false
+    },
+    {
+     "w": "From",
+     "t0": 2.63,
+     "t1": 2.859,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.859,
+     "t1": 2.973,
+     "k": false
+    },
+    {
+     "w": "moment",
+     "t0": 2.973,
+     "t1": 3.373,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 3.373,
+     "t1": 3.544,
+     "k": false
+    },
+    {
+     "w": "arrive,",
+     "t0": 3.544,
+     "t1": 3.83,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 3.98,
+     "t1": 4.171,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.171,
+     "t1": 4.298,
+     "k": false
+    },
+    {
+     "w": "result.",
+     "t0": 4.298,
+     "t1": 4.68,
+     "k": false
+    },
+    {
+     "w": "Part",
+     "t0": 5.01,
+     "t1": 5.344,
+     "k": false
+    },
+    {
+     "w": "one.",
+     "t0": 5.344,
+     "t1": 5.595,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 5.995,
+   "dur": 5.705,
+   "say": "First. You can bring your instructor along. They can sit in and watch. But they can't help.",
+   "words": [
+    {
+     "w": "First.",
+     "t0": 0.26,
+     "t1": 0.607,
+     "k": false
+    },
+    {
+     "w": "You",
+     "t0": 0.607,
+     "t1": 0.81,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 0.81,
+     "t1": 1.014,
+     "k": true
+    },
+    {
+     "w": "bring",
+     "t0": 1.014,
+     "t1": 1.285,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.285,
+     "t1": 1.488,
+     "k": false
+    },
+    {
+     "w": "instructor",
+     "t0": 1.488,
+     "t1": 2.099,
+     "k": false
+    },
+    {
+     "w": "along.",
+     "t0": 2.099,
+     "t1": 2.37,
+     "k": false
+    },
+    {
+     "w": "They",
+     "t0": 2.65,
+     "t1": 2.913,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 2.913,
+     "t1": 3.177,
+     "k": false
+    },
+    {
+     "w": "sit",
+     "t0": 3.177,
+     "t1": 3.44,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 3.44,
+     "t1": 3.616,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.616,
+     "t1": 3.879,
+     "k": false
+    },
+    {
+     "w": "watch.",
+     "t0": 3.879,
+     "t1": 4.23,
+     "k": false
+    },
+    {
+     "w": "But",
+     "t0": 4.59,
+     "t1": 4.743,
+     "k": false
+    },
+    {
+     "w": "they",
+     "t0": 4.743,
+     "t1": 4.896,
+     "k": false
+    },
+    {
+     "w": "can't",
+     "t0": 4.896,
+     "t1": 5.151,
+     "k": false
+    },
+    {
+     "w": "help.",
+     "t0": 5.151,
+     "t1": 5.355,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 11.7,
+   "dur": 7.825,
+   "say": "Then, the eyesight check. Before you get in the car, the examiner points at a parked car, and asks you to read its number plate.",
+   "words": [
+    {
+     "w": "Then,",
+     "t0": 0.26,
+     "t1": 0.441,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.441,
+     "t1": 0.605,
+     "k": false
+    },
+    {
+     "w": "eyesight",
+     "t0": 0.605,
+     "t1": 1.094,
+     "k": false
+    },
+    {
+     "w": "check.",
+     "t0": 1.094,
+     "t1": 1.42,
+     "k": false
+    },
+    {
+     "w": "Before",
+     "t0": 1.96,
+     "t1": 2.279,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.279,
+     "t1": 2.471,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 2.471,
+     "t1": 2.663,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 2.663,
+     "t1": 2.791,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.791,
+     "t1": 2.918,
+     "k": false
+    },
+    {
+     "w": "car,",
+     "t0": 2.918,
+     "t1": 3.11,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.44,
+     "t1": 3.578,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 3.578,
+     "t1": 4.129,
+     "k": false
+    },
+    {
+     "w": "points",
+     "t0": 4.129,
+     "t1": 4.543,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 4.543,
+     "t1": 4.681,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 4.681,
+     "t1": 4.819,
+     "k": false
+    },
+    {
+     "w": "parked",
+     "t0": 4.819,
+     "t1": 5.163,
+     "k": false
+    },
+    {
+     "w": "car,",
+     "t0": 5.163,
+     "t1": 5.37,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 5.67,
+     "t1": 5.851,
+     "k": false
+    },
+    {
+     "w": "asks",
+     "t0": 5.851,
+     "t1": 6.091,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 6.091,
+     "t1": 6.272,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 6.272,
+     "t1": 6.452,
+     "k": false
+    },
+    {
+     "w": "read",
+     "t0": 6.452,
+     "t1": 6.693,
+     "k": false
+    },
+    {
+     "w": "its",
+     "t0": 6.693,
+     "t1": 6.873,
+     "k": false
+    },
+    {
+     "w": "number",
+     "t0": 6.873,
+     "t1": 7.174,
+     "k": false
+    },
+    {
+     "w": "plate.",
+     "t0": 7.174,
+     "t1": 7.475,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 19.525,
+   "dur": 6.735,
+   "say": "It's twenty metres away. That's about five car lengths. For an old style plate, twenty point five.",
+   "words": [
+    {
+     "w": "It's",
+     "t0": 0.26,
+     "t1": 0.468,
+     "k": false
+    },
+    {
+     "w": "twenty",
+     "t0": 0.468,
+     "t1": 0.885,
+     "k": true
+    },
+    {
+     "w": "metres",
+     "t0": 0.885,
+     "t1": 1.302,
+     "k": false
+    },
+    {
+     "w": "away.",
+     "t0": 1.302,
+     "t1": 1.58,
+     "k": false
+    },
+    {
+     "w": "That's",
+     "t0": 1.92,
+     "t1": 2.236,
+     "k": false
+    },
+    {
+     "w": "about",
+     "t0": 2.236,
+     "t1": 2.631,
+     "k": false
+    },
+    {
+     "w": "five",
+     "t0": 2.631,
+     "t1": 2.948,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 2.948,
+     "t1": 3.185,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 3.185,
+     "t1": 3.58,
+     "k": true
+    },
+    {
+     "w": "For",
+     "t0": 3.9,
+     "t1": 4.078,
+     "k": false
+    },
+    {
+     "w": "an",
+     "t0": 4.078,
+     "t1": 4.197,
+     "k": false
+    },
+    {
+     "w": "old",
+     "t0": 4.197,
+     "t1": 4.435,
+     "k": false
+    },
+    {
+     "w": "style",
+     "t0": 4.435,
+     "t1": 4.733,
+     "k": false
+    },
+    {
+     "w": "plate,",
+     "t0": 4.733,
+     "t1": 5.03,
+     "k": false
+    },
+    {
+     "w": "twenty",
+     "t0": 5.25,
+     "t1": 5.664,
+     "k": false
+    },
+    {
+     "w": "point",
+     "t0": 5.664,
+     "t1": 6.009,
+     "k": false
+    },
+    {
+     "w": "five.",
+     "t0": 6.009,
+     "t1": 6.285,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 26.26,
+   "dur": 5.175,
+   "say": "Can't read it? Your test ends, right there. Before you've even started the engine.",
+   "words": [
+    {
+     "w": "Can't",
+     "t0": 0.26,
+     "t1": 0.537,
+     "k": false
+    },
+    {
+     "w": "read",
+     "t0": 0.537,
+     "t1": 0.759,
+     "k": false
+    },
+    {
+     "w": "it?",
+     "t0": 0.759,
+     "t1": 0.87,
+     "k": false
+    },
+    {
+     "w": "Your",
+     "t0": 1.12,
+     "t1": 1.54,
+     "k": false
+    },
+    {
+     "w": "test",
+     "t0": 1.54,
+     "t1": 2.1,
+     "k": false
+    },
+    {
+     "w": "ends,",
+     "t0": 2.1,
+     "t1": 2.66,
+     "k": true
+    },
+    {
+     "w": "right",
+     "t0": 3.02,
+     "t1": 2.744,
+     "k": false
+    },
+    {
+     "w": "there.",
+     "t0": 2.744,
+     "t1": 2.538,
+     "k": false
+    },
+    {
+     "w": "Before",
+     "t0": 2.538,
+     "t1": 2.932,
+     "k": false
+    },
+    {
+     "w": "you've",
+     "t0": 2.932,
+     "t1": 3.247,
+     "k": false
+    },
+    {
+     "w": "even",
+     "t0": 3.247,
+     "t1": 3.642,
+     "k": false
+    },
+    {
+     "w": "started",
+     "t0": 3.642,
+     "t1": 4.194,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.194,
+     "t1": 4.352,
+     "k": false
+    },
+    {
+     "w": "engine.",
+     "t0": 4.352,
+     "t1": 4.825,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 31.435,
+   "dur": 4.525,
+   "say": "Need glasses to read it? Then you must wear them, for the whole drive.",
+   "words": [
+    {
+     "w": "Need",
+     "t0": 0.26,
+     "t1": 0.529,
+     "k": false
+    },
+    {
+     "w": "glasses",
+     "t0": 0.529,
+     "t1": 0.934,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 0.934,
+     "t1": 1.136,
+     "k": false
+    },
+    {
+     "w": "read",
+     "t0": 1.136,
+     "t1": 1.405,
+     "k": false
+    },
+    {
+     "w": "it?",
+     "t0": 1.405,
+     "t1": 1.54,
+     "k": false
+    },
+    {
+     "w": "Then",
+     "t0": 1.89,
+     "t1": 2.1,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.1,
+     "t1": 2.31,
+     "k": false
+    },
+    {
+     "w": "must",
+     "t0": 2.31,
+     "t1": 2.59,
+     "k": true
+    },
+    {
+     "w": "wear",
+     "t0": 2.59,
+     "t1": 2.8,
+     "k": false
+    },
+    {
+     "w": "them,",
+     "t0": 2.8,
+     "t1": 3.01,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 3.18,
+     "t1": 3.393,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.393,
+     "t1": 3.535,
+     "k": false
+    },
+    {
+     "w": "whole",
+     "t0": 3.535,
+     "t1": 3.82,
+     "k": false
+    },
+    {
+     "w": "drive.",
+     "t0": 3.82,
+     "t1": 4.175,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 35.96,
+   "dur": 5.175,
+   "say": "Tip: practise reading number plates from five car lengths away, before test day.",
+   "words": [
+    {
+     "w": "Tip:",
+     "t0": 0.26,
+     "t1": 0.41,
+     "k": false
+    },
+    {
+     "w": "practise",
+     "t0": 0.65,
+     "t1": 1.116,
+     "k": false
+    },
+    {
+     "w": "reading",
+     "t0": 1.116,
+     "t1": 1.516,
+     "k": false
+    },
+    {
+     "w": "number",
+     "t0": 1.516,
+     "t1": 1.849,
+     "k": false
+    },
+    {
+     "w": "plates",
+     "t0": 1.849,
+     "t1": 2.248,
+     "k": false
+    },
+    {
+     "w": "from",
+     "t0": 2.248,
+     "t1": 2.515,
+     "k": false
+    },
+    {
+     "w": "five",
+     "t0": 2.515,
+     "t1": 2.781,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 2.781,
+     "t1": 2.981,
+     "k": false
+    },
+    {
+     "w": "lengths",
+     "t0": 2.981,
+     "t1": 3.314,
+     "k": false
+    },
+    {
+     "w": "away,",
+     "t0": 3.314,
+     "t1": 3.58,
+     "k": false
+    },
+    {
+     "w": "before",
+     "t0": 3.91,
+     "t1": 4.291,
+     "k": true
+    },
+    {
+     "w": "test",
+     "t0": 4.291,
+     "t1": 4.596,
+     "k": false
+    },
+    {
+     "w": "day.",
+     "t0": 4.596,
+     "t1": 4.825,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 41.135,
+   "dur": 6.215,
+   "say": "Next, in the car, the tell me question. Get it wrong, and it's one driving fault. Not a fail.",
+   "words": [
+    {
+     "w": "Next,",
+     "t0": 0.26,
+     "t1": 0.64,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 0.64,
+     "t1": 0.815,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.815,
+     "t1": 0.991,
+     "k": false
+    },
+    {
+     "w": "car,",
+     "t0": 0.991,
+     "t1": 1.255,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.255,
+     "t1": 1.373,
+     "k": false
+    },
+    {
+     "w": "tell",
+     "t0": 1.373,
+     "t1": 1.55,
+     "k": true
+    },
+    {
+     "w": "me",
+     "t0": 1.55,
+     "t1": 1.728,
+     "k": false
+    },
+    {
+     "w": "question.",
+     "t0": 1.728,
+     "t1": 2.2,
+     "k": false
+    },
+    {
+     "w": "Get",
+     "t0": 2.57,
+     "t1": 2.818,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 2.818,
+     "t1": 2.983,
+     "k": false
+    },
+    {
+     "w": "wrong,",
+     "t0": 2.983,
+     "t1": 3.23,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.36,
+     "t1": 3.579,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 3.579,
+     "t1": 3.798,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 3.798,
+     "t1": 4.017,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 4.017,
+     "t1": 4.528,
+     "k": false
+    },
+    {
+     "w": "fault.",
+     "t0": 4.528,
+     "t1": 4.82,
+     "k": true
+    },
+    {
+     "w": "Not",
+     "t0": 5.17,
+     "t1": 5.402,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 5.402,
+     "t1": 5.556,
+     "k": false
+    },
+    {
+     "w": "fail.",
+     "t0": 5.556,
+     "t1": 5.865,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 47.35,
+   "dur": 5.505,
+   "say": "You'll see the examiner making notes. Don't panic. It doesn't mean you've made a mistake.",
+   "words": [
+    {
+     "w": "You'll",
+     "t0": 0.26,
+     "t1": 0.54,
+     "k": false
+    },
+    {
+     "w": "see",
+     "t0": 0.54,
+     "t1": 0.75,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.75,
+     "t1": 0.89,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 0.89,
+     "t1": 1.45,
+     "k": false
+    },
+    {
+     "w": "making",
+     "t0": 1.45,
+     "t1": 1.87,
+     "k": false
+    },
+    {
+     "w": "notes.",
+     "t0": 1.87,
+     "t1": 2.22,
+     "k": true
+    },
+    {
+     "w": "Don't",
+     "t0": 2.53,
+     "t1": 2.82,
+     "k": false
+    },
+    {
+     "w": "panic.",
+     "t0": 2.82,
+     "t1": 3.11,
+     "k": false
+    },
+    {
+     "w": "It",
+     "t0": 3.53,
+     "t1": 3.642,
+     "k": false
+    },
+    {
+     "w": "doesn't",
+     "t0": 3.642,
+     "t1": 3.978,
+     "k": false
+    },
+    {
+     "w": "mean",
+     "t0": 3.978,
+     "t1": 4.202,
+     "k": false
+    },
+    {
+     "w": "you've",
+     "t0": 4.202,
+     "t1": 4.427,
+     "k": false
+    },
+    {
+     "w": "made",
+     "t0": 4.427,
+     "t1": 4.651,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 4.651,
+     "t1": 4.763,
+     "k": false
+    },
+    {
+     "w": "mistake.",
+     "t0": 4.763,
+     "t1": 5.155,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 52.855,
+   "dur": 7.265,
+   "say": "Then you drive, for around thirty five minutes. Most of it independent. All kinds of roads, but no motorways.",
+   "words": [
+    {
+     "w": "Then",
+     "t0": 0.26,
+     "t1": 0.456,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.456,
+     "t1": 0.653,
+     "k": false
+    },
+    {
+     "w": "drive,",
+     "t0": 0.653,
+     "t1": 0.98,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 1.2,
+     "t1": 1.391,
+     "k": false
+    },
+    {
+     "w": "around",
+     "t0": 1.391,
+     "t1": 1.774,
+     "k": false
+    },
+    {
+     "w": "thirty",
+     "t0": 1.774,
+     "t1": 2.092,
+     "k": false
+    },
+    {
+     "w": "five",
+     "t0": 2.092,
+     "t1": 2.347,
+     "k": false
+    },
+    {
+     "w": "minutes.",
+     "t0": 2.348,
+     "t1": 2.73,
+     "k": true
+    },
+    {
+     "w": "Most",
+     "t0": 3.1,
+     "t1": 3.428,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 3.428,
+     "t1": 3.559,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 3.559,
+     "t1": 3.69,
+     "k": false
+    },
+    {
+     "w": "independent.",
+     "t0": 3.69,
+     "t1": 4.41,
+     "k": true
+    },
+    {
+     "w": "All",
+     "t0": 4.75,
+     "t1": 4.944,
+     "k": false
+    },
+    {
+     "w": "kinds",
+     "t0": 4.944,
+     "t1": 5.332,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 5.332,
+     "t1": 5.462,
+     "k": false
+    },
+    {
+     "w": "roads,",
+     "t0": 5.462,
+     "t1": 5.785,
+     "k": false
+    },
+    {
+     "w": "but",
+     "t0": 5.785,
+     "t1": 6.011,
+     "k": false
+    },
+    {
+     "w": "no",
+     "t0": 6.011,
+     "t1": 6.237,
+     "k": false
+    },
+    {
+     "w": "motorways.",
+     "t0": 6.237,
+     "t1": 6.915,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 60.12,
+   "dur": 7.765,
+   "say": "Part two: what happens out on the road. Sat nav, pulling over, and the emergency stop. Follow, so you don't miss it.",
+   "words": [
+    {
+     "w": "Part",
+     "t0": 0.26,
+     "t1": 0.565,
+     "k": false
+    },
+    {
+     "w": "two:",
+     "t0": 0.565,
+     "t1": 0.795,
+     "k": true
+    },
+    {
+     "w": "what",
+     "t0": 0.795,
+     "t1": 0.993,
+     "k": false
+    },
+    {
+     "w": "happens",
+     "t0": 0.993,
+     "t1": 1.391,
+     "k": false
+    },
+    {
+     "w": "out",
+     "t0": 1.391,
+     "t1": 1.59,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.59,
+     "t1": 1.722,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.722,
+     "t1": 1.855,
+     "k": false
+    },
+    {
+     "w": "road.",
+     "t0": 1.855,
+     "t1": 2.12,
+     "k": false
+    },
+    {
+     "w": "Sat",
+     "t0": 2.49,
+     "t1": 2.81,
+     "k": false
+    },
+    {
+     "w": "nav,",
+     "t0": 2.81,
+     "t1": 3.13,
+     "k": false
+    },
+    {
+     "w": "pulling",
+     "t0": 3.34,
+     "t1": 3.723,
+     "k": false
+    },
+    {
+     "w": "over,",
+     "t0": 3.723,
+     "t1": 4.03,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 4.16,
+     "t1": 4.345,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.345,
+     "t1": 4.468,
+     "k": false
+    },
+    {
+     "w": "emergency",
+     "t0": 4.468,
+     "t1": 5.084,
+     "k": false
+    },
+    {
+     "w": "stop.",
+     "t0": 5.084,
+     "t1": 5.33,
+     "k": true
+    },
+    {
+     "w": "Follow,",
+     "t0": 5.82,
+     "t1": 5.806,
+     "k": false
+    },
+    {
+     "w": "so",
+     "t0": 5.806,
+     "t1": 6.051,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 6.051,
+     "t1": 6.297,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 6.297,
+     "t1": 6.706,
+     "k": false
+    },
+    {
+     "w": "miss",
+     "t0": 6.706,
+     "t1": 6.951,
+     "k": false
+    },
+    {
+     "w": "it.",
+     "t0": 6.951,
+     "t1": 7.115,
+     "k": false
+    }
+   ]
+  }
+ ]
+}

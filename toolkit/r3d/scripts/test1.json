@@ -1,0 +1,57 @@
+[
+ {
+  "say": "What actually happens on your driving test? From the moment you arrive, to the result. Part *one.*",
+  "lead": 0.1,
+  "hold": 0.35
+ },
+ {
+  "say": "First. You *can* bring your instructor along. They can sit in and watch. But they can't *help.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Then, the eyesight check. Before you get in the car, the examiner points at a parked car, and asks you to read its number *plate.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "It's *twenty* metres away. That's about five car *lengths.* For an old style plate, twenty point *five.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Can't read it? Your test *ends,* right there. Before you've even started the *engine.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Need glasses to read it? Then you *must* wear them, for the whole drive.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Tip: practise reading number plates from five car lengths away, *before* test day.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Next, in the car, the *tell* me question. Get it wrong, and it's one driving *fault.* Not a *fail.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "You'll see the examiner making *notes.* Don't panic. It doesn't mean you've made a *mistake.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Then you drive, for around thirty five *minutes.* Most of it *independent.* All kinds of roads, but no *motorways.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Part *two:* what happens out on the road. Sat nav, pulling over, and the emergency *stop.* Follow, so you don't miss it.",
+  "lead": 0.2,
+  "hold": 0.6
+ }
+]
