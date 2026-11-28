@@ -1,0 +1,1321 @@
+{
+ "total": 84.32,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 9.425,
+   "say": "Six dashboard warning lights. Most drivers only know two. Red means stop as soon as it's safe. Amber means get it checked. Pause and play along.",
+   "words": [
+    {
+     "w": "Six",
+     "t0": 0.16,
+     "t1": 0.429,
+     "k": false
+    },
+    {
+     "w": "dashboard",
+     "t0": 0.429,
+     "t1": 0.9,
+     "k": false
+    },
+    {
+     "w": "warning",
+     "t0": 0.9,
+     "t1": 1.304,
+     "k": false
+    },
+    {
+     "w": "lights.",
+     "t0": 1.304,
+     "t1": 1.64,
+     "k": false
+    },
+    {
+     "w": "Most",
+     "t0": 1.91,
+     "t1": 2.267,
+     "k": false
+    },
+    {
+     "w": "drivers",
+     "t0": 2.267,
+     "t1": 2.766,
+     "k": false
+    },
+    {
+     "w": "only",
+     "t0": 2.766,
+     "t1": 3.122,
+     "k": false
+    },
+    {
+     "w": "know",
+     "t0": 3.122,
+     "t1": 3.336,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 3.336,
+     "t1": 3.55,
+     "k": true
+    },
+    {
+     "w": "Red",
+     "t0": 3.86,
+     "t1": 4.06,
+     "k": false
+    },
+    {
+     "w": "means",
+     "t0": 4.06,
+     "t1": 4.393,
+     "k": false
+    },
+    {
+     "w": "stop",
+     "t0": 4.393,
+     "t1": 4.66,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 4.66,
+     "t1": 4.793,
+     "k": false
+    },
+    {
+     "w": "soon",
+     "t0": 4.793,
+     "t1": 5.06,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 5.06,
+     "t1": 5.193,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 5.193,
+     "t1": 5.393,
+     "k": false
+    },
+    {
+     "w": "safe.",
+     "t0": 5.393,
+     "t1": 5.66,
+     "k": false
+    },
+    {
+     "w": "Amber",
+     "t0": 6.12,
+     "t1": 6.394,
+     "k": false
+    },
+    {
+     "w": "means",
+     "t0": 6.394,
+     "t1": 6.736,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 6.736,
+     "t1": 6.941,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 6.941,
+     "t1": 7.078,
+     "k": false
+    },
+    {
+     "w": "checked.",
+     "t0": 7.078,
+     "t1": 7.42,
+     "k": true
+    },
+    {
+     "w": "Pause",
+     "t0": 7.74,
+     "t1": 8.069,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 8.069,
+     "t1": 8.316,
+     "k": false
+    },
+    {
+     "w": "play",
+     "t0": 8.316,
+     "t1": 8.646,
+     "k": false
+    },
+    {
+     "w": "along.",
+     "t0": 8.646,
+     "t1": 8.975,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 9.425,
+   "dur": 4.275,
+   "say": "Number one. It's red. What does it mean?",
+   "words": [
+    {
+     "w": "Number",
+     "t0": 0.26,
+     "t1": 1.104,
+     "k": false
+    },
+    {
+     "w": "one.",
+     "t0": 1.104,
+     "t1": 1.61,
+     "k": true
+    },
+    {
+     "w": "It's",
+     "t0": 1.88,
+     "t1": 1.706,
+     "k": false
+    },
+    {
+     "w": "red.",
+     "t0": 1.706,
+     "t1": 1.533,
+     "k": false
+    },
+    {
+     "w": "What",
+     "t0": 1.533,
+     "t1": 1.806,
+     "k": false
+    },
+    {
+     "w": "does",
+     "t0": 1.806,
+     "t1": 2.079,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 2.079,
+     "t1": 2.261,
+     "k": false
+    },
+    {
+     "w": "mean?",
+     "t0": 2.261,
+     "t1": 2.625,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 13.7,
+   "dur": 7.425,
+   "say": "Low oil pressure. Stop when it's safe, engine off, and check the oil. Keep driving, and you could wreck the engine.",
+   "words": [
+    {
+     "w": "Low",
+     "t0": 0.26,
+     "t1": 0.544,
+     "k": false
+    },
+    {
+     "w": "oil",
+     "t0": 0.544,
+     "t1": 0.827,
+     "k": false
+    },
+    {
+     "w": "pressure.",
+     "t0": 0.827,
+     "t1": 1.3,
+     "k": true
+    },
+    {
+     "w": "Stop",
+     "t0": 1.65,
+     "t1": 1.916,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 1.916,
+     "t1": 2.115,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 2.115,
+     "t1": 2.314,
+     "k": false
+    },
+    {
+     "w": "safe,",
+     "t0": 2.314,
+     "t1": 2.58,
+     "k": false
+    },
+    {
+     "w": "engine",
+     "t0": 2.77,
+     "t1": 3.228,
+     "k": false
+    },
+    {
+     "w": "off,",
+     "t0": 3.228,
+     "t1": 3.38,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.51,
+     "t1": 3.748,
+     "k": false
+    },
+    {
+     "w": "check",
+     "t0": 3.748,
+     "t1": 4.064,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.064,
+     "t1": 4.222,
+     "k": false
+    },
+    {
+     "w": "oil.",
+     "t0": 4.223,
+     "t1": 4.46,
+     "k": true
+    },
+    {
+     "w": "Keep",
+     "t0": 4.82,
+     "t1": 5.093,
+     "k": false
+    },
+    {
+     "w": "driving,",
+     "t0": 5.093,
+     "t1": 5.57,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 5.69,
+     "t1": 5.883,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 5.883,
+     "t1": 6.076,
+     "k": false
+    },
+    {
+     "w": "could",
+     "t0": 6.076,
+     "t1": 6.268,
+     "k": false
+    },
+    {
+     "w": "wreck",
+     "t0": 6.268,
+     "t1": 6.461,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.461,
+     "t1": 6.59,
+     "k": false
+    },
+    {
+     "w": "engine.",
+     "t0": 6.59,
+     "t1": 6.975,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 21.125,
+   "dur": 4.265,
+   "say": "Number two. Red again. What's this one?",
+   "words": [
+    {
+     "w": "Number",
+     "t0": 0.26,
+     "t1": 0.679,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 0.679,
+     "t1": 0.93,
+     "k": true
+    },
+    {
+     "w": "Red",
+     "t0": 1.08,
+     "t1": 1.341,
+     "k": false
+    },
+    {
+     "w": "again.",
+     "t0": 1.341,
+     "t1": 1.69,
+     "k": false
+    },
+    {
+     "w": "What's",
+     "t0": 1.84,
+     "t1": 2.15,
+     "k": false
+    },
+    {
+     "w": "this",
+     "t0": 2.15,
+     "t1": 2.382,
+     "k": false
+    },
+    {
+     "w": "one?",
+     "t0": 2.383,
+     "t1": 2.615,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 25.39,
+   "dur": 6.905,
+   "say": "Battery charging fault. The car's running on battery power, and it could cut out. Get it checked straight away.",
+   "words": [
+    {
+     "w": "Battery",
+     "t0": 0.26,
+     "t1": 0.703,
+     "k": true
+    },
+    {
+     "w": "charging",
+     "t0": 0.703,
+     "t1": 1.294,
+     "k": false
+    },
+    {
+     "w": "fault.",
+     "t0": 1.294,
+     "t1": 1.59,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 1.96,
+     "t1": 2.114,
+     "k": false
+    },
+    {
+     "w": "car's",
+     "t0": 2.114,
+     "t1": 2.422,
+     "k": false
+    },
+    {
+     "w": "running",
+     "t0": 2.422,
+     "t1": 2.807,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 2.807,
+     "t1": 2.96,
+     "k": false
+    },
+    {
+     "w": "battery",
+     "t0": 2.96,
+     "t1": 3.422,
+     "k": false
+    },
+    {
+     "w": "power,",
+     "t0": 3.422,
+     "t1": 3.73,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.86,
+     "t1": 4.059,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 4.059,
+     "t1": 4.192,
+     "k": false
+    },
+    {
+     "w": "could",
+     "t0": 4.192,
+     "t1": 4.391,
+     "k": false
+    },
+    {
+     "w": "cut",
+     "t0": 4.391,
+     "t1": 4.591,
+     "k": false
+    },
+    {
+     "w": "out.",
+     "t0": 4.591,
+     "t1": 4.79,
+     "k": false
+    },
+    {
+     "w": "Get",
+     "t0": 5.2,
+     "t1": 5.388,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 5.388,
+     "t1": 5.514,
+     "k": false
+    },
+    {
+     "w": "checked",
+     "t0": 5.514,
+     "t1": 5.827,
+     "k": false
+    },
+    {
+     "w": "straight",
+     "t0": 5.827,
+     "t1": 6.204,
+     "k": true
+    },
+    {
+     "w": "away.",
+     "t0": 6.204,
+     "t1": 6.455,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 32.295,
+   "dur": 5.205,
+   "say": "Number three. Red. A circle with an exclamation mark.",
+   "words": [
+    {
+     "w": "Number",
+     "t0": 0.26,
+     "t1": 0.599,
+     "k": false
+    },
+    {
+     "w": "three.",
+     "t0": 0.599,
+     "t1": 0.87,
+     "k": true
+    },
+    {
+     "w": "Red.",
+     "t0": 1.05,
+     "t1": 1.38,
+     "k": false
+    },
+    {
+     "w": "A",
+     "t0": 1.66,
+     "t1": 1.791,
+     "k": false
+    },
+    {
+     "w": "circle",
+     "t0": 1.791,
+     "t1": 2.183,
+     "k": false
+    },
+    {
+     "w": "with",
+     "t0": 2.183,
+     "t1": 2.379,
+     "k": false
+    },
+    {
+     "w": "an",
+     "t0": 2.379,
+     "t1": 2.509,
+     "k": false
+    },
+    {
+     "w": "exclamation",
+     "t0": 2.509,
+     "t1": 3.294,
+     "k": false
+    },
+    {
+     "w": "mark.",
+     "t0": 3.294,
+     "t1": 3.555,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 37.5,
+   "dur": 7.175,
+   "say": "Brake warning. Is the handbrake still on? If not, the brake fluid could be low. Don't drive until it's checked.",
+   "words": [
+    {
+     "w": "Brake",
+     "t0": 0.26,
+     "t1": 0.569,
+     "k": true
+    },
+    {
+     "w": "warning.",
+     "t0": 0.569,
+     "t1": 0.94,
+     "k": false
+    },
+    {
+     "w": "Is",
+     "t0": 1.16,
+     "t1": 1.306,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.306,
+     "t1": 1.453,
+     "k": false
+    },
+    {
+     "w": "handbrake",
+     "t0": 1.453,
+     "t1": 2.111,
+     "k": false
+    },
+    {
+     "w": "still",
+     "t0": 2.111,
+     "t1": 2.404,
+     "k": false
+    },
+    {
+     "w": "on?",
+     "t0": 2.404,
+     "t1": 2.55,
+     "k": true
+    },
+    {
+     "w": "If",
+     "t0": 2.89,
+     "t1": 3.022,
+     "k": false
+    },
+    {
+     "w": "not,",
+     "t0": 3.022,
+     "t1": 3.22,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.37,
+     "t1": 3.505,
+     "k": false
+    },
+    {
+     "w": "brake",
+     "t0": 3.505,
+     "t1": 3.844,
+     "k": false
+    },
+    {
+     "w": "fluid",
+     "t0": 3.844,
+     "t1": 4.25,
+     "k": false
+    },
+    {
+     "w": "could",
+     "t0": 4.25,
+     "t1": 4.454,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 4.454,
+     "t1": 4.657,
+     "k": false
+    },
+    {
+     "w": "low.",
+     "t0": 4.657,
+     "t1": 4.86,
+     "k": false
+    },
+    {
+     "w": "Don't",
+     "t0": 5.21,
+     "t1": 5.539,
+     "k": false
+    },
+    {
+     "w": "drive",
+     "t0": 5.539,
+     "t1": 5.869,
+     "k": false
+    },
+    {
+     "w": "until",
+     "t0": 5.869,
+     "t1": 6.198,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 6.198,
+     "t1": 6.396,
+     "k": false
+    },
+    {
+     "w": "checked.",
+     "t0": 6.396,
+     "t1": 6.725,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 44.675,
+   "dur": 4.835,
+   "say": "Number four. Red. A thermometer in waves.",
+   "words": [
+    {
+     "w": "Number",
+     "t0": 0.26,
+     "t1": 0.66,
+     "k": false
+    },
+    {
+     "w": "four.",
+     "t0": 0.66,
+     "t1": 0.9,
+     "k": true
+    },
+    {
+     "w": "Red.",
+     "t0": 1.07,
+     "t1": 1.4,
+     "k": false
+    },
+    {
+     "w": "A",
+     "t0": 1.66,
+     "t1": 1.829,
+     "k": false
+    },
+    {
+     "w": "thermometer",
+     "t0": 1.829,
+     "t1": 2.592,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 2.592,
+     "t1": 2.761,
+     "k": false
+    },
+    {
+     "w": "waves.",
+     "t0": 2.761,
+     "t1": 3.185,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 49.51,
+   "dur": 6.645,
+   "say": "Engine overheating. Stop when it's safe, and let it cool. Never open the coolant cap when it's hot.",
+   "words": [
+    {
+     "w": "Engine",
+     "t0": 0.26,
+     "t1": 0.691,
+     "k": false
+    },
+    {
+     "w": "overheating.",
+     "t0": 0.691,
+     "t1": 1.41,
+     "k": true
+    },
+    {
+     "w": "Stop",
+     "t0": 1.71,
+     "t1": 1.99,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 1.99,
+     "t1": 2.2,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 2.2,
+     "t1": 2.41,
+     "k": false
+    },
+    {
+     "w": "safe,",
+     "t0": 2.41,
+     "t1": 2.69,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 2.91,
+     "t1": 3.115,
+     "k": false
+    },
+    {
+     "w": "let",
+     "t0": 3.115,
+     "t1": 3.32,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 3.32,
+     "t1": 3.457,
+     "k": false
+    },
+    {
+     "w": "cool.",
+     "t0": 3.457,
+     "t1": 3.73,
+     "k": false
+    },
+    {
+     "w": "Never",
+     "t0": 4.09,
+     "t1": 4.371,
+     "k": false
+    },
+    {
+     "w": "open",
+     "t0": 4.371,
+     "t1": 4.721,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.721,
+     "t1": 4.862,
+     "k": false
+    },
+    {
+     "w": "coolant",
+     "t0": 4.862,
+     "t1": 5.353,
+     "k": false
+    },
+    {
+     "w": "cap",
+     "t0": 5.353,
+     "t1": 5.563,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 5.563,
+     "t1": 5.774,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 5.774,
+     "t1": 5.984,
+     "k": false
+    },
+    {
+     "w": "hot.",
+     "t0": 5.984,
+     "t1": 6.195,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 56.155,
+   "dur": 4.895,
+   "say": "Number five. Amber. The one everyone ignores.",
+   "words": [
+    {
+     "w": "Number",
+     "t0": 0.26,
+     "t1": 0.643,
+     "k": false
+    },
+    {
+     "w": "five.",
+     "t0": 0.643,
+     "t1": 0.95,
+     "k": true
+    },
+    {
+     "w": "Amber.",
+     "t0": 1.19,
+     "t1": 1.61,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 1.85,
+     "t1": 2.005,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 2.005,
+     "t1": 2.237,
+     "k": false
+    },
+    {
+     "w": "everyone",
+     "t0": 2.238,
+     "t1": 2.78,
+     "k": false
+    },
+    {
+     "w": "ignores.",
+     "t0": 2.78,
+     "t1": 3.245,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 61.05,
+   "dur": 7.455,
+   "say": "Engine management light. Get it checked soon. If it's flashing, that's more serious. Ease off, and get it looked at now.",
+   "words": [
+    {
+     "w": "Engine",
+     "t0": 0.26,
+     "t1": 0.614,
+     "k": false
+    },
+    {
+     "w": "management",
+     "t0": 0.614,
+     "t1": 1.204,
+     "k": false
+    },
+    {
+     "w": "light.",
+     "t0": 1.204,
+     "t1": 1.44,
+     "k": true
+    },
+    {
+     "w": "Get",
+     "t0": 1.82,
+     "t1": 2.017,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 2.017,
+     "t1": 2.149,
+     "k": false
+    },
+    {
+     "w": "checked",
+     "t0": 2.149,
+     "t1": 2.477,
+     "k": false
+    },
+    {
+     "w": "soon.",
+     "t0": 2.477,
+     "t1": 2.74,
+     "k": false
+    },
+    {
+     "w": "If",
+     "t0": 3.05,
+     "t1": 3.224,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 3.224,
+     "t1": 3.486,
+     "k": false
+    },
+    {
+     "w": "flashing,",
+     "t0": 3.486,
+     "t1": 4.008,
+     "k": true
+    },
+    {
+     "w": "that's",
+     "t0": 4.008,
+     "t1": 4.289,
+     "k": false
+    },
+    {
+     "w": "more",
+     "t0": 4.289,
+     "t1": 4.499,
+     "k": false
+    },
+    {
+     "w": "serious.",
+     "t0": 4.499,
+     "t1": 4.99,
+     "k": false
+    },
+    {
+     "w": "Ease",
+     "t0": 5.32,
+     "t1": 5.596,
+     "k": false
+    },
+    {
+     "w": "off,",
+     "t0": 5.596,
+     "t1": 5.78,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 5.92,
+     "t1": 6.111,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 6.111,
+     "t1": 6.303,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 6.303,
+     "t1": 6.431,
+     "k": false
+    },
+    {
+     "w": "looked",
+     "t0": 6.431,
+     "t1": 6.686,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 6.686,
+     "t1": 6.814,
+     "k": false
+    },
+    {
+     "w": "now.",
+     "t0": 6.814,
+     "t1": 7.005,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 68.505,
+   "dur": 4.605,
+   "say": "Number six. Amber. It looks like a horseshoe.",
+   "words": [
+    {
+     "w": "Number",
+     "t0": 0.26,
+     "t1": 0.643,
+     "k": false
+    },
+    {
+     "w": "six.",
+     "t0": 0.643,
+     "t1": 0.95,
+     "k": true
+    },
+    {
+     "w": "Amber.",
+     "t0": 1.17,
+     "t1": 1.67,
+     "k": false
+    },
+    {
+     "w": "It",
+     "t0": 1.81,
+     "t1": 1.931,
+     "k": false
+    },
+    {
+     "w": "looks",
+     "t0": 1.931,
+     "t1": 2.172,
+     "k": false
+    },
+    {
+     "w": "like",
+     "t0": 2.172,
+     "t1": 2.413,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.413,
+     "t1": 2.533,
+     "k": false
+    },
+    {
+     "w": "horseshoe.",
+     "t0": 2.533,
+     "t1": 2.955,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 73.11,
+   "dur": 5.945,
+   "say": "Tyre pressure warning. One or more tyres could be low. Check them at the next safe place.",
+   "words": [
+    {
+     "w": "Tyre",
+     "t0": 0.26,
+     "t1": 0.572,
+     "k": false
+    },
+    {
+     "w": "pressure",
+     "t0": 0.572,
+     "t1": 0.962,
+     "k": true
+    },
+    {
+     "w": "warning.",
+     "t0": 0.962,
+     "t1": 1.43,
+     "k": false
+    },
+    {
+     "w": "One",
+     "t0": 1.79,
+     "t1": 2.04,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 2.04,
+     "t1": 2.206,
+     "k": false
+    },
+    {
+     "w": "more",
+     "t0": 2.206,
+     "t1": 2.455,
+     "k": false
+    },
+    {
+     "w": "tyres",
+     "t0": 2.455,
+     "t1": 2.871,
+     "k": false
+    },
+    {
+     "w": "could",
+     "t0": 2.871,
+     "t1": 3.121,
+     "k": false
+    },
+    {
+     "w": "be",
+     "t0": 3.121,
+     "t1": 3.37,
+     "k": false
+    },
+    {
+     "w": "low.",
+     "t0": 3.37,
+     "t1": 3.62,
+     "k": false
+    },
+    {
+     "w": "Check",
+     "t0": 3.92,
+     "t1": 4.172,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 4.172,
+     "t1": 4.361,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 4.361,
+     "t1": 4.487,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.487,
+     "t1": 4.613,
+     "k": false
+    },
+    {
+     "w": "next",
+     "t0": 4.613,
+     "t1": 4.928,
+     "k": false
+    },
+    {
+     "w": "safe",
+     "t0": 4.928,
+     "t1": 5.18,
+     "k": false
+    },
+    {
+     "w": "place.",
+     "t0": 5.18,
+     "t1": 5.495,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 79.055,
+   "dur": 5.265,
+   "say": "How many did you get? Comment your score out of six. Follow for part two.",
+   "words": [
+    {
+     "w": "How",
+     "t0": 0.26,
+     "t1": 0.427,
+     "k": false
+    },
+    {
+     "w": "many",
+     "t0": 0.427,
+     "t1": 0.649,
+     "k": false
+    },
+    {
+     "w": "did",
+     "t0": 0.649,
+     "t1": 0.816,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.816,
+     "t1": 0.983,
+     "k": false
+    },
+    {
+     "w": "get?",
+     "t0": 0.983,
+     "t1": 1.15,
+     "k": false
+    },
+    {
+     "w": "Comment",
+     "t0": 1.44,
+     "t1": 1.909,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.909,
+     "t1": 2.144,
+     "k": false
+    },
+    {
+     "w": "score",
+     "t0": 2.144,
+     "t1": 2.456,
+     "k": true
+    },
+    {
+     "w": "out",
+     "t0": 2.456,
+     "t1": 2.691,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 2.691,
+     "t1": 2.847,
+     "k": false
+    },
+    {
+     "w": "six.",
+     "t0": 2.847,
+     "t1": 3.16,
+     "k": false
+    },
+    {
+     "w": "Follow",
+     "t0": 3.47,
+     "t1": 3.852,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 3.852,
+     "t1": 4.081,
+     "k": false
+    },
+    {
+     "w": "part",
+     "t0": 4.081,
+     "t1": 4.386,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 4.386,
+     "t1": 4.615,
+     "k": true
+    }
+   ]
+  }
+ ]
+}

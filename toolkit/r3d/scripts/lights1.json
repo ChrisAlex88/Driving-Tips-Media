@@ -1,0 +1,16 @@
+[
+ {"say": "Six dashboard warning lights. Most drivers only know *two.* Red means stop as soon as it's safe. Amber means get it *checked.* Pause and play along.", "lead": 0.1, "hold": 0.4},
+ {"say": "Number *one.* It's red. What does it mean?", "lead": 0.2, "hold": 1.6},
+ {"say": "Low oil *pressure.* Stop when it's safe, engine off, and check the *oil.* Keep driving, and you could wreck the *engine.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Number *two.* Red again. What's this one?", "lead": 0.2, "hold": 1.6},
+ {"say": "*Battery* charging fault. The car's running on battery power, and it could cut out. Get it checked *straight* away.", "lead": 0.2, "hold": 0.4},
+ {"say": "Number *three.* Red. A circle with an exclamation mark.", "lead": 0.2, "hold": 1.6},
+ {"say": "*Brake* warning. Is the handbrake still *on?* If not, the brake fluid could be low. Don't drive until it's *checked.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Number *four.* Red. A thermometer in waves.", "lead": 0.2, "hold": 1.6},
+ {"say": "Engine *overheating.* Stop when it's safe, and let it cool. Never open the coolant cap when it's *hot.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Number *five.* Amber. The one everyone *ignores.*", "lead": 0.2, "hold": 1.6},
+ {"say": "Engine management *light.* Get it checked soon. If it's *flashing,* that's more serious. Ease off, and get it looked at *now.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Number *six.* Amber. It looks like a horseshoe.", "lead": 0.2, "hold": 1.6},
+ {"say": "Tyre *pressure* warning. One or more tyres could be low. Check them at the next safe *place.*", "lead": 0.2, "hold": 0.4},
+ {"say": "How many did you get? Comment your *score* out of six. Follow for part *two.*", "lead": 0.2, "hold": 0.6}
+]
