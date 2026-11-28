@@ -1,0 +1,1185 @@
+{
+ "total": 64.78,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 5.955,
+   "say": "Your driving test, part two. Out on the road. Here's what the examiner will ask you to do.",
+   "words": [
+    {
+     "w": "Your",
+     "t0": 0.16,
+     "t1": 0.368,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 0.368,
+     "t1": 0.853,
+     "k": false
+    },
+    {
+     "w": "test,",
+     "t0": 0.853,
+     "t1": 1.13,
+     "k": false
+    },
+    {
+     "w": "part",
+     "t0": 1.3,
+     "t1": 1.677,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 1.677,
+     "t1": 1.96,
+     "k": true
+    },
+    {
+     "w": "Out",
+     "t0": 2.24,
+     "t1": 2.461,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 2.461,
+     "t1": 2.608,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.608,
+     "t1": 2.755,
+     "k": false
+    },
+    {
+     "w": "road.",
+     "t0": 2.755,
+     "t1": 3.05,
+     "k": false
+    },
+    {
+     "w": "Here's",
+     "t0": 3.44,
+     "t1": 3.704,
+     "k": false
+    },
+    {
+     "w": "what",
+     "t0": 3.704,
+     "t1": 3.903,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.903,
+     "t1": 4.035,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 4.035,
+     "t1": 4.564,
+     "k": false
+    },
+    {
+     "w": "will",
+     "t0": 4.564,
+     "t1": 4.762,
+     "k": false
+    },
+    {
+     "w": "ask",
+     "t0": 4.762,
+     "t1": 4.96,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 4.96,
+     "t1": 5.158,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 5.158,
+     "t1": 5.357,
+     "k": false
+    },
+    {
+     "w": "do.",
+     "t0": 5.357,
+     "t1": 5.555,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 5.955,
+   "dur": 7.105,
+   "say": "First, normal driving. The examiner gives you directions. Take the next road on the left. That kind of thing.",
+   "words": [
+    {
+     "w": "First,",
+     "t0": 0.26,
+     "t1": 0.608,
+     "k": false
+    },
+    {
+     "w": "normal",
+     "t0": 0.608,
+     "t1": 1.126,
+     "k": false
+    },
+    {
+     "w": "driving.",
+     "t0": 1.126,
+     "t1": 1.73,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 2.09,
+     "t1": 2.217,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 2.217,
+     "t1": 2.723,
+     "k": false
+    },
+    {
+     "w": "gives",
+     "t0": 2.723,
+     "t1": 2.977,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.977,
+     "t1": 3.167,
+     "k": false
+    },
+    {
+     "w": "directions.",
+     "t0": 3.167,
+     "t1": 3.8,
+     "k": true
+    },
+    {
+     "w": "Take",
+     "t0": 4.06,
+     "t1": 4.338,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.338,
+     "t1": 4.477,
+     "k": false
+    },
+    {
+     "w": "next",
+     "t0": 4.477,
+     "t1": 4.825,
+     "k": false
+    },
+    {
+     "w": "road",
+     "t0": 4.825,
+     "t1": 5.103,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 5.103,
+     "t1": 5.243,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 5.243,
+     "t1": 5.382,
+     "k": false
+    },
+    {
+     "w": "left.",
+     "t0": 5.382,
+     "t1": 5.66,
+     "k": false
+    },
+    {
+     "w": "That",
+     "t0": 5.98,
+     "t1": 6.159,
+     "k": false
+    },
+    {
+     "w": "kind",
+     "t0": 6.159,
+     "t1": 6.457,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 6.457,
+     "t1": 6.576,
+     "k": false
+    },
+    {
+     "w": "thing.",
+     "t0": 6.576,
+     "t1": 6.755,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 13.06,
+   "dur": 7.605,
+   "say": "They'll ask you to pull over, at the side of the road. Then move off again, safely. Mirrors, blind spot, then go.",
+   "words": [
+    {
+     "w": "They'll",
+     "t0": 0.26,
+     "t1": 0.502,
+     "k": false
+    },
+    {
+     "w": "ask",
+     "t0": 0.502,
+     "t1": 0.683,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.683,
+     "t1": 0.865,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 0.865,
+     "t1": 1.046,
+     "k": false
+    },
+    {
+     "w": "pull",
+     "t0": 1.046,
+     "t1": 1.228,
+     "k": true
+    },
+    {
+     "w": "over,",
+     "t0": 1.228,
+     "t1": 1.47,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 1.61,
+     "t1": 1.744,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.744,
+     "t1": 1.877,
+     "k": false
+    },
+    {
+     "w": "side",
+     "t0": 1.877,
+     "t1": 2.145,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 2.145,
+     "t1": 2.279,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.279,
+     "t1": 2.413,
+     "k": false
+    },
+    {
+     "w": "road.",
+     "t0": 2.413,
+     "t1": 2.68,
+     "k": false
+    },
+    {
+     "w": "Then",
+     "t0": 3.13,
+     "t1": 3.492,
+     "k": false
+    },
+    {
+     "w": "move",
+     "t0": 3.492,
+     "t1": 3.975,
+     "k": false
+    },
+    {
+     "w": "off",
+     "t0": 3.975,
+     "t1": 4.217,
+     "k": false
+    },
+    {
+     "w": "again,",
+     "t0": 4.217,
+     "t1": 4.7,
+     "k": false
+    },
+    {
+     "w": "safely.",
+     "t0": 5.08,
+     "t1": 5.342,
+     "k": true
+    },
+    {
+     "w": "Mirrors,",
+     "t0": 5.342,
+     "t1": 6.52,
+     "k": false
+    },
+    {
+     "w": "blind",
+     "t0": 6.7,
+     "t1": 6.726,
+     "k": false
+    },
+    {
+     "w": "spot,",
+     "t0": 6.726,
+     "t1": 6.744,
+     "k": false
+    },
+    {
+     "w": "then",
+     "t0": 6.744,
+     "t1": 7.0,
+     "k": true
+    },
+    {
+     "w": "go.",
+     "t0": 7.0,
+     "t1": 7.255,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 20.665,
+   "dur": 4.525,
+   "say": "You might also do a hill start, or pull out from behind a parked car.",
+   "words": [
+    {
+     "w": "You",
+     "t0": 0.26,
+     "t1": 0.433,
+     "k": false
+    },
+    {
+     "w": "might",
+     "t0": 0.433,
+     "t1": 0.664,
+     "k": false
+    },
+    {
+     "w": "also",
+     "t0": 0.664,
+     "t1": 1.01,
+     "k": false
+    },
+    {
+     "w": "do",
+     "t0": 1.01,
+     "t1": 1.183,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 1.183,
+     "t1": 1.298,
+     "k": false
+    },
+    {
+     "w": "hill",
+     "t0": 1.298,
+     "t1": 1.472,
+     "k": true
+    },
+    {
+     "w": "start,",
+     "t0": 1.472,
+     "t1": 1.76,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 2.09,
+     "t1": 2.234,
+     "k": false
+    },
+    {
+     "w": "pull",
+     "t0": 2.234,
+     "t1": 2.449,
+     "k": false
+    },
+    {
+     "w": "out",
+     "t0": 2.449,
+     "t1": 2.665,
+     "k": false
+    },
+    {
+     "w": "from",
+     "t0": 2.665,
+     "t1": 2.953,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 2.953,
+     "t1": 3.456,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.456,
+     "t1": 3.6,
+     "k": false
+    },
+    {
+     "w": "parked",
+     "t0": 3.6,
+     "t1": 3.959,
+     "k": true
+    },
+    {
+     "w": "car.",
+     "t0": 3.959,
+     "t1": 4.175,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 25.19,
+   "dur": 5.415,
+   "say": "At some point, your show me question. Like washing the windscreen. Do it when it's safe.",
+   "words": [
+    {
+     "w": "At",
+     "t0": 0.26,
+     "t1": 0.404,
+     "k": false
+    },
+    {
+     "w": "some",
+     "t0": 0.404,
+     "t1": 0.62,
+     "k": false
+    },
+    {
+     "w": "point,",
+     "t0": 0.62,
+     "t1": 0.98,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.13,
+     "t1": 1.319,
+     "k": false
+    },
+    {
+     "w": "show",
+     "t0": 1.319,
+     "t1": 1.508,
+     "k": true
+    },
+    {
+     "w": "me",
+     "t0": 1.508,
+     "t1": 1.696,
+     "k": false
+    },
+    {
+     "w": "question.",
+     "t0": 1.696,
+     "t1": 2.2,
+     "k": false
+    },
+    {
+     "w": "Like",
+     "t0": 2.52,
+     "t1": 2.777,
+     "k": false
+    },
+    {
+     "w": "washing",
+     "t0": 2.777,
+     "t1": 3.099,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.099,
+     "t1": 3.227,
+     "k": false
+    },
+    {
+     "w": "windscreen.",
+     "t0": 3.227,
+     "t1": 3.87,
+     "k": false
+    },
+    {
+     "w": "Do",
+     "t0": 4.16,
+     "t1": 4.341,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 4.341,
+     "t1": 4.462,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 4.462,
+     "t1": 4.643,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 4.643,
+     "t1": 4.824,
+     "k": false
+    },
+    {
+     "w": "safe.",
+     "t0": 4.824,
+     "t1": 5.065,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 30.605,
+   "dur": 8.835,
+   "say": "Then, independent driving. Follow a sat nav, or road signs, or both. The examiner sets up the sat nav. You can't use your own.",
+   "words": [
+    {
+     "w": "Then,",
+     "t0": 0.26,
+     "t1": 0.469,
+     "k": false
+    },
+    {
+     "w": "independent",
+     "t0": 0.469,
+     "t1": 1.191,
+     "k": false
+    },
+    {
+     "w": "driving.",
+     "t0": 1.191,
+     "t1": 1.65,
+     "k": false
+    },
+    {
+     "w": "Follow",
+     "t0": 2.03,
+     "t1": 2.43,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.43,
+     "t1": 2.59,
+     "k": false
+    },
+    {
+     "w": "sat",
+     "t0": 2.59,
+     "t1": 2.83,
+     "k": true
+    },
+    {
+     "w": "nav,",
+     "t0": 2.83,
+     "t1": 3.07,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 3.21,
+     "t1": 3.501,
+     "k": false
+    },
+    {
+     "w": "road",
+     "t0": 3.501,
+     "t1": 4.083,
+     "k": false
+    },
+    {
+     "w": "signs,",
+     "t0": 4.083,
+     "t1": 4.81,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 5.21,
+     "t1": 5.064,
+     "k": false
+    },
+    {
+     "w": "both.",
+     "t0": 5.064,
+     "t1": 4.771,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 4.771,
+     "t1": 4.961,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 4.961,
+     "t1": 5.72,
+     "k": false
+    },
+    {
+     "w": "sets",
+     "t0": 5.72,
+     "t1": 6.1,
+     "k": false
+    },
+    {
+     "w": "up",
+     "t0": 6.1,
+     "t1": 6.29,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 6.29,
+     "t1": 6.48,
+     "k": false
+    },
+    {
+     "w": "sat",
+     "t0": 6.48,
+     "t1": 6.765,
+     "k": false
+    },
+    {
+     "w": "nav.",
+     "t0": 6.765,
+     "t1": 7.05,
+     "k": false
+    },
+    {
+     "w": "You",
+     "t0": 7.41,
+     "t1": 7.589,
+     "k": false
+    },
+    {
+     "w": "can't",
+     "t0": 7.589,
+     "t1": 7.888,
+     "k": false
+    },
+    {
+     "w": "use",
+     "t0": 7.888,
+     "t1": 8.127,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 8.127,
+     "t1": 8.306,
+     "k": false
+    },
+    {
+     "w": "own.",
+     "t0": 8.306,
+     "t1": 8.485,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 39.44,
+   "dur": 6.495,
+   "say": "Go the wrong way? It doesn't matter, as long as you drive safely. Not sure where to go? Just ask.",
+   "words": [
+    {
+     "w": "Go",
+     "t0": 0.26,
+     "t1": 0.495,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.495,
+     "t1": 0.651,
+     "k": false
+    },
+    {
+     "w": "wrong",
+     "t0": 0.651,
+     "t1": 0.885,
+     "k": true
+    },
+    {
+     "w": "way?",
+     "t0": 0.885,
+     "t1": 1.12,
+     "k": false
+    },
+    {
+     "w": "It",
+     "t0": 1.39,
+     "t1": 1.517,
+     "k": false
+    },
+    {
+     "w": "doesn't",
+     "t0": 1.517,
+     "t1": 1.897,
+     "k": false
+    },
+    {
+     "w": "matter,",
+     "t0": 1.897,
+     "t1": 2.15,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 2.27,
+     "t1": 2.415,
+     "k": false
+    },
+    {
+     "w": "long",
+     "t0": 2.415,
+     "t1": 2.632,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 2.632,
+     "t1": 2.777,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.777,
+     "t1": 2.994,
+     "k": false
+    },
+    {
+     "w": "drive",
+     "t0": 2.994,
+     "t1": 3.356,
+     "k": false
+    },
+    {
+     "w": "safely.",
+     "t0": 3.356,
+     "t1": 3.79,
+     "k": true
+    },
+    {
+     "w": "Not",
+     "t0": 4.15,
+     "t1": 4.386,
+     "k": false
+    },
+    {
+     "w": "sure",
+     "t0": 4.386,
+     "t1": 4.622,
+     "k": false
+    },
+    {
+     "w": "where",
+     "t0": 4.622,
+     "t1": 4.858,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 4.858,
+     "t1": 5.094,
+     "k": false
+    },
+    {
+     "w": "go?",
+     "t0": 5.094,
+     "t1": 5.33,
+     "k": false
+    },
+    {
+     "w": "Just",
+     "t0": 5.56,
+     "t1": 5.926,
+     "k": false
+    },
+    {
+     "w": "ask.",
+     "t0": 5.926,
+     "t1": 6.145,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 45.935,
+   "dur": 7.755,
+   "say": "And you might get the emergency stop. The examiner raises a hand, and says stop. Stop quickly, but under control.",
+   "words": [
+    {
+     "w": "And",
+     "t0": 0.26,
+     "t1": 0.438,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.438,
+     "t1": 0.616,
+     "k": false
+    },
+    {
+     "w": "might",
+     "t0": 0.616,
+     "t1": 0.853,
+     "k": true
+    },
+    {
+     "w": "get",
+     "t0": 0.853,
+     "t1": 1.031,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.031,
+     "t1": 1.15,
+     "k": false
+    },
+    {
+     "w": "emergency",
+     "t0": 1.15,
+     "t1": 1.743,
+     "k": false
+    },
+    {
+     "w": "stop.",
+     "t0": 1.743,
+     "t1": 1.98,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 2.49,
+     "t1": 2.707,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 2.707,
+     "t1": 3.576,
+     "k": false
+    },
+    {
+     "w": "raises",
+     "t0": 3.576,
+     "t1": 4.228,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 4.228,
+     "t1": 4.445,
+     "k": false
+    },
+    {
+     "w": "hand,",
+     "t0": 4.445,
+     "t1": 4.88,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 5.35,
+     "t1": 5.328,
+     "k": false
+    },
+    {
+     "w": "says",
+     "t0": 5.328,
+     "t1": 5.305,
+     "k": false
+    },
+    {
+     "w": "stop.",
+     "t0": 5.305,
+     "t1": 5.275,
+     "k": true
+    },
+    {
+     "w": "Stop",
+     "t0": 5.275,
+     "t1": 5.601,
+     "k": false
+    },
+    {
+     "w": "quickly,",
+     "t0": 5.601,
+     "t1": 6.09,
+     "k": false
+    },
+    {
+     "w": "but",
+     "t0": 6.33,
+     "t1": 6.525,
+     "k": false
+    },
+    {
+     "w": "under",
+     "t0": 6.525,
+     "t1": 6.785,
+     "k": false
+    },
+    {
+     "w": "control.",
+     "t0": 6.785,
+     "t1": 7.305,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 53.69,
+   "dur": 4.625,
+   "say": "Don't worry about the car behind. The examiner checks it's safe first.",
+   "words": [
+    {
+     "w": "Don't",
+     "t0": 0.26,
+     "t1": 0.583,
+     "k": false
+    },
+    {
+     "w": "worry",
+     "t0": 0.583,
+     "t1": 0.842,
+     "k": false
+    },
+    {
+     "w": "about",
+     "t0": 0.842,
+     "t1": 1.165,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.165,
+     "t1": 1.294,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 1.294,
+     "t1": 1.488,
+     "k": false
+    },
+    {
+     "w": "behind.",
+     "t0": 1.488,
+     "t1": 1.94,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 2.33,
+     "t1": 2.474,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 2.474,
+     "t1": 3.05,
+     "k": false
+    },
+    {
+     "w": "checks",
+     "t0": 3.05,
+     "t1": 3.411,
+     "k": false
+    },
+    {
+     "w": "it's",
+     "t0": 3.411,
+     "t1": 3.627,
+     "k": false
+    },
+    {
+     "w": "safe",
+     "t0": 3.627,
+     "t1": 3.915,
+     "k": true
+    },
+    {
+     "w": "first.",
+     "t0": 3.915,
+     "t1": 4.275,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 58.315,
+   "dur": 6.465,
+   "say": "Part three: the reversing manoeuvre, and how you find out if you've passed. Follow, so you don't miss it.",
+   "words": [
+    {
+     "w": "Part",
+     "t0": 0.26,
+     "t1": 0.54,
+     "k": false
+    },
+    {
+     "w": "three:",
+     "t0": 0.54,
+     "t1": 0.821,
+     "k": true
+    },
+    {
+     "w": "the",
+     "t0": 0.821,
+     "t1": 0.958,
+     "k": false
+    },
+    {
+     "w": "reversing",
+     "t0": 0.958,
+     "t1": 1.509,
+     "k": false
+    },
+    {
+     "w": "manoeuvre,",
+     "t0": 1.509,
+     "t1": 1.99,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 2.26,
+     "t1": 2.451,
+     "k": false
+    },
+    {
+     "w": "how",
+     "t0": 2.451,
+     "t1": 2.642,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.642,
+     "t1": 2.833,
+     "k": false
+    },
+    {
+     "w": "find",
+     "t0": 2.833,
+     "t1": 3.152,
+     "k": false
+    },
+    {
+     "w": "out",
+     "t0": 3.152,
+     "t1": 3.343,
+     "k": false
+    },
+    {
+     "w": "if",
+     "t0": 3.343,
+     "t1": 3.47,
+     "k": false
+    },
+    {
+     "w": "you've",
+     "t0": 3.47,
+     "t1": 3.725,
+     "k": false
+    },
+    {
+     "w": "passed.",
+     "t0": 3.725,
+     "t1": 3.98,
+     "k": true
+    },
+    {
+     "w": "Follow,",
+     "t0": 4.41,
+     "t1": 4.79,
+     "k": false
+    },
+    {
+     "w": "so",
+     "t0": 4.91,
+     "t1": 5.08,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 5.08,
+     "t1": 5.249,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 5.249,
+     "t1": 5.532,
+     "k": false
+    },
+    {
+     "w": "miss",
+     "t0": 5.532,
+     "t1": 5.702,
+     "k": false
+    },
+    {
+     "w": "it.",
+     "t0": 5.702,
+     "t1": 5.815,
+     "k": false
+    }
+   ]
+  }
+ ]
+}

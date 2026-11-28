@@ -1,0 +1,52 @@
+[
+ {
+  "say": "Your driving test, part *two.* Out on the road. Here's what the examiner will ask you to do.",
+  "lead": 0.1,
+  "hold": 0.35
+ },
+ {
+  "say": "First, normal driving. The examiner gives you *directions.* Take the next road on the left. That kind of thing.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "They'll ask you to *pull* over, at the side of the road. Then move off again, *safely.* Mirrors, blind spot, *then* go.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "You might also do a *hill* start, or pull out from behind a *parked* car.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "At some point, your *show* me question. Like washing the windscreen. Do it when it's *safe.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Then, independent driving. Follow a *sat* nav, or road *signs,* or both. The examiner sets up the sat nav. You can't use your *own.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Go the *wrong* way? It doesn't matter, as long as you drive *safely.* Not sure where to go? Just *ask.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "And you *might* get the emergency stop. The examiner raises a hand, and says *stop.* Stop quickly, but under *control.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Don't worry about the car behind. The examiner checks it's *safe* first.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Part *three:* the reversing manoeuvre, and how you find out if you've *passed.* Follow, so you don't miss it.",
+  "lead": 0.2,
+  "hold": 0.6
+ }
+]
