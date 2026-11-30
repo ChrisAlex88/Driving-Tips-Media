@@ -1,0 +1,1150 @@
+{
+ "total": 67.505,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 4.615,
+   "say": "Your driving test, part three. The reversing manoeuvre, and the result.",
+   "words": [
+    {
+     "w": "Your",
+     "t0": 0.16,
+     "t1": 0.364,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 0.364,
+     "t1": 0.839,
+     "k": false
+    },
+    {
+     "w": "test,",
+     "t0": 0.839,
+     "t1": 1.11,
+     "k": false
+    },
+    {
+     "w": "part",
+     "t0": 1.24,
+     "t1": 1.56,
+     "k": false
+    },
+    {
+     "w": "three.",
+     "t0": 1.56,
+     "t1": 1.88,
+     "k": true
+    },
+    {
+     "w": "The",
+     "t0": 2.26,
+     "t1": 2.391,
+     "k": false
+    },
+    {
+     "w": "reversing",
+     "t0": 2.391,
+     "t1": 2.913,
+     "k": false
+    },
+    {
+     "w": "manoeuvre,",
+     "t0": 2.913,
+     "t1": 3.37,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.5,
+     "t1": 3.695,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.695,
+     "t1": 3.825,
+     "k": false
+    },
+    {
+     "w": "result.",
+     "t0": 3.825,
+     "t1": 4.215,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 4.615,
+   "dur": 5.095,
+   "say": "You'll do one manoeuvre. The examiner picks it from these. You don't get to choose.",
+   "words": [
+    {
+     "w": "You'll",
+     "t0": 0.26,
+     "t1": 0.514,
+     "k": false
+    },
+    {
+     "w": "do",
+     "t0": 0.514,
+     "t1": 0.705,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 0.705,
+     "t1": 0.895,
+     "k": true
+    },
+    {
+     "w": "manoeuvre.",
+     "t0": 0.895,
+     "t1": 1.34,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 1.64,
+     "t1": 1.78,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 1.78,
+     "t1": 2.34,
+     "k": false
+    },
+    {
+     "w": "picks",
+     "t0": 2.34,
+     "t1": 2.62,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 2.62,
+     "t1": 2.76,
+     "k": false
+    },
+    {
+     "w": "from",
+     "t0": 2.76,
+     "t1": 3.04,
+     "k": false
+    },
+    {
+     "w": "these.",
+     "t0": 3.04,
+     "t1": 3.32,
+     "k": false
+    },
+    {
+     "w": "You",
+     "t0": 3.62,
+     "t1": 3.798,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 3.798,
+     "t1": 4.094,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 4.094,
+     "t1": 4.271,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 4.271,
+     "t1": 4.449,
+     "k": false
+    },
+    {
+     "w": "choose.",
+     "t0": 4.449,
+     "t1": 4.745,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 9.71,
+   "dur": 5.915,
+   "say": "One. Parallel park, at the side of the road, behind a parked car.",
+   "words": [
+    {
+     "w": "One.",
+     "t0": 0.26,
+     "t1": 0.45,
+     "k": true
+    },
+    {
+     "w": "Parallel",
+     "t0": 0.45,
+     "t1": 1.099,
+     "k": false
+    },
+    {
+     "w": "park,",
+     "t0": 1.099,
+     "t1": 1.47,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 1.7,
+     "t1": 1.829,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.829,
+     "t1": 1.957,
+     "k": false
+    },
+    {
+     "w": "side",
+     "t0": 1.957,
+     "t1": 2.215,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 2.215,
+     "t1": 2.344,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.344,
+     "t1": 2.473,
+     "k": false
+    },
+    {
+     "w": "road,",
+     "t0": 2.473,
+     "t1": 2.73,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 2.95,
+     "t1": 3.409,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 3.409,
+     "t1": 3.54,
+     "k": false
+    },
+    {
+     "w": "parked",
+     "t0": 3.54,
+     "t1": 3.868,
+     "k": false
+    },
+    {
+     "w": "car.",
+     "t0": 3.868,
+     "t1": 4.065,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 15.625,
+   "dur": 7.585,
+   "say": "Two. Bay park. Reverse in and drive out. Or drive in, and reverse out. The examiner tells you which.",
+   "words": [
+    {
+     "w": "Two.",
+     "t0": 0.26,
+     "t1": 1.07,
+     "k": true
+    },
+    {
+     "w": "Bay",
+     "t0": 1.43,
+     "t1": 1.288,
+     "k": false
+    },
+    {
+     "w": "park.",
+     "t0": 1.288,
+     "t1": 1.099,
+     "k": false
+    },
+    {
+     "w": "Reverse",
+     "t0": 1.099,
+     "t1": 1.633,
+     "k": true
+    },
+    {
+     "w": "in",
+     "t0": 1.633,
+     "t1": 1.811,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 1.811,
+     "t1": 2.078,
+     "k": false
+    },
+    {
+     "w": "drive",
+     "t0": 2.078,
+     "t1": 2.523,
+     "k": false
+    },
+    {
+     "w": "out.",
+     "t0": 2.523,
+     "t1": 2.79,
+     "k": false
+    },
+    {
+     "w": "Or",
+     "t0": 3.07,
+     "t1": 3.192,
+     "k": false
+    },
+    {
+     "w": "drive",
+     "t0": 3.192,
+     "t1": 3.496,
+     "k": false
+    },
+    {
+     "w": "in,",
+     "t0": 3.496,
+     "t1": 3.617,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 3.617,
+     "t1": 3.878,
+     "k": false
+    },
+    {
+     "w": "reverse",
+     "t0": 3.878,
+     "t1": 4.399,
+     "k": false
+    },
+    {
+     "w": "out.",
+     "t0": 4.399,
+     "t1": 4.66,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 5.06,
+     "t1": 5.2,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 5.2,
+     "t1": 5.762,
+     "k": false
+    },
+    {
+     "w": "tells",
+     "t0": 5.762,
+     "t1": 6.043,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 6.043,
+     "t1": 6.254,
+     "k": false
+    },
+    {
+     "w": "which.",
+     "t0": 6.254,
+     "t1": 6.535,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 23.21,
+   "dur": 6.945,
+   "say": "Three. Pull up on the right. Reverse about two car lengths. Then rejoin the traffic, safely.",
+   "words": [
+    {
+     "w": "Three.",
+     "t0": 0.26,
+     "t1": 0.552,
+     "k": true
+    },
+    {
+     "w": "Pull",
+     "t0": 0.552,
+     "t1": 0.769,
+     "k": false
+    },
+    {
+     "w": "up",
+     "t0": 0.769,
+     "t1": 0.913,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 0.913,
+     "t1": 1.057,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.057,
+     "t1": 1.201,
+     "k": false
+    },
+    {
+     "w": "right.",
+     "t0": 1.201,
+     "t1": 1.49,
+     "k": true
+    },
+    {
+     "w": "Reverse",
+     "t0": 1.82,
+     "t1": 2.286,
+     "k": false
+    },
+    {
+     "w": "about",
+     "t0": 2.286,
+     "t1": 2.675,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 2.675,
+     "t1": 2.908,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 2.908,
+     "t1": 3.141,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 3.141,
+     "t1": 3.53,
+     "k": true
+    },
+    {
+     "w": "Then",
+     "t0": 3.89,
+     "t1": 4.111,
+     "k": false
+    },
+    {
+     "w": "rejoin",
+     "t0": 4.111,
+     "t1": 4.627,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.627,
+     "t1": 4.775,
+     "k": false
+    },
+    {
+     "w": "traffic,",
+     "t0": 4.775,
+     "t1": 5.217,
+     "k": false
+    },
+    {
+     "w": "safely.",
+     "t0": 5.217,
+     "t1": 5.695,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 30.155,
+   "dur": 7.365,
+   "say": "In the bay, one or two wheels on the line? That's a driving fault. Finish outside the bay? That's serious. A fail.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 0.26,
+     "t1": 0.414,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.414,
+     "t1": 0.568,
+     "k": false
+    },
+    {
+     "w": "bay,",
+     "t0": 0.568,
+     "t1": 0.799,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 0.799,
+     "t1": 0.991,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 0.991,
+     "t1": 1.119,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 1.119,
+     "t1": 1.31,
+     "k": false
+    },
+    {
+     "w": "wheels",
+     "t0": 1.31,
+     "t1": 1.629,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.629,
+     "t1": 1.757,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.757,
+     "t1": 1.885,
+     "k": false
+    },
+    {
+     "w": "line?",
+     "t0": 1.885,
+     "t1": 2.14,
+     "k": true
+    },
+    {
+     "w": "That's",
+     "t0": 2.45,
+     "t1": 2.702,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.702,
+     "t1": 2.828,
+     "k": false
+    },
+    {
+     "w": "driving",
+     "t0": 2.828,
+     "t1": 3.268,
+     "k": false
+    },
+    {
+     "w": "fault.",
+     "t0": 3.268,
+     "t1": 3.52,
+     "k": false
+    },
+    {
+     "w": "Finish",
+     "t0": 3.83,
+     "t1": 4.171,
+     "k": false
+    },
+    {
+     "w": "outside",
+     "t0": 4.171,
+     "t1": 4.649,
+     "k": true
+    },
+    {
+     "w": "the",
+     "t0": 4.649,
+     "t1": 4.785,
+     "k": false
+    },
+    {
+     "w": "bay?",
+     "t0": 4.785,
+     "t1": 4.99,
+     "k": false
+    },
+    {
+     "w": "That's",
+     "t0": 5.16,
+     "t1": 5.455,
+     "k": false
+    },
+    {
+     "w": "serious.",
+     "t0": 5.455,
+     "t1": 5.97,
+     "k": true
+    },
+    {
+     "w": "A",
+     "t0": 6.3,
+     "t1": 6.505,
+     "k": false
+    },
+    {
+     "w": "fail.",
+     "t0": 6.505,
+     "t1": 6.915,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 37.52,
+   "dur": 5.355,
+   "say": "Keep looking all round, the whole time. Someone coming? Stop, and let them go.",
+   "words": [
+    {
+     "w": "Keep",
+     "t0": 0.26,
+     "t1": 0.712,
+     "k": false
+    },
+    {
+     "w": "looking",
+     "t0": 0.712,
+     "t1": 1.276,
+     "k": false
+    },
+    {
+     "w": "all",
+     "t0": 1.276,
+     "t1": 1.615,
+     "k": false
+    },
+    {
+     "w": "round,",
+     "t0": 1.615,
+     "t1": 2.18,
+     "k": true
+    },
+    {
+     "w": "the",
+     "t0": 2.53,
+     "t1": 2.678,
+     "k": false
+    },
+    {
+     "w": "whole",
+     "t0": 2.678,
+     "t1": 2.974,
+     "k": false
+    },
+    {
+     "w": "time.",
+     "t0": 2.974,
+     "t1": 3.27,
+     "k": false
+    },
+    {
+     "w": "Someone",
+     "t0": 3.48,
+     "t1": 3.638,
+     "k": false
+    },
+    {
+     "w": "coming?",
+     "t0": 3.638,
+     "t1": 3.77,
+     "k": false
+    },
+    {
+     "w": "Stop,",
+     "t0": 4.0,
+     "t1": 3.898,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 3.898,
+     "t1": 4.15,
+     "k": false
+    },
+    {
+     "w": "let",
+     "t0": 4.15,
+     "t1": 4.402,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 4.402,
+     "t1": 4.653,
+     "k": false
+    },
+    {
+     "w": "go.",
+     "t0": 4.653,
+     "t1": 4.905,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 42.875,
+   "dur": 7.195,
+   "say": "Back at the test centre. To pass, fifteen driving faults or fewer. And no serious or dangerous faults.",
+   "words": [
+    {
+     "w": "Back",
+     "t0": 0.26,
+     "t1": 0.455,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 0.455,
+     "t1": 0.585,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.585,
+     "t1": 0.715,
+     "k": false
+    },
+    {
+     "w": "test",
+     "t0": 0.715,
+     "t1": 0.975,
+     "k": false
+    },
+    {
+     "w": "centre.",
+     "t0": 0.975,
+     "t1": 1.3,
+     "k": false
+    },
+    {
+     "w": "To",
+     "t0": 1.7,
+     "t1": 1.95,
+     "k": false
+    },
+    {
+     "w": "pass,",
+     "t0": 1.95,
+     "t1": 2.2,
+     "k": false
+    },
+    {
+     "w": "fifteen",
+     "t0": 2.44,
+     "t1": 2.917,
+     "k": true
+    },
+    {
+     "w": "driving",
+     "t0": 2.917,
+     "t1": 3.393,
+     "k": false
+    },
+    {
+     "w": "faults",
+     "t0": 3.393,
+     "t1": 3.733,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 3.733,
+     "t1": 3.87,
+     "k": false
+    },
+    {
+     "w": "fewer.",
+     "t0": 3.87,
+     "t1": 4.21,
+     "k": false
+    },
+    {
+     "w": "And",
+     "t0": 4.52,
+     "t1": 4.743,
+     "k": false
+    },
+    {
+     "w": "no",
+     "t0": 4.743,
+     "t1": 4.965,
+     "k": true
+    },
+    {
+     "w": "serious",
+     "t0": 4.965,
+     "t1": 5.484,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 5.484,
+     "t1": 5.633,
+     "k": false
+    },
+    {
+     "w": "dangerous",
+     "t0": 5.633,
+     "t1": 6.374,
+     "k": false
+    },
+    {
+     "w": "faults.",
+     "t0": 6.374,
+     "t1": 6.745,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 50.07,
+   "dur": 5.745,
+   "say": "The examiner tells you the result, and gives you feedback. Your instructor can listen too.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.388,
+     "k": false
+    },
+    {
+     "w": "examiner",
+     "t0": 0.388,
+     "t1": 0.9,
+     "k": false
+    },
+    {
+     "w": "tells",
+     "t0": 0.9,
+     "t1": 1.156,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.156,
+     "t1": 1.348,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.348,
+     "t1": 1.476,
+     "k": false
+    },
+    {
+     "w": "result,",
+     "t0": 1.476,
+     "t1": 1.86,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 2.15,
+     "t1": 2.335,
+     "k": false
+    },
+    {
+     "w": "gives",
+     "t0": 2.335,
+     "t1": 2.582,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.582,
+     "t1": 2.768,
+     "k": false
+    },
+    {
+     "w": "feedback.",
+     "t0": 2.768,
+     "t1": 3.2,
+     "k": false
+    },
+    {
+     "w": "Your",
+     "t0": 3.67,
+     "t1": 3.895,
+     "k": false
+    },
+    {
+     "w": "instructor",
+     "t0": 3.895,
+     "t1": 4.57,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 4.57,
+     "t1": 4.795,
+     "k": false
+    },
+    {
+     "w": "listen",
+     "t0": 4.795,
+     "t1": 5.17,
+     "k": true
+    },
+    {
+     "w": "too.",
+     "t0": 5.17,
+     "t1": 5.395,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 55.815,
+   "dur": 5.995,
+   "say": "Passed? You can drive on your own, straight away. You don't need to wait for your licence to arrive.",
+   "words": [
+    {
+     "w": "Passed?",
+     "t0": 0.26,
+     "t1": 0.59,
+     "k": false
+    },
+    {
+     "w": "You",
+     "t0": 0.71,
+     "t1": 0.898,
+     "k": false
+    },
+    {
+     "w": "can",
+     "t0": 0.898,
+     "t1": 1.086,
+     "k": false
+    },
+    {
+     "w": "drive",
+     "t0": 1.086,
+     "t1": 1.399,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 1.399,
+     "t1": 1.524,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.524,
+     "t1": 1.712,
+     "k": false
+    },
+    {
+     "w": "own,",
+     "t0": 1.712,
+     "t1": 1.9,
+     "k": true
+    },
+    {
+     "w": "straight",
+     "t0": 1.9,
+     "t1": 2.464,
+     "k": false
+    },
+    {
+     "w": "away.",
+     "t0": 2.464,
+     "t1": 2.84,
+     "k": false
+    },
+    {
+     "w": "You",
+     "t0": 3.25,
+     "t1": 3.422,
+     "k": false
+    },
+    {
+     "w": "don't",
+     "t0": 3.422,
+     "t1": 3.709,
+     "k": false
+    },
+    {
+     "w": "need",
+     "t0": 3.709,
+     "t1": 3.938,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 3.938,
+     "t1": 4.111,
+     "k": false
+    },
+    {
+     "w": "wait",
+     "t0": 4.111,
+     "t1": 4.34,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 4.34,
+     "t1": 4.512,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 4.512,
+     "t1": 4.684,
+     "k": false
+    },
+    {
+     "w": "licence",
+     "t0": 4.684,
+     "t1": 5.086,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 5.086,
+     "t1": 5.258,
+     "k": false
+    },
+    {
+     "w": "arrive.",
+     "t0": 5.258,
+     "t1": 5.545,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 61.81,
+   "dur": 5.695,
+   "say": "Which one do you dread most? Comment one, two or three. And follow for more tips.",
+   "words": [
+    {
+     "w": "Which",
+     "t0": 0.26,
+     "t1": 0.485,
+     "k": false
+    },
+    {
+     "w": "one",
+     "t0": 0.485,
+     "t1": 0.655,
+     "k": false
+    },
+    {
+     "w": "do",
+     "t0": 0.655,
+     "t1": 0.824,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.824,
+     "t1": 0.993,
+     "k": false
+    },
+    {
+     "w": "dread",
+     "t0": 0.993,
+     "t1": 1.218,
+     "k": false
+    },
+    {
+     "w": "most?",
+     "t0": 1.218,
+     "t1": 1.5,
+     "k": false
+    },
+    {
+     "w": "Comment",
+     "t0": 1.79,
+     "t1": 2.75,
+     "k": false
+    },
+    {
+     "w": "one,",
+     "t0": 2.75,
+     "t1": 3.23,
+     "k": false
+    },
+    {
+     "w": "two",
+     "t0": 3.55,
+     "t1": 3.513,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 3.513,
+     "t1": 3.488,
+     "k": false
+    },
+    {
+     "w": "three.",
+     "t0": 3.488,
+     "t1": 3.438,
+     "k": true
+    },
+    {
+     "w": "And",
+     "t0": 3.438,
+     "t1": 3.672,
+     "k": false
+    },
+    {
+     "w": "follow",
+     "t0": 3.672,
+     "t1": 4.063,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 4.063,
+     "t1": 4.298,
+     "k": false
+    },
+    {
+     "w": "more",
+     "t0": 4.298,
+     "t1": 4.532,
+     "k": false
+    },
+    {
+     "w": "tips.",
+     "t0": 4.532,
+     "t1": 4.845,
+     "k": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "say": "Your driving test, part *three.* The reversing manoeuvre, and the *result.*",
+  "lead": 0.1,
+  "hold": 0.35
+ },
+ {
+  "say": "You'll do *one* manoeuvre. The examiner picks it from these. You don't get to *choose.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "*One.* Parallel park, at the side of the road, behind a parked *car.*",
+  "lead": 0.2,
+  "hold": 1.8
+ },
+ {
+  "say": "*Two.* Bay park. *Reverse* in and drive out. Or drive *in,* and reverse out. The examiner tells you *which.*",
+  "lead": 0.2,
+  "hold": 1.0
+ },
+ {
+  "say": "*Three.* Pull up on the *right.* Reverse about two car *lengths.* Then rejoin the traffic, *safely.*",
+  "lead": 0.2,
+  "hold": 1.2
+ },
+ {
+  "say": "In the bay, one or two wheels on the *line?* That's a driving fault. Finish *outside* the bay? That's *serious.* A fail.",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Keep looking all *round,* the whole time. Someone coming? *Stop,* and let them go.",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Back at the test centre. To pass, *fifteen* driving faults or fewer. And *no* serious or dangerous *faults.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "The examiner tells you the *result,* and gives you feedback. Your instructor can *listen* too.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Passed? You can drive on your *own,* straight away. You don't need to wait for your licence to *arrive.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Which one do you dread most? Comment one, two or *three.* And follow for more *tips.*",
+  "lead": 0.2,
+  "hold": 0.8
+ }
+]
