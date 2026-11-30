@@ -1,0 +1,905 @@
+{
+ "total": 63.89,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 6.365,
+   "say": "Guess the stopping distance at seventy. Most drivers are way off. Let's build up, from twenty.",
+   "words": [
+    {
+     "w": "Guess",
+     "t0": 0.16,
+     "t1": 0.377,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.377,
+     "t1": 0.521,
+     "k": false
+    },
+    {
+     "w": "stopping",
+     "t0": 0.521,
+     "t1": 0.954,
+     "k": false
+    },
+    {
+     "w": "distance",
+     "t0": 0.954,
+     "t1": 1.46,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 1.46,
+     "t1": 1.604,
+     "k": false
+    },
+    {
+     "w": "seventy.",
+     "t0": 1.604,
+     "t1": 2.11,
+     "k": true
+    },
+    {
+     "w": "Most",
+     "t0": 2.4,
+     "t1": 2.808,
+     "k": false
+    },
+    {
+     "w": "drivers",
+     "t0": 2.808,
+     "t1": 3.379,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 3.379,
+     "t1": 3.542,
+     "k": false
+    },
+    {
+     "w": "way",
+     "t0": 3.542,
+     "t1": 3.787,
+     "k": false
+    },
+    {
+     "w": "off.",
+     "t0": 3.787,
+     "t1": 3.95,
+     "k": false
+    },
+    {
+     "w": "Let's",
+     "t0": 4.35,
+     "t1": 4.634,
+     "k": false
+    },
+    {
+     "w": "build",
+     "t0": 4.634,
+     "t1": 4.918,
+     "k": false
+    },
+    {
+     "w": "up,",
+     "t0": 4.918,
+     "t1": 5.06,
+     "k": false
+    },
+    {
+     "w": "from",
+     "t0": 5.3,
+     "t1": 5.566,
+     "k": false
+    },
+    {
+     "w": "twenty.",
+     "t0": 5.566,
+     "t1": 5.965,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 6.365,
+   "dur": 5.215,
+   "say": "The Highway Code splits it in two. Thinking distance, plus braking distance.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.407,
+     "k": false
+    },
+    {
+     "w": "Highway",
+     "t0": 0.407,
+     "t1": 0.849,
+     "k": false
+    },
+    {
+     "w": "Code",
+     "t0": 0.849,
+     "t1": 1.143,
+     "k": false
+    },
+    {
+     "w": "splits",
+     "t0": 1.143,
+     "t1": 1.585,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 1.585,
+     "t1": 1.732,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 1.732,
+     "t1": 1.879,
+     "k": false
+    },
+    {
+     "w": "two.",
+     "t0": 1.879,
+     "t1": 2.1,
+     "k": false
+    },
+    {
+     "w": "Thinking",
+     "t0": 2.46,
+     "t1": 2.843,
+     "k": true
+    },
+    {
+     "w": "distance,",
+     "t0": 2.843,
+     "t1": 3.29,
+     "k": false
+    },
+    {
+     "w": "plus",
+     "t0": 3.55,
+     "t1": 3.82,
+     "k": false
+    },
+    {
+     "w": "braking",
+     "t0": 3.82,
+     "t1": 4.293,
+     "k": true
+    },
+    {
+     "w": "distance.",
+     "t0": 4.293,
+     "t1": 4.765,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 11.58,
+   "dur": 5.515,
+   "say": "Twenty miles an hour. Twelve metres. About three car lengths.",
+   "words": [
+    {
+     "w": "Twenty",
+     "t0": 0.26,
+     "t1": 0.718,
+     "k": true
+    },
+    {
+     "w": "miles",
+     "t0": 0.718,
+     "t1": 1.099,
+     "k": false
+    },
+    {
+     "w": "an",
+     "t0": 1.099,
+     "t1": 1.251,
+     "k": false
+    },
+    {
+     "w": "hour.",
+     "t0": 1.251,
+     "t1": 1.48,
+     "k": false
+    },
+    {
+     "w": "Twelve",
+     "t0": 1.72,
+     "t1": 2.056,
+     "k": false
+    },
+    {
+     "w": "metres.",
+     "t0": 2.056,
+     "t1": 2.46,
+     "k": false
+    },
+    {
+     "w": "About",
+     "t0": 2.75,
+     "t1": 3.166,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 3.166,
+     "t1": 3.499,
+     "k": true
+    },
+    {
+     "w": "car",
+     "t0": 3.499,
+     "t1": 3.749,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 3.749,
+     "t1": 4.165,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 17.095,
+   "dur": 5.265,
+   "say": "Thirty. Twenty three metres. Six car lengths. Nearly double.",
+   "words": [
+    {
+     "w": "Thirty.",
+     "t0": 0.26,
+     "t1": 0.638,
+     "k": true
+    },
+    {
+     "w": "Twenty",
+     "t0": 0.638,
+     "t1": 1.014,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 1.014,
+     "t1": 1.264,
+     "k": false
+    },
+    {
+     "w": "metres.",
+     "t0": 1.264,
+     "t1": 1.64,
+     "k": false
+    },
+    {
+     "w": "Six",
+     "t0": 1.93,
+     "t1": 2.263,
+     "k": true
+    },
+    {
+     "w": "car",
+     "t0": 2.263,
+     "t1": 2.513,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 2.513,
+     "t1": 2.93,
+     "k": false
+    },
+    {
+     "w": "Nearly",
+     "t0": 3.13,
+     "t1": 3.523,
+     "k": false
+    },
+    {
+     "w": "double.",
+     "t0": 3.523,
+     "t1": 3.915,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 22.36,
+   "dur": 4.565,
+   "say": "Forty. Thirty six metres. Nine car lengths.",
+   "words": [
+    {
+     "w": "Forty.",
+     "t0": 0.26,
+     "t1": 0.679,
+     "k": true
+    },
+    {
+     "w": "Thirty",
+     "t0": 0.679,
+     "t1": 1.056,
+     "k": false
+    },
+    {
+     "w": "six",
+     "t0": 1.056,
+     "t1": 1.358,
+     "k": false
+    },
+    {
+     "w": "metres.",
+     "t0": 1.358,
+     "t1": 1.81,
+     "k": false
+    },
+    {
+     "w": "Nine",
+     "t0": 2.11,
+     "t1": 2.478,
+     "k": true
+    },
+    {
+     "w": "car",
+     "t0": 2.478,
+     "t1": 2.755,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 2.755,
+     "t1": 3.215,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 26.925,
+   "dur": 4.595,
+   "say": "Fifty. Fifty three metres. Thirteen car lengths.",
+   "words": [
+    {
+     "w": "Fifty.",
+     "t0": 0.26,
+     "t1": 0.642,
+     "k": true
+    },
+    {
+     "w": "Fifty",
+     "t0": 0.642,
+     "t1": 1.015,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 1.015,
+     "t1": 1.313,
+     "k": false
+    },
+    {
+     "w": "metres.",
+     "t0": 1.313,
+     "t1": 1.76,
+     "k": false
+    },
+    {
+     "w": "Thirteen",
+     "t0": 2.09,
+     "t1": 2.629,
+     "k": true
+    },
+    {
+     "w": "car",
+     "t0": 2.629,
+     "t1": 2.86,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 2.86,
+     "t1": 3.245,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 31.52,
+   "dur": 4.725,
+   "say": "Sixty. Seventy three metres. Eighteen car lengths.",
+   "words": [
+    {
+     "w": "Sixty.",
+     "t0": 0.26,
+     "t1": 0.723,
+     "k": true
+    },
+    {
+     "w": "Seventy",
+     "t0": 0.723,
+     "t1": 1.208,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 1.208,
+     "t1": 1.485,
+     "k": false
+    },
+    {
+     "w": "metres.",
+     "t0": 1.485,
+     "t1": 1.9,
+     "k": false
+    },
+    {
+     "w": "Eighteen",
+     "t0": 2.22,
+     "t1": 2.715,
+     "k": true
+    },
+    {
+     "w": "car",
+     "t0": 2.715,
+     "t1": 2.963,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 2.963,
+     "t1": 3.375,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 36.245,
+   "dur": 4.065,
+   "say": "And seventy? Pause, and guess.",
+   "words": [
+    {
+     "w": "And",
+     "t0": 0.26,
+     "t1": 0.482,
+     "k": false
+    },
+    {
+     "w": "seventy?",
+     "t0": 0.482,
+     "t1": 1.0,
+     "k": true
+    },
+    {
+     "w": "Pause,",
+     "t0": 1.17,
+     "t1": 1.645,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 1.645,
+     "t1": 1.93,
+     "k": false
+    },
+    {
+     "w": "guess.",
+     "t0": 1.93,
+     "t1": 2.215,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 40.31,
+   "dur": 6.245,
+   "say": "Ninety six metres. Twenty four car lengths. Nearly the length of a football pitch.",
+   "words": [
+    {
+     "w": "Ninety",
+     "t0": 0.26,
+     "t1": 0.68,
+     "k": false
+    },
+    {
+     "w": "six",
+     "t0": 0.68,
+     "t1": 0.96,
+     "k": true
+    },
+    {
+     "w": "metres.",
+     "t0": 0.96,
+     "t1": 1.38,
+     "k": false
+    },
+    {
+     "w": "Twenty",
+     "t0": 1.68,
+     "t1": 2.153,
+     "k": true
+    },
+    {
+     "w": "four",
+     "t0": 2.153,
+     "t1": 2.389,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 2.389,
+     "t1": 2.626,
+     "k": false
+    },
+    {
+     "w": "lengths.",
+     "t0": 2.626,
+     "t1": 3.02,
+     "k": false
+    },
+    {
+     "w": "Nearly",
+     "t0": 3.31,
+     "t1": 3.673,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.673,
+     "t1": 3.818,
+     "k": false
+    },
+    {
+     "w": "length",
+     "t0": 3.818,
+     "t1": 4.107,
+     "k": false
+    },
+    {
+     "w": "of",
+     "t0": 4.107,
+     "t1": 4.252,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 4.253,
+     "t1": 4.398,
+     "k": false
+    },
+    {
+     "w": "football",
+     "t0": 4.397,
+     "t1": 4.905,
+     "k": false
+    },
+    {
+     "w": "pitch.",
+     "t0": 4.905,
+     "t1": 5.195,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 46.555,
+   "dur": 6.575,
+   "say": "Look at the yellow part. That's thinking distance. The car travels that far before you even touch the brake.",
+   "words": [
+    {
+     "w": "Look",
+     "t0": 0.26,
+     "t1": 0.461,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 0.461,
+     "t1": 0.594,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 0.594,
+     "t1": 0.728,
+     "k": false
+    },
+    {
+     "w": "yellow",
+     "t0": 0.728,
+     "t1": 1.062,
+     "k": true
+    },
+    {
+     "w": "part.",
+     "t0": 1.062,
+     "t1": 1.33,
+     "k": false
+    },
+    {
+     "w": "That's",
+     "t0": 1.67,
+     "t1": 1.955,
+     "k": false
+    },
+    {
+     "w": "thinking",
+     "t0": 1.955,
+     "t1": 2.382,
+     "k": false
+    },
+    {
+     "w": "distance.",
+     "t0": 2.382,
+     "t1": 2.88,
+     "k": false
+    },
+    {
+     "w": "The",
+     "t0": 3.26,
+     "t1": 3.396,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 3.396,
+     "t1": 3.601,
+     "k": false
+    },
+    {
+     "w": "travels",
+     "t0": 3.601,
+     "t1": 4.079,
+     "k": false
+    },
+    {
+     "w": "that",
+     "t0": 4.079,
+     "t1": 4.283,
+     "k": false
+    },
+    {
+     "w": "far",
+     "t0": 4.283,
+     "t1": 4.488,
+     "k": false
+    },
+    {
+     "w": "before",
+     "t0": 4.488,
+     "t1": 4.829,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 4.829,
+     "t1": 5.034,
+     "k": false
+    },
+    {
+     "w": "even",
+     "t0": 5.034,
+     "t1": 5.375,
+     "k": false
+    },
+    {
+     "w": "touch",
+     "t0": 5.375,
+     "t1": 5.647,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 5.647,
+     "t1": 5.784,
+     "k": false
+    },
+    {
+     "w": "brake.",
+     "t0": 5.784,
+     "t1": 6.125,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 53.13,
+   "dur": 5.275,
+   "say": "And that's on a dry road. In the wet, stopping distances are at least double.",
+   "words": [
+    {
+     "w": "And",
+     "t0": 0.26,
+     "t1": 0.484,
+     "k": false
+    },
+    {
+     "w": "that's",
+     "t0": 0.484,
+     "t1": 0.783,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 0.783,
+     "t1": 0.933,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 0.933,
+     "t1": 1.082,
+     "k": false
+    },
+    {
+     "w": "dry",
+     "t0": 1.082,
+     "t1": 1.381,
+     "k": true
+    },
+    {
+     "w": "road.",
+     "t0": 1.381,
+     "t1": 1.68,
+     "k": false
+    },
+    {
+     "w": "In",
+     "t0": 2.06,
+     "t1": 2.16,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.16,
+     "t1": 2.26,
+     "k": false
+    },
+    {
+     "w": "wet,",
+     "t0": 2.26,
+     "t1": 2.41,
+     "k": false
+    },
+    {
+     "w": "stopping",
+     "t0": 2.41,
+     "t1": 2.91,
+     "k": false
+    },
+    {
+     "w": "distances",
+     "t0": 2.91,
+     "t1": 3.659,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 3.659,
+     "t1": 3.826,
+     "k": false
+    },
+    {
+     "w": "at",
+     "t0": 3.826,
+     "t1": 3.992,
+     "k": false
+    },
+    {
+     "w": "least",
+     "t0": 3.992,
+     "t1": 4.409,
+     "k": false
+    },
+    {
+     "w": "double.",
+     "t0": 4.409,
+     "t1": 4.825,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 58.405,
+   "dur": 5.485,
+   "say": "Learn these for your theory test. What did you guess for seventy? Comment your guess.",
+   "words": [
+    {
+     "w": "Learn",
+     "t0": 0.26,
+     "t1": 0.538,
+     "k": false
+    },
+    {
+     "w": "these",
+     "t0": 0.538,
+     "t1": 0.817,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 0.817,
+     "t1": 1.025,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 1.025,
+     "t1": 1.234,
+     "k": false
+    },
+    {
+     "w": "theory",
+     "t0": 1.234,
+     "t1": 1.582,
+     "k": false
+    },
+    {
+     "w": "test.",
+     "t0": 1.582,
+     "t1": 1.86,
+     "k": false
+    },
+    {
+     "w": "What",
+     "t0": 2.27,
+     "t1": 2.45,
+     "k": false
+    },
+    {
+     "w": "did",
+     "t0": 2.45,
+     "t1": 2.63,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.63,
+     "t1": 2.81,
+     "k": false
+    },
+    {
+     "w": "guess",
+     "t0": 2.81,
+     "t1": 2.99,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 2.99,
+     "t1": 3.17,
+     "k": false
+    },
+    {
+     "w": "seventy?",
+     "t0": 3.17,
+     "t1": 3.59,
+     "k": false
+    },
+    {
+     "w": "Comment",
+     "t0": 3.84,
+     "t1": 4.338,
+     "k": false
+    },
+    {
+     "w": "your",
+     "t0": 4.338,
+     "t1": 4.586,
+     "k": false
+    },
+    {
+     "w": "guess.",
+     "t0": 4.586,
+     "t1": 4.835,
+     "k": true
+    }
+   ]
+  }
+ ]
+}

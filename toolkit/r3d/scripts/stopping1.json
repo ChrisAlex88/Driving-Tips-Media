@@ -1,0 +1,62 @@
+[
+ {
+  "say": "Guess the stopping distance at *seventy.* Most drivers are way off. Let's build up, from *twenty.*",
+  "lead": 0.1,
+  "hold": 0.35
+ },
+ {
+  "say": "The Highway Code splits it in two. *Thinking* distance, plus *braking* distance.",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "*Twenty* miles an hour. Twelve metres. About *three* car lengths.",
+  "lead": 0.2,
+  "hold": 1.3
+ },
+ {
+  "say": "*Thirty.* Twenty three metres. *Six* car lengths. Nearly double.",
+  "lead": 0.2,
+  "hold": 1.3
+ },
+ {
+  "say": "*Forty.* Thirty six metres. *Nine* car lengths.",
+  "lead": 0.2,
+  "hold": 1.3
+ },
+ {
+  "say": "*Fifty.* Fifty three metres. *Thirteen* car lengths.",
+  "lead": 0.2,
+  "hold": 1.3
+ },
+ {
+  "say": "*Sixty.* Seventy three metres. *Eighteen* car lengths.",
+  "lead": 0.2,
+  "hold": 1.3
+ },
+ {
+  "say": "And *seventy?* Pause, and guess.",
+  "lead": 0.2,
+  "hold": 1.8
+ },
+ {
+  "say": "Ninety *six* metres. *Twenty* four car lengths. Nearly the length of a football *pitch.*",
+  "lead": 0.2,
+  "hold": 1.0
+ },
+ {
+  "say": "Look at the *yellow* part. That's thinking distance. The car travels that far before you even touch the *brake.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "And that's on a *dry* road. In the wet, stopping distances are at least *double.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Learn these for your theory test. What did you guess for seventy? Comment your *guess.*",
+  "lead": 0.2,
+  "hold": 0.6
+ }
+]
