@@ -1,0 +1,57 @@
+[
+ {
+  "say": "Ambulance behind you, on a narrow country *lane.* Where do you stop? Most drivers get this *wrong.* Part *two.*",
+  "lead": 0.1,
+  "hold": 0.35
+ },
+ {
+  "say": "Kev hears the siren. He panics, brakes *hard,* and stops right on the *bend.*",
+  "lead": 0.2,
+  "hold": 0.5
+ },
+ {
+  "say": "Now the ambulance is *stuck.* It can't see round the bend, so it can't *pass.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Then a car comes the *other* way. Now *nobody* can move.",
+  "lead": 0.2,
+  "hold": 0.8
+ },
+ {
+  "say": "Rule two one *nine.* Let it pass, but try not to stop on a *bend,* the brow of a *hill,* or a narrow section of *road.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Here's Gary. Same lane, same siren. He *keeps* going. No harsh braking. No *panic.*",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Through the bend, to a straight bit with a passing *place.* Where the ambulance can *see* ahead.",
+  "lead": 0.2,
+  "hold": 0.3
+ },
+ {
+  "say": "Signal left, pull in, and *stop.* The ambulance gets past, *safely.*",
+  "lead": 0.2,
+  "hold": 1.2
+ },
+ {
+  "say": "Don't mount the *kerb.* Don't brake *harshly.* Just find the first *safe* place to let it by.",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "And don't speed up to get away from it, either. Stay within the *limit,* and let it *pass.*",
+  "lead": 0.2,
+  "hold": 0.4
+ },
+ {
+  "say": "Would you have stopped on the bend? Be honest. Comment *below,* and follow for more *tips.*",
+  "lead": 0.2,
+  "hold": 0.8
+ }
+]
