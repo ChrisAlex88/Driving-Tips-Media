@@ -63,8 +63,8 @@ const kevS = k => { if (k < KTB) return KS0 + KV * k; const d = Math.min(k - KTB
 const KSTOP = KS0 + KV * KTB + KV * KV / (2 * KA);
 const kevMoving = k => k < KTB + KV / KA;
 const ambGapK = k => 9.5 + 18 * (1 - smooth(seg(k, -0.5, 5.0)));
-const ONC_ON = 10.4; // oncoming car starts (k)
-const oncS = k => { const d = Math.max(0, k - ONC_ON), stop = KSTOP + 7.5, D = 175 - 9 * d - stop; return D > 6 ? stop + D : stop + 6 * Math.max(0, (D + 6) / 12) ** 2; };
+const ONC_ON = 7.0; // oncoming car starts (k)
+const oncS = k => { const d = Math.max(0, k - ONC_ON), stop = KSTOP + 7.5, D = 118 - 9 * d - stop; return D > 6 ? stop + D : stop + 6 * Math.max(0, (D + 6) / 12) ** 2; };
 function kevScene(O, ctx, k) {
   O.kev.g.visible = true; O.amb.g.visible = true; put(O.kev, kevS(k), LO); O.kev.brake(k > KTB - 0.05);
   put(O.amb, kevS(k) - ambGapK(k), LO); O.amb.flash(ctx.t, true);
@@ -110,12 +110,12 @@ S_((ctx, O) => { const { ts } = ctx; garyScene(O, ctx, ts); behind(aS(ts), LO, 1
   ctx.tag('GARY KEEPS GOING', ctx.word('keeps') - 0.3, 99, { col: 'green', y: 470 }); ctx.tag('NO HARSH BRAKING', ctx.word('harsh') - 0.5, 99, { col: 'green', y: 580 }); ctx.tag('NO PANIC', ctx.word('panic') - 0.4, 99, { col: 'green', y: 680 }); });
 // 6 through the bend to the passing place
 S_((ctx, O) => { const { ts } = ctx; const q = 5.83 + ts; garyScene(O, ctx, q);
-  if (ts < 1.3) BEND(); else behind(gS(q), 0, 16, 10, 16, 46);
+  if (ts < 1.3) BEND(); else behind(gS(q) - 6, 0, 16, 13, 8, 48);
   if (ts > 0) ctx.label('PASSING PLACE', V(at(PP0 + 9, LO + PPW).x, 1.2, at(PP0 + 9, LO + PPW).z), ctx.word('passing') - 0.4, 99, { bg: '#2f6b3a' });
   ctx.tag('THROUGH THE BEND', 0.2, 99, { col: 'yellow', y: 470 }); ctx.tag('TO A PASSING PLACE', ctx.word('passing') - 0.4, 99, { col: 'green', y: 580 }); ctx.tag('IT CAN SEE AHEAD', ctx.word('see') - 0.4, 99, { col: 'green', y: 680 }); });
 // 7 signal, pull in, stop; ambulance passes
 S_((ctx, O) => { const { ts } = ctx; const q = 11.41 + ts; garyScene(O, ctx, q);
-  cam(V(-57, 24, 55), V(-63, 0, 79), 54);
+  cam(V(-22, 24, 66), V(-60, 0, 79.5), 46);
   ctx.tag('SIGNAL LEFT', 0.1, 99, { col: 'yellow', y: 470 }); ctx.tag('PULL IN AND STOP', ctx.word('stop') - 0.6, 99, { col: 'green', y: 580 }); ctx.tag('IT GETS PAST SAFELY', ctx.word('past') - 0.4, 99, { col: 'green', y: 680 }); });
 // 8 don't mount the kerb / brake harshly
 S_((ctx, O) => { const { ts } = ctx; const q = 17.24 + ts; garyScene(O, ctx, q); O.gInd(ctx.t, false);
@@ -123,7 +123,7 @@ S_((ctx, O) => { const { ts } = ctx; const q = 17.24 + ts; garyScene(O, ctx, q);
   ctx.tag("DON'T MOUNT THE KERB", ctx.word('kerb') - 0.4, 99, { col: 'red', y: 470 }); ctx.tag("DON'T BRAKE HARSHLY", ctx.word('harshly') - 0.5, 99, { col: 'red', y: 580 }); ctx.tag('FIRST SAFE PLACE', ctx.word('safe') - 0.4, 99, { col: 'green', y: 680 }); });
 // 9 don't speed up
 S_((ctx, O) => { const { ts } = ctx; O.amb.g.visible = true; O.gary.g.visible = true; put(O.gary, 60 + 9 * ts, LO); const sa = 60 - 16 + 9.6 * ts; put(O.amb, sa, LO); O.amb.flash(ctx.t, true);
-  behind(60 + 9 * ts, 0, 26, 12, 0, 46);
+  behind(52 + 9.3 * ts, 0, 24, 15, 2, 48);
   ctx.tag("DON'T SPEED UP", ctx.word('speed') - 0.3, 99, { col: 'red', y: 470 }); ctx.tag('STAY WITHIN THE LIMIT', ctx.word('limit') - 0.5, 99, { col: 'green', y: 580 }); ctx.tag('LET IT PASS', ctx.word('pass') - 0.4, 99, { col: 'green', y: 680 }); });
 // 10 outro: back to Kev's jam
 S_((ctx, O) => { const { ts } = ctx; kevScene(O, ctx, 30); BEND(14 - 14 * smooth(seg(ts, 0, 4)));

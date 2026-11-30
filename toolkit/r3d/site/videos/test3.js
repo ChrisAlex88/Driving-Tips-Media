@@ -153,21 +153,21 @@ S_((ctx, O) => { const { ts } = ctx; pose(O, BP_F, 15 + ts * 0.4); O.gary.brake(
 // 2 parallel park
 S_((ctx, O) => { const { ts } = ctx; O.exm.g.visible = true;
   if (ts < 2.6) { pose(O, PP_F, len(PP_F) - 14 + mv(ts, 0, 2.4, 14)); O.indL(ctx.t, ts > 1.0 && ts < 2.4); O.gary.brake(ts > 1.9); }
-  else { pose(O, PP_R, mv(ts, 2.9, 5.6, len(PP_R))); revOn(O, true); O.gary.brake(ts < 2.9 || ts > 5.6); }
+  else { pose(O, PP_R, mv(ts, 2.9, 5.6, len(PP_R)), true); revOn(O, true); O.gary.brake(ts < 2.9 || ts > 5.6); }
   cam(V(-3.4, 11, 15), V(-3.4, 0, 30.5), 50);
   ctx.label('PARKED CAR', V(0, 2.0, 29.55), 0.5, 99, { bg: '#3a3f47' });
   ctx.tag('1 · PARALLEL PARK', 0.1, 99, { col: 'yellow', y: 470 }); ctx.tag('AT THE SIDE OF THE ROAD', ctx.word('side') - 0.3, ctx.word('behind') - 0.2, { col: 'green', y: 580 }); ctx.tag('BEHIND A PARKED CAR', ctx.word('behind') - 0.2, 99, { col: 'green', y: 580 }); });
 // 3 bay park
 S_((ctx, O) => { const { ts } = ctx; O.hl.visible = ts > 0.6;
   if (ts < 2.8) { pose(O, BP_F, len(BP_F) - 11 + mv(ts, 0, 2.6, 11)); O.gary.brake(ts > 2.1); }
-  else { pose(O, BP_R, mv(ts, 3.1, 6.6, len(BP_R))); revOn(O, true); O.gary.brake(ts < 3.1 || ts > 6.6); }
+  else { pose(O, BP_R, mv(ts, 3.1, 6.6, len(BP_R)), true); revOn(O, true); O.gary.brake(ts < 3.1 || ts > 6.6); }
   cam(V(-3, 15, 16), V(3.6, 0, 3.2), 46);
   ctx.tag('2 · BAY PARK', 0.1, 99, { col: 'yellow', y: 470 }); ctx.tag('REVERSE IN, DRIVE OUT', ctx.word('reverse') - 0.2, 99, { col: 'green', y: 580 }); ctx.tag('OR DRIVE IN, REVERSE OUT', ctx.word('in', 2) - 0.6, 99, { col: 'green', y: 680 });
   ctx.tag('THE EXAMINER SAYS WHICH', ctx.word('examiner') - 0.2, 99, { col: 'yellow', y: 1420 }); });
 // 4 pull up on the right
 S_((ctx, O) => { const { ts } = ctx; let lab = false;
   if (ts < 2.4) { pose(O, PR_F, len(PR_F) - 16 + mv(ts, 0, 2.2, 16)); O.indR(ctx.t, ts < 2.0); O.gary.brake(ts > 1.7); }
-  else if (ts < 4.9) { pose(O, PR_R, mv(ts, 2.6, 4.7, 9)); revOn(O, true); O.gary.brake(ts < 2.6 || ts > 4.7); lab = true; }
+  else if (ts < 4.9) { pose(O, PR_R, mv(ts, 2.6, 4.7, 9), true); revOn(O, true); O.gary.brake(ts < 2.6 || ts > 4.7); lab = true; }
   else { pose(O, PR_J, Math.pow(seg(ts, 5.0, 7.0), 1.7) * 12); }
   cam(V(OX - 8, 22, 21), V(OX - 8, 0, 33.5), 44);
   ctx.tag('3 · PULL UP ON THE RIGHT', 0.1, 99, { col: 'yellow', y: 470 }); ctx.tag('REVERSE ≈ 2 CAR LENGTHS', ctx.word('reverse') - 0.2, 99, { col: 'green', y: 580 }); ctx.tag('REJOIN SAFELY', ctx.word('rejoin') - 0.2, 99, { col: 'green', y: 680 }); });
@@ -178,31 +178,31 @@ S_((ctx, O) => { const { ts } = ctx; O.hl.visible = true; const tO = ctx.word('o
   if (ts < tO) { ctx.tag('WHEELS ON THE LINE?', ctx.word('line') - 0.6, 99, { col: 'yellow', y: 470 }); ctx.tag('= DRIVING FAULT', ctx.word('driving') - 0.3, 99, { col: 'yellow', y: 580 }); }
   else { ctx.tag('FINISH OUTSIDE THE BAY?', tO, 99, { col: 'red', y: 470 }); ctx.tag('= SERIOUS FAULT · FAIL', ctx.word('serious') - 0.3, 99, { col: 'red', y: 580 }); } });
 // 6 observation: someone walks behind, Gary stops
-S_((ctx, O) => { const { ts } = ctx; const L = len(BP_R); const d = ts < 1.2 ? mv(ts, 0, 1.2, 0.3 * L) * 1 : ts < 3.9 ? 0.3 * L : 0.3 * L + mv(ts, 3.9, 5.3, 0.7 * L);
-  pose(O, BP_R, d); revOn(O, true); O.gary.brake(ts > 1.1 && ts < 3.9); O.hl.visible = true;
-  O.ped.g.visible = true; const px = lerp(9.5, -1.5, seg(ts, 0, 5.3)); O.ped.at(px, 3.4, -Math.PI / 2).walk(ts * 5.5);
-  O.drv.headG.rotation.y = ts < 4 ? 0.9 * smooth(seg(ts, 0.2, 0.7)) : 0.9;
+S_((ctx, O) => { const { ts } = ctx; const L = len(BP_R); const d = ts < 1.2 ? mv(ts, 0, 1.2, 0.3 * L) : ts < 4.3 ? 0.3 * L : 0.3 * L + mv(ts, 4.3, 5.3, 0.7 * L);
+  pose(O, BP_R, d, true); revOn(O, true); O.gary.brake(ts > 1.1 && ts < 4.3); O.hl.visible = true;
+  O.ped.g.visible = true; const px = lerp(13.5, -0.5, seg(ts, 0, 5.3)); O.ped.at(px, 3.4, -Math.PI / 2).walk(ts * 5.5);
+  O.drv.headG.rotation.y = 0.9 * smooth(seg(ts, 0.2, 0.7));
   cam(V(10.5, 3.4, 13), V(4.5, 0.8, 3.5), 44);
   ctx.tag('LOOK ALL ROUND', ctx.word('round') - 0.4, 99, { col: 'yellow', y: 470 }); ctx.tag('SOMEONE COMING? STOP', ctx.word('stop') - 0.6, 99, { col: 'red', y: 580 }); ctx.tag('LET THEM GO', ctx.word('let') - 0.2, 99, { col: 'green', y: 680 }); });
 // 7 the pass mark
-S_((ctx, O) => { const { ts } = ctx; O.gary.place(0, 0, 0, 0); O.exm.headG.rotation.x = 0.35; O.gary.glass.opacity = 0.12;
-  cam(V(4.6 - ts * 0.35, 2.6 - ts * 0.08, 9.2 - ts * 0.3), V(0, 1.0, -1), 40);
+S_((ctx, O) => { const { ts } = ctx; O.gary.place(2.8, 0.15, 0, 0); O.exm.headG.rotation.x = 0.35; O.gary.glass.opacity = 0.12;
+  cam(V(7.4 - ts * 0.35, 2.6 - ts * 0.08, 9.35 - ts * 0.3), V(2.8, 1.0, -0.85), 40);
   ctx.tag('BACK AT THE TEST CENTRE', 0.1, ctx.word('pass') - 0.2, { col: 'yellow', y: 470 }); ctx.tag('TO PASS', ctx.word('pass') - 0.2, 99, { col: 'yellow', y: 470 });
   ctx.tag('15 DRIVING FAULTS OR FEWER', ctx.word('fifteen') - 0.3, 99, { col: 'green', y: 580 }); ctx.tag('0 SERIOUS · 0 DANGEROUS', ctx.word('no') - 0.2, 99, { col: 'green', y: 680 }); });
 // 8 result + feedback, instructor can listen
-S_((ctx, O) => { const { ts } = ctx; O.gary.place(0, 0, 0, 0); O.instrS.g.visible = true; O.gary.glass.opacity = 0.12; O.exm.headG.rotation.y = -0.45; O.drv.headG.rotation.y = 0.35;
-  O.gary.glass.opacity = 0.05; cam(W(O, 4.4, 1.55, -0.1), W(O, 0, 1.15, -0.4), 36);
+S_((ctx, O) => { const { ts } = ctx; O.gary.place(2.8, 0.15, 0, 0); O.instrS.g.visible = true; O.gary.glass.opacity = 0.12; O.exm.headG.rotation.y = -0.45; O.drv.headG.rotation.y = 0.35;
+  O.gary.glass.opacity = 0.05; cam(W(O, -4.6, 1.6, -0.75), W(O, 0, 1.12, -0.55), 42);
   ctx.label('INSTRUCTOR', W(O, -0.4, 1.2, -1.0), ctx.word('instructor') - 0.3, 99, { bg: '#2f6b3a' });
   ctx.tag('RESULT + FEEDBACK', ctx.word('result') - 0.3, 99, { col: 'yellow', y: 470 }); ctx.tag('YOUR INSTRUCTOR CAN LISTEN', ctx.word('instructor') - 0.3, 99, { col: 'green', y: 580 }); });
 // 9 passed: L plates off, drive straight away
-S_((ctx, O) => { const { ts } = ctx; const tOff = ctx.word('own') - 0.2; O.gary.place(0, 0, 0, 0); O.drv.g.visible = false; O.exm.g.visible = false;
-  O.walker.g.visible = true; O.walker.at(0.35, 2.95, Math.PI).walk(0); O.walker.headG.rotation.x = 0.3;
+S_((ctx, O) => { const { ts } = ctx; const tOff = ctx.word('own') - 0.2; O.gary.place(2.8, 0.15, 0, 0); O.drv.g.visible = false; O.exm.g.visible = false;
+  O.walker.g.visible = true; O.walker.at(3.15, 3.1, Math.PI).walk(0); O.walker.headG.rotation.x = 0.3;
   O.walker.shR.rotation.set(-1.0 * smooth(seg(ts, 0.3, 0.9)) * (ts < tOff + 0.4 ? 1 : 0), 0, 0);
   O.LP.forEach(m => m.visible = ts < tOff);
-  cam(V(-2.6, 2.3, 9.5), V(0.1, 0.8, 1.5), 40);
+  cam(V(0.2, 2.3, 9.65), V(2.9, 0.8, 1.65), 40);
   ctx.tag('PASSED?', 0.1, 99, { col: 'green', y: 470 }); ctx.tag('DRIVE ALONE STRAIGHT AWAY', ctx.word('own') - 0.3, 99, { col: 'green', y: 580 }); ctx.tag("NO NEED TO WAIT FOR LICENCE", ctx.word('wait') - 0.3, 99, { col: 'yellow', y: 680 }); });
 // 10 outro
-S_((ctx, O) => { const { ts } = ctx; O.gary.place(0, 0, 0, 0); O.LP.forEach(m => m.visible = false); O.drv.g.visible = true; O.exm.g.visible = false;
+S_((ctx, O) => { const { ts } = ctx; O.gary.place(2.8, 0.15, 0, 0); O.LP.forEach(m => m.visible = false); O.drv.g.visible = true; O.exm.g.visible = false;
   const k = smooth(seg(ts, 0, 2.5)); cam(V(lerp(-8, 30, k), lerp(10, 55, k), lerp(18, 15.5, k)), V(lerp(0, -30, k), 0, lerp(8, 15.5, k)), lerp(46, 58, k));
   ctx.label('1', V(-3, 2.5, 30.5), 0.4, 99, { bg: '#f5c518' }); ctx.label('2', V(2.8, 2.5, 0.5), 0.6, 99, { bg: '#f5c518' }); ctx.label('3', V(OX - 8, 2.5, 34.6), 0.8, 99, { bg: '#f5c518' });
   ctx.tag('WHICH ONE DO YOU DREAD?', 0.1, 99, { col: 'yellow', y: 470 }); ctx.tag('COMMENT 1, 2 OR 3', ctx.word('comment') - 0.2, 99, { col: 'green', y: 580 }); ctx.tag('FOLLOW FOR MORE TIPS', ctx.word('follow') - 0.2, 99, { col: 'green', y: 1420 }); });
