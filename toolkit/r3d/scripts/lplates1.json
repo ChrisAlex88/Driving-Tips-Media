@@ -1,0 +1,13 @@
+[
+ {"say": "Your dad teaches you to drive, in the family car. Then he drives to work, with the L plates still *on.* Is that *illegal?*", "lead": 0.1, "hold": 0.35},
+ {"say": "Saturday. Gary's practising with his dad. L plates front and *back.* Dad's over twenty *one,* and has held a full licence for over three *years.* All legal.", "lead": 0.2, "hold": 0.4},
+ {"say": "Monday morning. Dad drives to work on his *own.* But the L plates are still on the *car.*", "lead": 0.2, "hold": 0.3},
+ {"say": "The driver behind thinks he's a learner, and sits right on his *bumper.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Then he swings out to overtake, as a car comes the other *way.* Way too *close.*", "lead": 0.2, "hold": 0.6},
+ {"say": "So, is Dad breaking the law? Comment *yes* or *no,* before the answer.", "lead": 0.2, "hold": 1.2},
+ {"say": "The answer is *no.* The Highway Code says you *should* remove or cover them, when a learner isn't driving. That's *advice,* not law.", "lead": 0.2, "hold": 0.4},
+ {"say": "But it tells everyone a learner is driving, when they're *not.* And some drivers get *impatient.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Here's what *is* the law. A learner *must* show L plates, front and back. Forget them, and you could get a fine and *points.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Easy fix. Magnetic L plates. Take them *off* when you're done, and put them back *on* before every practice *drive.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Did you think it was illegal? Comment *yes* or *no,* and follow for more *tips.*", "lead": 0.2, "hold": 0.8}
+]

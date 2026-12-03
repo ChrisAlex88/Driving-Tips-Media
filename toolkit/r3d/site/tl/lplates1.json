@@ -1,0 +1,1336 @@
+{
+ "total": 73.995,
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 7.885,
+   "say": "Your dad teaches you to drive, in the family car. Then he drives to work, with the L plates still on. Is that illegal?",
+   "words": [
+    {
+     "w": "Your",
+     "t0": 0.16,
+     "t1": 0.355,
+     "k": false
+    },
+    {
+     "w": "dad",
+     "t0": 0.355,
+     "t1": 0.55,
+     "k": false
+    },
+    {
+     "w": "teaches",
+     "t0": 0.55,
+     "t1": 1.005,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 1.005,
+     "t1": 1.2,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 1.2,
+     "t1": 1.395,
+     "k": false
+    },
+    {
+     "w": "drive,",
+     "t0": 1.395,
+     "t1": 1.72,
+     "k": false
+    },
+    {
+     "w": "in",
+     "t0": 1.9,
+     "t1": 2.051,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.051,
+     "t1": 2.202,
+     "k": false
+    },
+    {
+     "w": "family",
+     "t0": 2.202,
+     "t1": 2.654,
+     "k": false
+    },
+    {
+     "w": "car.",
+     "t0": 2.654,
+     "t1": 2.88,
+     "k": false
+    },
+    {
+     "w": "Then",
+     "t0": 3.31,
+     "t1": 3.481,
+     "k": false
+    },
+    {
+     "w": "he",
+     "t0": 3.481,
+     "t1": 3.651,
+     "k": false
+    },
+    {
+     "w": "drives",
+     "t0": 3.651,
+     "t1": 3.992,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 3.992,
+     "t1": 4.163,
+     "k": false
+    },
+    {
+     "w": "work,",
+     "t0": 4.163,
+     "t1": 4.39,
+     "k": false
+    },
+    {
+     "w": "with",
+     "t0": 4.69,
+     "t1": 4.935,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 4.935,
+     "t1": 5.098,
+     "k": false
+    },
+    {
+     "w": "L",
+     "t0": 5.098,
+     "t1": 5.261,
+     "k": false
+    },
+    {
+     "w": "plates",
+     "t0": 5.261,
+     "t1": 5.751,
+     "k": false
+    },
+    {
+     "w": "still",
+     "t0": 5.751,
+     "t1": 6.077,
+     "k": false
+    },
+    {
+     "w": "on.",
+     "t0": 6.077,
+     "t1": 6.24,
+     "k": true
+    },
+    {
+     "w": "Is",
+     "t0": 6.62,
+     "t1": 6.764,
+     "k": false
+    },
+    {
+     "w": "that",
+     "t0": 6.764,
+     "t1": 6.98,
+     "k": false
+    },
+    {
+     "w": "illegal?",
+     "t0": 6.98,
+     "t1": 7.485,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 7.885,
+   "dur": 9.865,
+   "say": "Saturday. Gary's practising with his dad. L plates front and back. Dad's over twenty one, and has held a full licence for over three years. All legal.",
+   "words": [
+    {
+     "w": "Saturday.",
+     "t0": 0.26,
+     "t1": 0.75,
+     "k": false
+    },
+    {
+     "w": "Gary's",
+     "t0": 0.89,
+     "t1": 1.242,
+     "k": false
+    },
+    {
+     "w": "practising",
+     "t0": 1.242,
+     "t1": 1.876,
+     "k": false
+    },
+    {
+     "w": "with",
+     "t0": 1.876,
+     "t1": 2.087,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 2.087,
+     "t1": 2.299,
+     "k": false
+    },
+    {
+     "w": "dad.",
+     "t0": 2.299,
+     "t1": 2.51,
+     "k": false
+    },
+    {
+     "w": "L",
+     "t0": 2.96,
+     "t1": 3.081,
+     "k": false
+    },
+    {
+     "w": "plates",
+     "t0": 3.081,
+     "t1": 3.444,
+     "k": false
+    },
+    {
+     "w": "front",
+     "t0": 3.444,
+     "t1": 3.747,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.747,
+     "t1": 3.928,
+     "k": false
+    },
+    {
+     "w": "back.",
+     "t0": 3.928,
+     "t1": 4.11,
+     "k": true
+    },
+    {
+     "w": "Dad's",
+     "t0": 4.62,
+     "t1": 4.888,
+     "k": false
+    },
+    {
+     "w": "over",
+     "t0": 4.888,
+     "t1": 5.156,
+     "k": false
+    },
+    {
+     "w": "twenty",
+     "t0": 5.156,
+     "t1": 5.559,
+     "k": false
+    },
+    {
+     "w": "one,",
+     "t0": 5.559,
+     "t1": 5.76,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 6.01,
+     "t1": 6.217,
+     "k": false
+    },
+    {
+     "w": "has",
+     "t0": 6.217,
+     "t1": 6.424,
+     "k": false
+    },
+    {
+     "w": "held",
+     "t0": 6.424,
+     "t1": 6.699,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 6.699,
+     "t1": 6.837,
+     "k": false
+    },
+    {
+     "w": "full",
+     "t0": 6.837,
+     "t1": 7.044,
+     "k": false
+    },
+    {
+     "w": "licence",
+     "t0": 7.044,
+     "t1": 7.526,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 7.526,
+     "t1": 7.733,
+     "k": false
+    },
+    {
+     "w": "over",
+     "t0": 7.733,
+     "t1": 8.009,
+     "k": false
+    },
+    {
+     "w": "three",
+     "t0": 8.009,
+     "t1": 8.284,
+     "k": false
+    },
+    {
+     "w": "years.",
+     "t0": 8.284,
+     "t1": 8.56,
+     "k": true
+    },
+    {
+     "w": "All",
+     "t0": 8.84,
+     "t1": 9.032,
+     "k": false
+    },
+    {
+     "w": "legal.",
+     "t0": 9.032,
+     "t1": 9.415,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 17.75,
+   "dur": 5.835,
+   "say": "Monday morning. Dad drives to work on his own. But the L plates are still on the car.",
+   "words": [
+    {
+     "w": "Monday",
+     "t0": 0.26,
+     "t1": 0.675,
+     "k": false
+    },
+    {
+     "w": "morning.",
+     "t0": 0.675,
+     "t1": 1.09,
+     "k": false
+    },
+    {
+     "w": "Dad",
+     "t0": 1.43,
+     "t1": 1.646,
+     "k": false
+    },
+    {
+     "w": "drives",
+     "t0": 1.646,
+     "t1": 2.079,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 2.079,
+     "t1": 2.295,
+     "k": false
+    },
+    {
+     "w": "work",
+     "t0": 2.295,
+     "t1": 2.583,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 2.583,
+     "t1": 2.727,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 2.727,
+     "t1": 2.944,
+     "k": false
+    },
+    {
+     "w": "own.",
+     "t0": 2.944,
+     "t1": 3.16,
+     "k": true
+    },
+    {
+     "w": "But",
+     "t0": 3.5,
+     "t1": 3.729,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.729,
+     "t1": 3.882,
+     "k": false
+    },
+    {
+     "w": "L",
+     "t0": 3.882,
+     "t1": 4.034,
+     "k": false
+    },
+    {
+     "w": "plates",
+     "t0": 4.034,
+     "t1": 4.493,
+     "k": false
+    },
+    {
+     "w": "are",
+     "t0": 4.493,
+     "t1": 4.645,
+     "k": false
+    },
+    {
+     "w": "still",
+     "t0": 4.645,
+     "t1": 4.951,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 4.951,
+     "t1": 5.103,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 5.103,
+     "t1": 5.256,
+     "k": false
+    },
+    {
+     "w": "car.",
+     "t0": 5.256,
+     "t1": 5.485,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 23.585,
+   "dur": 4.625,
+   "say": "The driver behind thinks he's a learner, and sits right on his bumper.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.395,
+     "k": false
+    },
+    {
+     "w": "driver",
+     "t0": 0.395,
+     "t1": 0.799,
+     "k": false
+    },
+    {
+     "w": "behind",
+     "t0": 0.799,
+     "t1": 1.271,
+     "k": false
+    },
+    {
+     "w": "thinks",
+     "t0": 1.271,
+     "t1": 1.608,
+     "k": false
+    },
+    {
+     "w": "he's",
+     "t0": 1.608,
+     "t1": 1.878,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 1.878,
+     "t1": 2.013,
+     "k": false
+    },
+    {
+     "w": "learner,",
+     "t0": 2.013,
+     "t1": 2.35,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 2.67,
+     "t1": 2.899,
+     "k": false
+    },
+    {
+     "w": "sits",
+     "t0": 2.899,
+     "t1": 3.205,
+     "k": false
+    },
+    {
+     "w": "right",
+     "t0": 3.205,
+     "t1": 3.511,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 3.511,
+     "t1": 3.664,
+     "k": false
+    },
+    {
+     "w": "his",
+     "t0": 3.664,
+     "t1": 3.893,
+     "k": false
+    },
+    {
+     "w": "bumper.",
+     "t0": 3.893,
+     "t1": 4.275,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 28.21,
+   "dur": 5.615,
+   "say": "Then he swings out to overtake, as a car comes the other way. Way too close.",
+   "words": [
+    {
+     "w": "Then",
+     "t0": 0.26,
+     "t1": 0.43,
+     "k": false
+    },
+    {
+     "w": "he",
+     "t0": 0.43,
+     "t1": 0.601,
+     "k": false
+    },
+    {
+     "w": "swings",
+     "t0": 0.601,
+     "t1": 0.885,
+     "k": false
+    },
+    {
+     "w": "out",
+     "t0": 0.885,
+     "t1": 1.055,
+     "k": false
+    },
+    {
+     "w": "to",
+     "t0": 1.055,
+     "t1": 1.226,
+     "k": false
+    },
+    {
+     "w": "overtake,",
+     "t0": 1.226,
+     "t1": 1.68,
+     "k": false
+    },
+    {
+     "w": "as",
+     "t0": 2.03,
+     "t1": 2.198,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 2.198,
+     "t1": 2.367,
+     "k": false
+    },
+    {
+     "w": "car",
+     "t0": 2.367,
+     "t1": 2.619,
+     "k": false
+    },
+    {
+     "w": "comes",
+     "t0": 2.619,
+     "t1": 2.956,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 2.956,
+     "t1": 3.125,
+     "k": false
+    },
+    {
+     "w": "other",
+     "t0": 3.125,
+     "t1": 3.377,
+     "k": false
+    },
+    {
+     "w": "way.",
+     "t0": 3.377,
+     "t1": 3.63,
+     "k": true
+    },
+    {
+     "w": "Way",
+     "t0": 4.02,
+     "t1": 4.278,
+     "k": false
+    },
+    {
+     "w": "too",
+     "t0": 4.278,
+     "t1": 4.535,
+     "k": false
+    },
+    {
+     "w": "close.",
+     "t0": 4.535,
+     "t1": 4.965,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 33.825,
+   "dur": 5.575,
+   "say": "So, is Dad breaking the law? Comment yes or no, before the answer.",
+   "words": [
+    {
+     "w": "So,",
+     "t0": 0.26,
+     "t1": 0.478,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 0.478,
+     "t1": 0.631,
+     "k": false
+    },
+    {
+     "w": "Dad",
+     "t0": 0.631,
+     "t1": 0.861,
+     "k": false
+    },
+    {
+     "w": "breaking",
+     "t0": 0.861,
+     "t1": 1.397,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 1.397,
+     "t1": 1.55,
+     "k": false
+    },
+    {
+     "w": "law?",
+     "t0": 1.55,
+     "t1": 1.78,
+     "k": false
+    },
+    {
+     "w": "Comment",
+     "t0": 2.1,
+     "t1": 2.638,
+     "k": false
+    },
+    {
+     "w": "yes",
+     "t0": 2.638,
+     "t1": 2.906,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 2.906,
+     "t1": 3.086,
+     "k": false
+    },
+    {
+     "w": "no,",
+     "t0": 3.086,
+     "t1": 3.354,
+     "k": true
+    },
+    {
+     "w": "before",
+     "t0": 3.354,
+     "t1": 3.796,
+     "k": false
+    },
+    {
+     "w": "the",
+     "t0": 3.796,
+     "t1": 3.972,
+     "k": false
+    },
+    {
+     "w": "answer.",
+     "t0": 3.972,
+     "t1": 4.325,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 39.4,
+   "dur": 8.245,
+   "say": "The answer is no. The Highway Code says you should remove or cover them, when a learner isn't driving. That's advice, not law.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 0.26,
+     "t1": 0.449,
+     "k": false
+    },
+    {
+     "w": "answer",
+     "t0": 0.449,
+     "t1": 0.827,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 0.827,
+     "t1": 1.016,
+     "k": false
+    },
+    {
+     "w": "no.",
+     "t0": 1.016,
+     "t1": 1.3,
+     "k": true
+    },
+    {
+     "w": "The",
+     "t0": 1.68,
+     "t1": 1.824,
+     "k": false
+    },
+    {
+     "w": "Highway",
+     "t0": 1.824,
+     "t1": 2.258,
+     "k": false
+    },
+    {
+     "w": "Code",
+     "t0": 2.258,
+     "t1": 2.547,
+     "k": false
+    },
+    {
+     "w": "says",
+     "t0": 2.547,
+     "t1": 2.763,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 2.763,
+     "t1": 2.98,
+     "k": false
+    },
+    {
+     "w": "should",
+     "t0": 2.98,
+     "t1": 3.197,
+     "k": true
+    },
+    {
+     "w": "remove",
+     "t0": 3.197,
+     "t1": 3.63,
+     "k": false
+    },
+    {
+     "w": "or",
+     "t0": 3.63,
+     "t1": 3.774,
+     "k": false
+    },
+    {
+     "w": "cover",
+     "t0": 3.774,
+     "t1": 4.063,
+     "k": false
+    },
+    {
+     "w": "them,",
+     "t0": 4.063,
+     "t1": 4.28,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 4.54,
+     "t1": 4.732,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 4.732,
+     "t1": 4.86,
+     "k": false
+    },
+    {
+     "w": "learner",
+     "t0": 4.86,
+     "t1": 5.181,
+     "k": false
+    },
+    {
+     "w": "isn't",
+     "t0": 5.181,
+     "t1": 5.501,
+     "k": false
+    },
+    {
+     "w": "driving.",
+     "t0": 5.501,
+     "t1": 5.95,
+     "k": false
+    },
+    {
+     "w": "That's",
+     "t0": 6.37,
+     "t1": 6.686,
+     "k": false
+    },
+    {
+     "w": "advice,",
+     "t0": 6.686,
+     "t1": 7.16,
+     "k": true
+    },
+    {
+     "w": "not",
+     "t0": 7.31,
+     "t1": 7.553,
+     "k": false
+    },
+    {
+     "w": "law.",
+     "t0": 7.553,
+     "t1": 7.795,
+     "k": false
+    }
+   ]
+  },
+  {
+   "start": 47.645,
+   "dur": 6.215,
+   "say": "But it tells everyone a learner is driving, when they're not. And some drivers get impatient.",
+   "words": [
+    {
+     "w": "But",
+     "t0": 0.26,
+     "t1": 0.472,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 0.472,
+     "t1": 0.613,
+     "k": false
+    },
+    {
+     "w": "tells",
+     "t0": 0.613,
+     "t1": 0.896,
+     "k": false
+    },
+    {
+     "w": "everyone",
+     "t0": 0.896,
+     "t1": 1.39,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 1.39,
+     "t1": 1.531,
+     "k": false
+    },
+    {
+     "w": "learner",
+     "t0": 1.531,
+     "t1": 1.884,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 1.884,
+     "t1": 2.026,
+     "k": false
+    },
+    {
+     "w": "driving,",
+     "t0": 2.026,
+     "t1": 2.52,
+     "k": false
+    },
+    {
+     "w": "when",
+     "t0": 2.77,
+     "t1": 2.998,
+     "k": false
+    },
+    {
+     "w": "they're",
+     "t0": 2.998,
+     "t1": 3.302,
+     "k": false
+    },
+    {
+     "w": "not.",
+     "t0": 3.302,
+     "t1": 3.53,
+     "k": true
+    },
+    {
+     "w": "And",
+     "t0": 3.95,
+     "t1": 4.18,
+     "k": false
+    },
+    {
+     "w": "some",
+     "t0": 4.18,
+     "t1": 4.41,
+     "k": false
+    },
+    {
+     "w": "drivers",
+     "t0": 4.41,
+     "t1": 4.946,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 4.946,
+     "t1": 5.176,
+     "k": false
+    },
+    {
+     "w": "impatient.",
+     "t0": 5.176,
+     "t1": 5.865,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 53.86,
+   "dur": 7.445,
+   "say": "Here's what is the law. A learner must show L plates, front and back. Forget them, and you could get a fine and points.",
+   "words": [
+    {
+     "w": "Here's",
+     "t0": 0.26,
+     "t1": 0.574,
+     "k": false
+    },
+    {
+     "w": "what",
+     "t0": 0.574,
+     "t1": 0.81,
+     "k": false
+    },
+    {
+     "w": "is",
+     "t0": 0.81,
+     "t1": 0.967,
+     "k": true
+    },
+    {
+     "w": "the",
+     "t0": 0.967,
+     "t1": 1.124,
+     "k": false
+    },
+    {
+     "w": "law.",
+     "t0": 1.124,
+     "t1": 1.36,
+     "k": false
+    },
+    {
+     "w": "A",
+     "t0": 1.68,
+     "t1": 1.831,
+     "k": false
+    },
+    {
+     "w": "learner",
+     "t0": 1.831,
+     "t1": 2.208,
+     "k": false
+    },
+    {
+     "w": "must",
+     "t0": 2.208,
+     "t1": 2.51,
+     "k": true
+    },
+    {
+     "w": "show",
+     "t0": 2.51,
+     "t1": 2.736,
+     "k": false
+    },
+    {
+     "w": "L",
+     "t0": 2.736,
+     "t1": 2.887,
+     "k": false
+    },
+    {
+     "w": "plates,",
+     "t0": 2.887,
+     "t1": 3.34,
+     "k": false
+    },
+    {
+     "w": "front",
+     "t0": 3.47,
+     "t1": 3.752,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 3.752,
+     "t1": 3.921,
+     "k": false
+    },
+    {
+     "w": "back.",
+     "t0": 3.921,
+     "t1": 4.09,
+     "k": false
+    },
+    {
+     "w": "Forget",
+     "t0": 4.61,
+     "t1": 4.966,
+     "k": false
+    },
+    {
+     "w": "them,",
+     "t0": 4.966,
+     "t1": 5.18,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 5.33,
+     "t1": 5.515,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 5.515,
+     "t1": 5.7,
+     "k": false
+    },
+    {
+     "w": "could",
+     "t0": 5.7,
+     "t1": 5.885,
+     "k": false
+    },
+    {
+     "w": "get",
+     "t0": 5.885,
+     "t1": 6.07,
+     "k": false
+    },
+    {
+     "w": "a",
+     "t0": 6.07,
+     "t1": 6.193,
+     "k": false
+    },
+    {
+     "w": "fine",
+     "t0": 6.193,
+     "t1": 6.44,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 6.44,
+     "t1": 6.625,
+     "k": false
+    },
+    {
+     "w": "points.",
+     "t0": 6.625,
+     "t1": 6.995,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 61.305,
+   "dur": 7.365,
+   "say": "Easy fix. Magnetic L plates. Take them off when you're done, and put them back on before every practice drive.",
+   "words": [
+    {
+     "w": "Easy",
+     "t0": 0.26,
+     "t1": 0.65,
+     "k": false
+    },
+    {
+     "w": "fix.",
+     "t0": 0.65,
+     "t1": 1.04,
+     "k": false
+    },
+    {
+     "w": "Magnetic",
+     "t0": 1.38,
+     "t1": 2.015,
+     "k": false
+    },
+    {
+     "w": "L",
+     "t0": 2.015,
+     "t1": 2.174,
+     "k": false
+    },
+    {
+     "w": "plates.",
+     "t0": 2.174,
+     "t1": 2.65,
+     "k": false
+    },
+    {
+     "w": "Take",
+     "t0": 2.97,
+     "t1": 3.252,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 3.252,
+     "t1": 3.464,
+     "k": false
+    },
+    {
+     "w": "off",
+     "t0": 3.464,
+     "t1": 3.605,
+     "k": true
+    },
+    {
+     "w": "when",
+     "t0": 3.605,
+     "t1": 3.817,
+     "k": false
+    },
+    {
+     "w": "you're",
+     "t0": 3.817,
+     "t1": 4.028,
+     "k": false
+    },
+    {
+     "w": "done,",
+     "t0": 4.028,
+     "t1": 4.24,
+     "k": false
+    },
+    {
+     "w": "and",
+     "t0": 4.46,
+     "t1": 4.67,
+     "k": false
+    },
+    {
+     "w": "put",
+     "t0": 4.67,
+     "t1": 4.881,
+     "k": false
+    },
+    {
+     "w": "them",
+     "t0": 4.881,
+     "t1": 5.091,
+     "k": false
+    },
+    {
+     "w": "back",
+     "t0": 5.091,
+     "t1": 5.302,
+     "k": false
+    },
+    {
+     "w": "on",
+     "t0": 5.302,
+     "t1": 5.442,
+     "k": true
+    },
+    {
+     "w": "before",
+     "t0": 5.442,
+     "t1": 5.793,
+     "k": false
+    },
+    {
+     "w": "every",
+     "t0": 5.793,
+     "t1": 6.073,
+     "k": false
+    },
+    {
+     "w": "practice",
+     "t0": 6.073,
+     "t1": 6.564,
+     "k": false
+    },
+    {
+     "w": "drive.",
+     "t0": 6.564,
+     "t1": 6.915,
+     "k": true
+    }
+   ]
+  },
+  {
+   "start": 68.67,
+   "dur": 5.325,
+   "say": "Did you think it was illegal? Comment yes or no, and follow for more tips.",
+   "words": [
+    {
+     "w": "Did",
+     "t0": 0.26,
+     "t1": 0.42,
+     "k": false
+    },
+    {
+     "w": "you",
+     "t0": 0.42,
+     "t1": 0.579,
+     "k": false
+    },
+    {
+     "w": "think",
+     "t0": 0.579,
+     "t1": 0.792,
+     "k": false
+    },
+    {
+     "w": "it",
+     "t0": 0.792,
+     "t1": 0.898,
+     "k": false
+    },
+    {
+     "w": "was",
+     "t0": 0.898,
+     "t1": 1.058,
+     "k": false
+    },
+    {
+     "w": "illegal?",
+     "t0": 1.058,
+     "t1": 1.43,
+     "k": false
+    },
+    {
+     "w": "Comment",
+     "t0": 1.75,
+     "t1": 2.294,
+     "k": false
+    },
+    {
+     "w": "yes",
+     "t0": 2.294,
+     "t1": 2.566,
+     "k": true
+    },
+    {
+     "w": "or",
+     "t0": 2.566,
+     "t1": 2.748,
+     "k": false
+    },
+    {
+     "w": "no,",
+     "t0": 2.748,
+     "t1": 3.02,
+     "k": true
+    },
+    {
+     "w": "and",
+     "t0": 3.18,
+     "t1": 3.396,
+     "k": false
+    },
+    {
+     "w": "follow",
+     "t0": 3.396,
+     "t1": 3.756,
+     "k": false
+    },
+    {
+     "w": "for",
+     "t0": 3.756,
+     "t1": 3.971,
+     "k": false
+    },
+    {
+     "w": "more",
+     "t0": 3.971,
+     "t1": 4.187,
+     "k": false
+    },
+    {
+     "w": "tips.",
+     "t0": 4.187,
+     "t1": 4.475,
+     "k": true
+    }
+   ]
+  }
+ ]
+}
