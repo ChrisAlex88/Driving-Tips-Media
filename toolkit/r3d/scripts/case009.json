@@ -1,0 +1,12 @@
+[
+ {"say": "Road Court, case zero zero *nine.* A mini roundabout. Two drivers, one near miss, and both say it's the other one's *fault.*", "lead": 0.1, "hold": 0.35},
+ {"say": "Gary's going straight on. He gets to the give way lines *first,* so he *goes.*", "lead": 0.2, "hold": 0.2},
+ {"say": "But Ryan's coming from Gary's *right.* He's turning right, and he doesn't slow *down.*", "lead": 0.1, "hold": 0.1},
+ {"say": "He cuts straight over the white circle, right across Gary's *path.*", "lead": 0.1, "hold": 0.6},
+ {"say": "They stop a metre apart. Ryan's *furious.* I was on your right! Gary shouts back. I was here *first!*", "lead": 0.2, "hold": 0.5},
+ {"say": "So who's to blame? Here's what the Highway Code *says.*", "lead": 0.2, "hold": 0.3},
+ {"say": "Rule one eight *five.* Give priority to traffic approaching from your *right.* Getting there first doesn't give you *priority.* Ryan was close, so Gary should have *waited.*", "lead": 0.2, "hold": 0.4},
+ {"say": "Rule one eight *eight.* All vehicles *must* pass round the central markings, unless they're too big to. Ryan drove straight *over* it, and too fast to stop *safely.*", "lead": 0.2, "hold": 0.4},
+ {"say": "So Gary ignored the priority, and Ryan broke a *must.* Road Court can't *decide.*", "lead": 0.2, "hold": 0.4},
+ {"say": "You're the jury. Who's more to blame? Gary, or Ryan? Comment *G,* or *R.*", "lead": 0.2, "hold": 0.9}
+]
